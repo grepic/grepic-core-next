@@ -103,7 +103,7 @@ export function applyOverrides(preset: JsonObject, overrides: Overrides, scheme 
   }
   for (const [group, keys] of Object.entries(ADJUSTABLE)) {
     for (const key of keys) {
-      const value = overrides[group]?.[key];
+      const value = (overrides[group as keyof Overrides] as JsonObject | undefined)?.[key];
       if (value !== undefined && value !== null) (tokens[group] as JsonObject)[key] = value;
     }
   }
