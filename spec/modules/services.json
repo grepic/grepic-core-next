@@ -73,7 +73,25 @@
             "clock": "Clock",
             "ruler": "Ruler",
             "hardhat": "Hard hat",
-            "paint": "Paint roller"
+            "paint": "Paint roller",
+            "excavator": "Excavator",
+            "tree": "Tree",
+            "car": "Car",
+            "spray": "Spray gun",
+            "tire": "Tire",
+            "factory": "Factory",
+            "warehouse": "Warehouse",
+            "box": "Box",
+            "crane": "Crane",
+            "layers": "Layers",
+            "route": "Route",
+            "users": "People",
+            "calendar": "Calendar",
+            "doc": "Document",
+            "target": "Target",
+            "plug": "Plug",
+            "chart": "Chart",
+            "award": "Award"
           }
         },
         {

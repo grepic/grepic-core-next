@@ -1,0 +1,1402 @@
+{
+  "$schema": "../schemas/industry-profile.schema.json",
+  "id": "automotive",
+  "version": "1.0.0",
+  "name": "Automotive & Collision Repair",
+  "status": "ready",
+  "description": "Collision centres, repair shops, tire shops and detailers. Reassures people after an accident, converts with estimate requests, appointments and calls.",
+  "subIndustries": [
+    {
+      "id": "collision",
+      "name": "Collision repair",
+      "schemaOrg": "AutoBodyShop",
+      "services": [
+        "Body work",
+        "Paint",
+        "Insurance claims"
+      ]
+    },
+    {
+      "id": "repair-shop",
+      "name": "Auto repair shop",
+      "schemaOrg": "AutoRepair",
+      "services": [
+        "Brakes",
+        "Engine",
+        "Diagnostics"
+      ]
+    },
+    {
+      "id": "tire-shop",
+      "name": "Tire shop",
+      "schemaOrg": "TireShop",
+      "services": [
+        "Tires",
+        "Alignment",
+        "Storage"
+      ]
+    },
+    {
+      "id": "detailing",
+      "name": "Detailing and car care",
+      "schemaOrg": "AutoWash",
+      "services": [
+        "Detail",
+        "Paint correction",
+        "Coating"
+      ]
+    }
+  ],
+  "modules": {
+    "recommended": [
+      "services",
+      "projects",
+      "testimonials",
+      "team",
+      "certifications",
+      "faq",
+      "service-areas",
+      "leads",
+      "quote-requests",
+      "seo",
+      "local-seo",
+      "redirects",
+      "media-optimization",
+      "security"
+    ],
+    "optional": [
+      "careers",
+      "documents",
+      "products",
+      "multilingual",
+      "analytics",
+      "external-api",
+      "job-applications"
+    ]
+  },
+  "fields": {
+    "service": [
+      {
+        "key": "typical_time",
+        "label": "Usual time in the shop",
+        "type": "text"
+      },
+      {
+        "key": "insurance",
+        "label": "Often paid by insurance",
+        "type": "checkbox"
+      }
+    ],
+    "project": [
+      {
+        "key": "vehicle",
+        "label": "Vehicle",
+        "type": "text"
+      },
+      {
+        "key": "damage",
+        "label": "Damage",
+        "type": "text"
+      },
+      {
+        "key": "paint_code",
+        "label": "Paint",
+        "type": "text"
+      }
+    ]
+  },
+  "designs": [
+    "automotive-showroom",
+    "automotive-service-bay",
+    "automotive-refinish",
+    "automotive-garage-classic"
+  ],
+  "navigation": [
+    {
+      "label": "Services",
+      "page": "services"
+    },
+    {
+      "label": "Our work",
+      "page": "projects"
+    },
+    {
+      "label": "About",
+      "page": "about",
+      "children": [
+        {
+          "label": "Service areas",
+          "page": "service-areas"
+        },
+        {
+          "label": "FAQ",
+          "page": "faq"
+        },
+        {
+          "label": "News",
+          "page": "news"
+        }
+      ]
+    },
+    {
+      "label": "Contact",
+      "page": "contact"
+    }
+  ],
+  "menus": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "description": "Main pages in one row, the rest under About.",
+      "items": [
+        {
+          "label": "Services",
+          "page": "services"
+        },
+        {
+          "label": "Our work",
+          "page": "projects"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "Service areas",
+              "page": "service-areas"
+            },
+            {
+              "label": "FAQ",
+              "page": "faq"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "mega",
+      "name": "Wide menu with services",
+      "description": "Services and areas open as a wide panel with live links to your content.",
+      "header": "mega",
+      "items": [
+        {
+          "label": "Services",
+          "page": "services",
+          "source": "services"
+        },
+        {
+          "label": "Our work",
+          "page": "projects"
+        },
+        {
+          "label": "Service areas",
+          "page": "service-areas",
+          "source": "service-areas"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "FAQ",
+              "page": "faq"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "short",
+      "name": "Short menu",
+      "description": "Four links for one-page and campaign sites.",
+      "items": [
+        {
+          "label": "Services",
+          "page": "services"
+        },
+        {
+          "label": "Our work",
+          "page": "projects"
+        },
+        {
+          "label": "About",
+          "page": "about"
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    }
+  ],
+  "chrome": {
+    "topText": "Collision, paint, repair and tires",
+    "ctaLabel": "Book an appointment",
+    "ctaPage": "quote",
+    "secondaryLabel": "Contact",
+    "secondaryPage": "contact",
+    "footerHeading": "Send a photo, get an estimate",
+    "footerText": "Body, paint, mechanics and tires in one shop."
+  },
+  "pages": [
+    {
+      "slug": "",
+      "title": "Home",
+      "layouts": [
+        {
+          "id": "showroom",
+          "name": "Showroom",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Paint, body and detail",
+                "heading": "Better than new",
+                "text": "Collision repair and refinishing for people who notice reflections.",
+                "primary": {
+                  "label": "Get an estimate",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "Our work",
+                  "url": "/projects/"
+                },
+                "highlights": [
+                  "Paint correction",
+                  "Collision repair",
+                  "Full detail"
+                ]
+              },
+              "media": {
+                "image": "automotive-studio"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Services",
+                "heading": "What does your car need?",
+                "intro": "Body, paint, mechanics and tires in one shop.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "The shop",
+                "heading": "Real people, clean floors",
+                "text": "Introduce the shop: who runs it, how long the team has worked together and what cars you know best.\n\nMention training you can prove and equipment you own.",
+                "background": "surface",
+                "points": [
+                  "Written estimates",
+                  "Photos before and after",
+                  "Old parts shown on request"
+                ],
+                "link": {
+                  "label": "Meet the team",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "automotive-detail"
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "eyebrow": "Our work",
+                "heading": "Fresh out of the shop",
+                "count": 5,
+                "link": {
+                  "label": "All repairs",
+                  "url": "/projects/"
+                }
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Reviews",
+                "heading": "What drivers say",
+                "background": "surface",
+                "count": 1
+              }
+            },
+            {
+              "component": "features",
+              "props": {
+                "eyebrow": "Start here",
+                "heading": "Tell us what happened",
+                "items": [
+                  {
+                    "title": "After an accident",
+                    "text": "Tow, estimate and insurance in one place.",
+                    "link": {
+                      "label": "What to do now",
+                      "url": "/quote/"
+                    }
+                  },
+                  {
+                    "title": "Regular service",
+                    "text": "Oil, brakes, tires and checks.",
+                    "link": {
+                      "label": "Book a service",
+                      "url": "/services/"
+                    }
+                  },
+                  {
+                    "title": "Make it shine",
+                    "text": "Paint correction and detailing.",
+                    "link": {
+                      "label": "See the results",
+                      "url": "/projects/"
+                    }
+                  }
+                ]
+              },
+              "media": {
+                "items": [
+                  "automotive-paint",
+                  "automotive-bay",
+                  "automotive-studio"
+                ]
+              }
+            },
+            {
+              "component": "stats",
+              "props": {
+                "heading": "The shop in numbers",
+                "text": "Replace these sample figures with ones you can back up.",
+                "items": [
+                  {
+                    "value": "9",
+                    "label": "service bays"
+                  },
+                  {
+                    "value": "2",
+                    "label": "paint booths"
+                  },
+                  {
+                    "value": "5,200",
+                    "label": "cars repaired"
+                  },
+                  {
+                    "value": "4.9",
+                    "label": "average review score"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "automotive-paint"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Ready when you are",
+                "heading": "Send a photo, get an estimate",
+                "text": "Take three pictures of the damage and tell us how to reach you.",
+                "primary": {
+                  "label": "Book an appointment",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              },
+              "media": {
+                "image": "automotive-bay"
+              }
+            }
+          ]
+        },
+        {
+          "id": "servicebay",
+          "name": "Service Bay",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Repair, tires and body work",
+                "heading": "Back on the road, without the runaround",
+                "text": "Straight answers, written prices and your car ready when we said.",
+                "highlights": [
+                  "Written estimates",
+                  "Photos of every fault"
+                ]
+              },
+              "media": {
+                "image": "automotive-bay"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Services",
+                "heading": "What does your car need?",
+                "intro": "Body, paint, mechanics and tires in one shop.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "eyebrow": "How we treat people",
+                "heading": "No surprises on the bill",
+                "background": "surface",
+                "items": [
+                  {
+                    "icon": "doc",
+                    "title": "Photos of every fault",
+                    "text": "You see what we see before you decide."
+                  },
+                  {
+                    "icon": "shield",
+                    "title": "Insurance handled",
+                    "text": "We send the estimate and the photos and speak their language."
+                  },
+                  {
+                    "icon": "car",
+                    "title": "Keep moving",
+                    "text": "Say here if you offer a loaner or a shuttle."
+                  },
+                  {
+                    "icon": "star",
+                    "title": "Colour that matches",
+                    "text": "Test sprayed on a card before it touches your car."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "eyebrow": "How it works",
+                "heading": "From dent to done",
+                "items": [
+                  {
+                    "title": "Send photos or drop in",
+                    "text": "A first estimate needs no appointment."
+                  },
+                  {
+                    "title": "Approve the work",
+                    "text": "Price and parts in writing."
+                  },
+                  {
+                    "title": "Follow the repair",
+                    "text": "Updates with photos."
+                  },
+                  {
+                    "title": "Pick up the keys",
+                    "text": "Washed, checked and explained."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "stats",
+              "props": {
+                "heading": "The shop in numbers",
+                "text": "Replace these sample figures with ones you can back up.",
+                "background": "dark",
+                "items": [
+                  {
+                    "value": "9",
+                    "label": "service bays"
+                  },
+                  {
+                    "value": "2",
+                    "label": "paint booths"
+                  },
+                  {
+                    "value": "5,200",
+                    "label": "cars repaired"
+                  },
+                  {
+                    "value": "4.9",
+                    "label": "average review score"
+                  }
+                ],
+                "sample": true
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Reviews",
+                "heading": "What drivers say",
+                "count": 3
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "The shop",
+                "heading": "Real people, clean floors",
+                "text": "Introduce the shop: who runs it, how long the team has worked together and what cars you know best.\n\nMention training you can prove and equipment you own.",
+                "background": "surface",
+                "points": [
+                  "Written estimates",
+                  "Photos before and after",
+                  "Old parts shown on request"
+                ],
+                "link": {
+                  "label": "Meet the team",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "automotive-tires"
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "After an accident",
+                "count": 5
+              }
+            }
+          ]
+        },
+        {
+          "id": "refinish",
+          "name": "Refinish",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Collision and paint",
+                "heading": "Like it never happened",
+                "text": "We rebuild the panel, match the colour and bake the finish in our own booth.",
+                "primary": {
+                  "label": "Start an estimate",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "How it works",
+                  "url": "/about/"
+                },
+                "stats": [
+                  {
+                    "value": "9",
+                    "label": "service bays"
+                  },
+                  {
+                    "value": "2",
+                    "label": "paint booths"
+                  },
+                  {
+                    "value": "5,200",
+                    "label": "cars repaired"
+                  },
+                  {
+                    "value": "4.9",
+                    "label": "average review score"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "automotive-paint"
+              }
+            },
+            {
+              "component": "before-after",
+              "media": {
+                "before": "automotive-before",
+                "after": "automotive-after"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Services",
+                "heading": "What does your car need?",
+                "intro": "Body, paint, mechanics and tires in one shop.",
+                "background": "surface",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "eyebrow": "How it works",
+                "heading": "From dent to done",
+                "items": [
+                  {
+                    "title": "Send photos or drop in",
+                    "text": "A first estimate needs no appointment."
+                  },
+                  {
+                    "title": "Approve the work",
+                    "text": "Price and parts in writing."
+                  },
+                  {
+                    "title": "Follow the repair",
+                    "text": "Updates with photos."
+                  },
+                  {
+                    "title": "Pick up the keys",
+                    "text": "Washed, checked and explained."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "The shop",
+                "heading": "Real people, clean floors",
+                "text": "Introduce the shop: who runs it, how long the team has worked together and what cars you know best.\n\nMention training you can prove and equipment you own.",
+                "points": [
+                  "Written estimates",
+                  "Photos before and after",
+                  "Old parts shown on request"
+                ],
+                "link": {
+                  "label": "Meet the team",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "automotive-underbody"
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Reviews",
+                "heading": "What drivers say",
+                "background": "surface",
+                "count": 3
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "After an accident",
+                "count": 5
+              }
+            },
+            {
+              "component": "service-areas",
+              "props": {
+                "eyebrow": "Location",
+                "heading": "Easy to reach from",
+                "count": 12,
+                "link": {
+                  "label": "All service areas",
+                  "url": "/service-areas/"
+                }
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Ready when you are",
+                "heading": "Send a photo, get an estimate",
+                "text": "Take three pictures of the damage and tell us how to reach you.",
+                "primary": {
+                  "label": "Book an appointment",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "classic",
+          "name": "Garage Classic",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "The neighbourhood garage",
+                "heading": "Honest work on honest cars",
+                "text": "We fix what is broken, show you the old part and tell you what can wait.",
+                "primary": {
+                  "label": "Book a visit",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "Call the shop",
+                  "url": "/contact/"
+                },
+                "highlights": [
+                  "Fair prices",
+                  "Old parts shown"
+                ]
+              },
+              "media": {
+                "image": "automotive-shop"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Services",
+                "heading": "What does your car need?",
+                "intro": "Body, paint, mechanics and tires in one shop.",
+                "background": "surface",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "variant": "split-list",
+              "props": {
+                "eyebrow": "The repair",
+                "heading": "What happens to your car",
+                "items": [
+                  {
+                    "title": "Estimate",
+                    "text": "Photos, a written price and what the insurer needs."
+                  },
+                  {
+                    "title": "Body work",
+                    "text": "Panels and frame measured against factory data."
+                  },
+                  {
+                    "title": "Paint",
+                    "text": "Matched, sprayed and baked in a clean booth."
+                  },
+                  {
+                    "title": "Final check",
+                    "text": "A test drive, a wash and a walk around the car with you."
+                  }
+                ]
+              },
+              "media": {
+                "image": "automotive-tires"
+              }
+            },
+            {
+              "component": "stats",
+              "props": {
+                "heading": "The shop in numbers",
+                "text": "Replace these sample figures with ones you can back up.",
+                "background": "dark",
+                "items": [
+                  {
+                    "value": "9",
+                    "label": "service bays"
+                  },
+                  {
+                    "value": "2",
+                    "label": "paint booths"
+                  },
+                  {
+                    "value": "5,200",
+                    "label": "cars repaired"
+                  },
+                  {
+                    "value": "4.9",
+                    "label": "average review score"
+                  }
+                ],
+                "sample": true
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Reviews",
+                "heading": "What drivers say",
+                "count": 3
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "eyebrow": "Our work",
+                "heading": "Fresh out of the shop",
+                "background": "surface",
+                "count": 3,
+                "link": {
+                  "label": "All repairs",
+                  "url": "/projects/"
+                }
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "After an accident",
+                "count": 5
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Ready when you are",
+                "heading": "Send a photo, get an estimate",
+                "text": "Take three pictures of the damage and tell us how to reach you.",
+                "primary": {
+                  "label": "Book an appointment",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              },
+              "media": {
+                "image": "automotive-bay"
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "What does your car need?",
+        "description": "Body, paint, mechanics and tires in one shop."
+      }
+    },
+    {
+      "slug": "services",
+      "title": "Services",
+      "layouts": [
+        {
+          "id": "grid",
+          "name": "Services and process",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "What does your car need?",
+                "intro": "Body, paint, mechanics and tires in one shop.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "count": 24,
+                "showLink": true
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "heading": "From dent to done",
+                "items": [
+                  {
+                    "title": "Send photos or drop in",
+                    "text": "A first estimate needs no appointment."
+                  },
+                  {
+                    "title": "Approve the work",
+                    "text": "Price and parts in writing."
+                  },
+                  {
+                    "title": "Follow the repair",
+                    "text": "Updates with photos."
+                  },
+                  {
+                    "title": "Pick up the keys",
+                    "text": "Washed, checked and explained."
+                  }
+                ],
+                "background": "surface"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Send a photo, get an estimate",
+                "primary": {
+                  "label": "Book an appointment",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Automotive & Collision Repair services",
+        "description": "Body, paint, mechanics and tires in one shop."
+      }
+    },
+    {
+      "slug": "projects",
+      "title": "Our work",
+      "layouts": [
+        {
+          "id": "portfolio",
+          "name": "Portfolio",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Fresh out of the shop",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "count": 24
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Send a photo, get an estimate",
+                "primary": {
+                  "label": "Book an appointment",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Fresh out of the shop",
+        "description": "Finished work with photos and details."
+      }
+    },
+    {
+      "slug": "about",
+      "title": "About",
+      "layouts": [
+        {
+          "id": "story",
+          "name": "Story and team",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Real people, clean floors",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "content-section",
+              "variant": "image-right",
+              "props": {
+                "heading": "Our story",
+                "text": "Introduce the shop: who runs it, how long the team has worked together and what cars you know best.\n\nMention training you can prove and equipment you own.",
+                "points": [
+                  "Written estimates",
+                  "Photos before and after",
+                  "Old parts shown on request"
+                ]
+              },
+              "media": {
+                "image": "automotive-paint"
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "heading": "No surprises on the bill",
+                "items": [
+                  {
+                    "icon": "doc",
+                    "title": "Photos of every fault",
+                    "text": "You see what we see before you decide."
+                  },
+                  {
+                    "icon": "shield",
+                    "title": "Insurance handled",
+                    "text": "We send the estimate and the photos and speak their language."
+                  },
+                  {
+                    "icon": "car",
+                    "title": "Keep moving",
+                    "text": "Say here if you offer a loaner or a shuttle."
+                  },
+                  {
+                    "icon": "star",
+                    "title": "Colour that matches",
+                    "text": "Test sprayed on a card before it touches your car."
+                  }
+                ],
+                "background": "surface"
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "heading": "From dent to done",
+                "items": [
+                  {
+                    "title": "Send photos or drop in",
+                    "text": "A first estimate needs no appointment."
+                  },
+                  {
+                    "title": "Approve the work",
+                    "text": "Price and parts in writing."
+                  },
+                  {
+                    "title": "Follow the repair",
+                    "text": "Updates with photos."
+                  },
+                  {
+                    "title": "Pick up the keys",
+                    "text": "Washed, checked and explained."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "team",
+              "props": {
+                "heading": "The team",
+                "background": "surface"
+              }
+            },
+            {
+              "component": "certifications",
+              "variant": "list",
+              "props": {
+                "heading": "Training and approvals"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Send a photo, get an estimate",
+                "primary": {
+                  "label": "Book an appointment",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "About us",
+        "description": "Who we are and how we work."
+      }
+    },
+    {
+      "slug": "service-areas",
+      "title": "Service areas",
+      "layouts": [
+        {
+          "id": "list",
+          "name": "List and map",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Easy to reach from",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "service-areas",
+              "variant": "columns",
+              "props": {
+                "count": 60
+              }
+            },
+            {
+              "component": "map",
+              "variant": "card"
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Service areas",
+        "description": "Cities and counties we serve."
+      }
+    },
+    {
+      "slug": "faq",
+      "title": "FAQ",
+      "layouts": [
+        {
+          "id": "accordion",
+          "name": "Accordion",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "After an accident",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "faq",
+              "variant": "accordion",
+              "props": {
+                "count": 30
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Still have a question?",
+                "primary": {
+                  "label": "Contact us",
+                  "url": "/contact/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Questions and answers",
+        "description": "Answers to common questions."
+      }
+    },
+    {
+      "slug": "news",
+      "title": "News",
+      "layouts": [
+        {
+          "id": "cards",
+          "name": "Cards",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Car care notes",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "posts-list",
+              "variant": "cards",
+              "props": {
+                "count": 12
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "News and tips",
+        "description": "Articles and company news."
+      }
+    },
+    {
+      "slug": "contact",
+      "title": "Contact",
+      "layouts": [
+        {
+          "id": "split",
+          "name": "Form and details",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "split-with-info"
+            },
+            {
+              "component": "map",
+              "variant": "card"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "name": "Form, details and map",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "stacked"
+            },
+            {
+              "component": "business-info",
+              "variant": "card"
+            },
+            {
+              "component": "map",
+              "variant": "embed"
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Contact",
+        "description": "Phone, email, address and a contact form."
+      }
+    },
+    {
+      "slug": "quote",
+      "title": "Book an appointment",
+      "layouts": [
+        {
+          "id": "form",
+          "name": "Form",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Book an appointment",
+                "intro": "Take three pictures of the damage and tell us how to reach you.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "quote-form"
+            },
+            {
+              "component": "testimonials",
+              "variant": "cards",
+              "props": {
+                "count": 3,
+                "background": "surface"
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Book an appointment",
+        "description": "Take three pictures of the damage and tell us how to reach you."
+      }
+    }
+  ],
+  "conversionGoals": [
+    {
+      "id": "quote",
+      "label": "Book an appointment",
+      "primary": true,
+      "component": "quote-form"
+    },
+    {
+      "id": "call",
+      "label": "Phone call",
+      "component": "cta"
+    },
+    {
+      "id": "contact",
+      "label": "Contact form",
+      "component": "contact-form"
+    }
+  ],
+  "seo": {
+    "titlePattern": "{title} | {site} – {city} auto repair",
+    "keywords": [
+      "collision repair {city}",
+      "auto body shop",
+      "car paint repair",
+      "brake repair {city}"
+    ],
+    "localLandingPages": true,
+    "urlStructure": {
+      "service": "/services/{slug}/",
+      "project": "/projects/{slug}/",
+      "service_area": "/service-areas/{slug}/"
+    }
+  },
+  "structuredData": {
+    "organization": "AutoRepair",
+    "contentTypes": {
+      "service": "Service",
+      "project": "CreativeWork",
+      "testimonial": "Review",
+      "faq": "FAQPage"
+    }
+  },
+  "integrations": [
+    {
+      "id": "search-console",
+      "name": "Google Search Console",
+      "purpose": "Site verification meta tag",
+      "status": "available"
+    },
+    {
+      "id": "webhooks",
+      "name": "Signed webhooks (Zapier, Make, own systems)",
+      "purpose": "Send every new lead to another tool",
+      "status": "available"
+    },
+    {
+      "id": "analytics",
+      "name": "Google Analytics 4, Tag Manager, Plausible",
+      "purpose": "Visits and conversions, after consent",
+      "status": "available"
+    },
+    {
+      "id": "google-business-profile",
+      "name": "Google Business Profile",
+      "purpose": "Reviews and map listing",
+      "status": "planned"
+    },
+    {
+      "id": "shopmonkey",
+      "name": "Shopmonkey, Tekmetric, CCC ONE",
+      "purpose": "Send estimate requests to the shop system",
+      "status": "planned"
+    }
+  ],
+  "demo": "demo/automotive.json"
+}

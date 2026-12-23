@@ -1,26 +1,120 @@
 {
   "$schema": "../../schemas/design-preset.schema.json",
   "id": "construction-heritage",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "name": "Heritage",
-  "description": "Warm paper, serif headings and thin rules for custom home builders and restoration carpenters.",
+  "description": "A quiet home-builder look: cream paper, dark green, a serif headline and large photographs with a lot of space.",
   "scope": "industry",
   "industry": "construction",
-  "extends": "editorial",
+  "homeLayout": "heritage",
+  "picture": "construction-house",
   "tokens": {
-    "font": {
-      "heading": "playfair-display",
-      "body": "work-sans"
-    },
     "color": {
       "light": {
-        "primary": "#78350f",
-        "accent": "#3f6212"
+        "background": "#fbf8f1",
+        "surface": "#f2ecdf",
+        "text": "#22261f",
+        "muted": "#5c5f54",
+        "primary": "#2f4a36",
+        "onPrimary": "#ffffff",
+        "accent": "#b98a4a",
+        "onAccent": "#1a1408",
+        "border": "#d7d2c6",
+        "deep": "#22362a",
+        "onDeep": "#ffffff",
+        "accentLight": "#bf9358"
+      },
+      "dark": {
+        "background": "#0f1813",
+        "surface": "#202824",
+        "text": "#f3f4f6",
+        "muted": "#aaaead",
+        "primary": "#829286",
+        "onPrimary": "#111111",
+        "accent": "#b98a4a",
+        "onAccent": "#111111",
+        "border": "#3f4643",
+        "deep": "#090e0b",
+        "onDeep": "#ffffff",
+        "card": "#202824",
+        "accentLight": "#b98a4a"
       }
+    },
+    "font": {
+      "heading": "fraunces",
+      "body": "source-sans-3",
+      "baseSize": 18,
+      "scale": 1.33,
+      "headingWeight": 500,
+      "bodyWeight": 400,
+      "lineHeight": 1.7,
+      "headingCase": "none",
+      "letterSpacing": -0.02,
+      "display": 1.1
+    },
+    "space": {
+      "unit": 4,
+      "section": "airy",
+      "container": 1180,
+      "gutter": 36
+    },
+    "radius": {
+      "small": 2,
+      "medium": 2,
+      "large": 2,
+      "button": "square"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
     }
   },
+  "style": {
+    "card": "flat",
+    "headerSurface": "light",
+    "footerSurface": "dark",
+    "heroOverlay": "none",
+    "imageShape": "square",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "split",
+    "eyebrow": "plain",
+    "texture": "none",
+    "buttonStyle": "underline"
+  },
   "components": {
-    "project-portfolio": "mosaic",
-    "hero": "split"
+    "site-header": "centered",
+    "hero": "split",
+    "service-grid": "numbered",
+    "project-portfolio": "list",
+    "stats": "split",
+    "testimonials": "quote-large",
+    "cta": "split",
+    "content-section": "image-left",
+    "features": "split-list",
+    "timeline": "vertical",
+    "faq": "two-column",
+    "listing": "rows",
+    "posts-list": "cards",
+    "team": "portraits",
+    "service-areas": "columns",
+    "quote-form": "single",
+    "contact-form": "split-with-info",
+    "certifications": "list",
+    "site-footer": "columns",
+    "entry-header": "photo"
   }
 }

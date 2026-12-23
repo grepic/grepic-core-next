@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/component.schema.json",
   "id": "hero",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Hero",
   "description": "Opening section with heading, text, picture and up to two buttons.",
   "category": "hero",
@@ -21,6 +21,39 @@
     {
       "id": "minimal",
       "name": "Text only, compact"
+    },
+    {
+      "id": "form",
+      "name": "Picture with a quote form",
+      "description": "Short quote form on a card beside the headline"
+    },
+    {
+      "id": "bento",
+      "name": "Tiles",
+      "description": "Headline tile with pictures, a figure and quick links"
+    },
+    {
+      "id": "editorial",
+      "name": "Oversized headline above a wide picture"
+    },
+    {
+      "id": "angled",
+      "name": "Diagonal split",
+      "description": "Colour block and picture meet at an angle"
+    },
+    {
+      "id": "panel",
+      "name": "Picture with a colour panel and quick links"
+    },
+    {
+      "id": "actions",
+      "name": "Pattern with action cards",
+      "description": "Centered headline and large action cards that overlap the next section"
+    },
+    {
+      "id": "showcase",
+      "name": "Studio",
+      "description": "Dark stage with a large product picture"
     }
   ],
   "props": {
@@ -97,6 +130,67 @@
           "maxLength": 60
         },
         "description": "Short facts such as Licensed and insured. Only true statements."
+      },
+      "images": {
+        "type": "array",
+        "maxItems": 4,
+        "items": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Media id"
+        },
+        "description": "Extra pictures for the tiles layout"
+      },
+      "actions": {
+        "type": "array",
+        "maxItems": 4,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string",
+              "maxLength": 60
+            },
+            "text": {
+              "type": "string",
+              "maxLength": 120
+            },
+            "url": {
+              "type": "string",
+              "maxLength": 500
+            },
+            "icon": {
+              "type": "string",
+              "maxLength": 30,
+              "description": "Icon name"
+            }
+          }
+        },
+        "description": "Quick links"
+      },
+      "stats": {
+        "type": "array",
+        "maxItems": 6,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "type": "string",
+              "maxLength": 20
+            },
+            "label": {
+              "type": "string",
+              "maxLength": 60
+            }
+          }
+        }
+      },
+      "sample": {
+        "type": "boolean",
+        "default": false,
+        "description": "These figures are samples: they show only while the site has sample content."
       }
     },
     "required": [

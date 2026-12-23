@@ -1,0 +1,31 @@
+{
+  "$schema": "../schemas/component.schema.json",
+  "id": "entry-header",
+  "version": "1.0.0",
+  "name": "Page top of an item",
+  "description": "Top of a service, project, article or other item: path, title, summary, picture and buttons.",
+  "category": "content",
+  "variants": [
+    {
+      "id": "band",
+      "name": "Colour band with picture"
+    },
+    {
+      "id": "photo",
+      "name": "Title over the picture"
+    },
+    {
+      "id": "plain",
+      "name": "Plain title, wide picture"
+    }
+  ],
+  "props": {
+    "type": "object",
+    "properties": {
+      "showCta": {
+        "type": "boolean",
+        "default": true
+      }
+    }
+  }
+}

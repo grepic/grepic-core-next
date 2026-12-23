@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/component.schema.json",
   "id": "site-footer",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Footer",
   "description": "Business details, footer menu, opening hours, licences and social links.",
   "category": "navigation",
@@ -17,6 +17,18 @@
     {
       "id": "big-cta",
       "name": "Call to action above the footer"
+    },
+    {
+      "id": "statement",
+      "name": "Large company name"
+    },
+    {
+      "id": "split-panel",
+      "name": "Contact panel beside the menus"
+    },
+    {
+      "id": "directory",
+      "name": "Services, areas and pages"
     }
   ],
   "props": {
@@ -45,6 +57,26 @@
         "default": true
       },
       "showLicenses": {
+        "type": "boolean",
+        "default": true
+      },
+      "text": {
+        "type": "string",
+        "maxLength": 400
+      },
+      "legal": {
+        "type": "string",
+        "maxLength": 300
+      },
+      "showServices": {
+        "type": "boolean",
+        "default": true
+      },
+      "showAreas": {
+        "type": "boolean",
+        "default": true
+      },
+      "showLanguages": {
         "type": "boolean",
         "default": true
       }

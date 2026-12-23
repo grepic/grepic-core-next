@@ -1,13 +1,51 @@
 {
-  "description": "Bundled open fonts (SIL Open Font License, see each .LICENSE.txt). Latin subset, variable weight.",
+  "description": "Bundled open fonts (SIL Open Font License, see each .LICENSE.txt). \"file\" is the latin subset, \"ext\" the latin-extended subset (Czech, Polish, Turkish and similar), loaded only when a page uses such letters.",
   "fonts": [
+    {
+      "id": "archivo",
+      "family": "Archivo",
+      "fallback": "sans-serif",
+      "weights": "100 900",
+      "file": "archivo.woff2",
+      "license": "archivo.LICENSE.txt",
+      "ext": "archivo.ext.woff2",
+      "stretch": "62% 125%"
+    },
+    {
+      "id": "barlow-condensed",
+      "family": "Barlow Condensed",
+      "fallback": "sans-serif",
+      "weights": "600",
+      "file": "barlow-condensed.woff2",
+      "license": "barlow-condensed.LICENSE.txt",
+      "ext": "barlow-condensed.ext.woff2"
+    },
+    {
+      "id": "big-shoulders",
+      "family": "Big Shoulders",
+      "fallback": "sans-serif",
+      "weights": "100 900",
+      "file": "big-shoulders.woff2",
+      "license": "big-shoulders.LICENSE.txt",
+      "ext": "big-shoulders.ext.woff2"
+    },
+    {
+      "id": "bitter",
+      "family": "Bitter",
+      "fallback": "serif",
+      "weights": "100 900",
+      "file": "bitter.woff2",
+      "license": "bitter.LICENSE.txt",
+      "ext": "bitter.ext.woff2"
+    },
     {
       "id": "bodoni-moda",
       "family": "Bodoni Moda",
       "fallback": "serif",
       "weights": "100 900",
       "file": "bodoni-moda.woff2",
-      "license": "bodoni-moda.LICENSE.txt"
+      "license": "bodoni-moda.LICENSE.txt",
+      "ext": "bodoni-moda.ext.woff2"
     },
     {
       "id": "bricolage-grotesque",
@@ -15,7 +53,8 @@
       "fallback": "sans-serif",
       "weights": "100 900",
       "file": "bricolage-grotesque.woff2",
-      "license": "bricolage-grotesque.LICENSE.txt"
+      "license": "bricolage-grotesque.LICENSE.txt",
+      "ext": "bricolage-grotesque.ext.woff2"
     },
     {
       "id": "cormorant-garamond",
@@ -23,7 +62,8 @@
       "fallback": "serif",
       "weights": "100 900",
       "file": "cormorant-garamond.woff2",
-      "license": "cormorant-garamond.LICENSE.txt"
+      "license": "cormorant-garamond.LICENSE.txt",
+      "ext": "cormorant-garamond.ext.woff2"
     },
     {
       "id": "dm-sans",
@@ -31,7 +71,8 @@
       "fallback": "sans-serif",
       "weights": "100 900",
       "file": "dm-sans.woff2",
-      "license": "dm-sans.LICENSE.txt"
+      "license": "dm-sans.LICENSE.txt",
+      "ext": "dm-sans.ext.woff2"
     },
     {
       "id": "fraunces",
@@ -39,7 +80,8 @@
       "fallback": "serif",
       "weights": "100 900",
       "file": "fraunces.woff2",
-      "license": "fraunces.LICENSE.txt"
+      "license": "fraunces.LICENSE.txt",
+      "ext": "fraunces.ext.woff2"
     },
     {
       "id": "ibm-plex-sans",
@@ -47,7 +89,8 @@
       "fallback": "sans-serif",
       "weights": "100 900",
       "file": "ibm-plex-sans.woff2",
-      "license": "ibm-plex-sans.LICENSE.txt"
+      "license": "ibm-plex-sans.LICENSE.txt",
+      "ext": "ibm-plex-sans.ext.woff2"
     },
     {
       "id": "inter",
@@ -55,7 +98,8 @@
       "fallback": "sans-serif",
       "weights": "100 900",
       "file": "inter.woff2",
-      "license": "inter.LICENSE.txt"
+      "license": "inter.LICENSE.txt",
+      "ext": "inter.ext.woff2"
     },
     {
       "id": "jost",
@@ -63,7 +107,17 @@
       "fallback": "sans-serif",
       "weights": "100 900",
       "file": "jost.woff2",
-      "license": "jost.LICENSE.txt"
+      "license": "jost.LICENSE.txt",
+      "ext": "jost.ext.woff2"
+    },
+    {
+      "id": "manrope",
+      "family": "Manrope",
+      "fallback": "sans-serif",
+      "weights": "200 800",
+      "file": "manrope.woff2",
+      "license": "manrope.LICENSE.txt",
+      "ext": "manrope.ext.woff2"
     },
     {
       "id": "newsreader",
@@ -71,7 +125,17 @@
       "fallback": "serif",
       "weights": "100 900",
       "file": "newsreader.woff2",
-      "license": "newsreader.LICENSE.txt"
+      "license": "newsreader.LICENSE.txt",
+      "ext": "newsreader.ext.woff2"
+    },
+    {
+      "id": "oswald",
+      "family": "Oswald",
+      "fallback": "sans-serif",
+      "weights": "200 700",
+      "file": "oswald.woff2",
+      "license": "oswald.LICENSE.txt",
+      "ext": "oswald.ext.woff2"
     },
     {
       "id": "outfit",
@@ -79,7 +143,8 @@
       "fallback": "sans-serif",
       "weights": "100 900",
       "file": "outfit.woff2",
-      "license": "outfit.LICENSE.txt"
+      "license": "outfit.LICENSE.txt",
+      "ext": "outfit.ext.woff2"
     },
     {
       "id": "playfair-display",
@@ -87,7 +152,8 @@
       "fallback": "serif",
       "weights": "100 900",
       "file": "playfair-display.woff2",
-      "license": "playfair-display.LICENSE.txt"
+      "license": "playfair-display.LICENSE.txt",
+      "ext": "playfair-display.ext.woff2"
     },
     {
       "id": "plus-jakarta-sans",
@@ -95,7 +161,8 @@
       "fallback": "sans-serif",
       "weights": "100 900",
       "file": "plus-jakarta-sans.woff2",
-      "license": "plus-jakarta-sans.LICENSE.txt"
+      "license": "plus-jakarta-sans.LICENSE.txt",
+      "ext": "plus-jakarta-sans.ext.woff2"
     },
     {
       "id": "public-sans",
@@ -103,7 +170,17 @@
       "fallback": "sans-serif",
       "weights": "100 900",
       "file": "public-sans.woff2",
-      "license": "public-sans.LICENSE.txt"
+      "license": "public-sans.LICENSE.txt",
+      "ext": "public-sans.ext.woff2"
+    },
+    {
+      "id": "sora",
+      "family": "Sora",
+      "fallback": "sans-serif",
+      "weights": "100 800",
+      "file": "sora.woff2",
+      "license": "sora.LICENSE.txt",
+      "ext": "sora.ext.woff2"
     },
     {
       "id": "source-sans-3",
@@ -111,7 +188,8 @@
       "fallback": "sans-serif",
       "weights": "100 900",
       "file": "source-sans-3.woff2",
-      "license": "source-sans-3.LICENSE.txt"
+      "license": "source-sans-3.LICENSE.txt",
+      "ext": "source-sans-3.ext.woff2"
     },
     {
       "id": "source-serif-4",
@@ -119,7 +197,8 @@
       "fallback": "serif",
       "weights": "100 900",
       "file": "source-serif-4.woff2",
-      "license": "source-serif-4.LICENSE.txt"
+      "license": "source-serif-4.LICENSE.txt",
+      "ext": "source-serif-4.ext.woff2"
     },
     {
       "id": "space-grotesk",
@@ -127,7 +206,8 @@
       "fallback": "sans-serif",
       "weights": "100 900",
       "file": "space-grotesk.woff2",
-      "license": "space-grotesk.LICENSE.txt"
+      "license": "space-grotesk.LICENSE.txt",
+      "ext": "space-grotesk.ext.woff2"
     },
     {
       "id": "work-sans",
@@ -135,7 +215,8 @@
       "fallback": "sans-serif",
       "weights": "100 900",
       "file": "work-sans.woff2",
-      "license": "work-sans.LICENSE.txt"
+      "license": "work-sans.LICENSE.txt",
+      "ext": "work-sans.ext.woff2"
     }
   ]
 }

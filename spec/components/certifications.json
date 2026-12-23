@@ -45,6 +45,11 @@
         "minimum": 1,
         "maximum": 24,
         "default": 8
+      },
+      "eyebrow": {
+        "type": "string",
+        "maxLength": 80,
+        "description": "Short line above the heading"
       }
     }
   },

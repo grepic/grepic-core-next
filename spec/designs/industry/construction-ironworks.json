@@ -1,23 +1,120 @@
 {
   "$schema": "../../schemas/design-preset.schema.json",
   "id": "construction-ironworks",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "name": "Ironworks",
-  "description": "Dark steel with hi-vis yellow accents and a mega menu for commercial and industrial builders.",
+  "description": "Black and yellow. The menu lies over a full-screen photo with a giant uppercase headline; services are picture tiles and projects a mosaic.",
   "scope": "industry",
   "industry": "construction",
-  "extends": "industrial",
+  "homeLayout": "ironworks",
+  "picture": "construction-dusk",
   "tokens": {
     "color": {
+      "light": {
+        "background": "#ffffff",
+        "surface": "#f3f3f1",
+        "text": "#141414",
+        "muted": "#555555",
+        "primary": "#7a5a00",
+        "onPrimary": "#ffffff",
+        "accent": "#ffc20e",
+        "onAccent": "#111111",
+        "border": "#d6d6d4",
+        "deep": "#101010",
+        "onDeep": "#ffffff",
+        "accentLight": "#ffc20e"
+      },
       "dark": {
-        "primary": "#facc15",
-        "onPrimary": "#0c0c0e",
-        "accent": "#fb923c"
+        "background": "#121212",
+        "surface": "#1c1c1b",
+        "text": "#f3f4f6",
+        "muted": "#abacad",
+        "primary": "#ffc20e",
+        "onPrimary": "#111111",
+        "accent": "#ffc20e",
+        "onAccent": "#111111",
+        "border": "#3c3c3b",
+        "deep": "#0a0a0a",
+        "onDeep": "#ffffff",
+        "card": "#1c1c1b",
+        "accentLight": "#ffc20e"
       }
+    },
+    "font": {
+      "heading": "oswald",
+      "body": "ibm-plex-sans",
+      "baseSize": 17,
+      "scale": 1.34,
+      "headingWeight": 600,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "uppercase",
+      "letterSpacing": 0,
+      "display": 1.55
+    },
+    "space": {
+      "unit": 4,
+      "section": "airy",
+      "container": 1360,
+      "gutter": 16
+    },
+    "radius": {
+      "small": 0,
+      "medium": 0,
+      "large": 0,
+      "button": "square"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
     }
   },
+  "style": {
+    "card": "filled",
+    "headerSurface": "dark",
+    "footerSurface": "dark",
+    "heroOverlay": "scrim",
+    "imageShape": "square",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "dark",
+    "sectionHead": "left",
+    "eyebrow": "square",
+    "texture": "stripes",
+    "buttonStyle": "notched"
+  },
   "components": {
-    "service-grid": "tiles",
-    "testimonials": "quote-large"
+    "site-header": "overlay",
+    "hero": "full-bleed",
+    "service-grid": "picture-tiles",
+    "project-portfolio": "mosaic",
+    "stats": "photo",
+    "testimonials": "quote-large",
+    "cta": "photo",
+    "content-section": "image-left",
+    "features": "panels",
+    "timeline": "horizontal",
+    "faq": "split",
+    "listing": "rows",
+    "posts-list": "feature",
+    "team": "compact",
+    "service-areas": "chips",
+    "quote-form": "compact",
+    "contact-form": "split-with-info",
+    "certifications": "logos",
+    "site-footer": "statement",
+    "entry-header": "photo"
   }
 }

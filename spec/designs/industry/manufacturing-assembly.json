@@ -1,0 +1,121 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "manufacturing-assembly",
+  "version": "1.0.0",
+  "name": "Assembly",
+  "description": "A bright, modern factory: light grey, robot orange and a mosaic start page with figures and quick links.",
+  "scope": "industry",
+  "industry": "manufacturing",
+  "homeLayout": "assembly",
+  "picture": "manufacturing-line",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#f3f4f4",
+        "surface": "#ffffff",
+        "text": "#1b1f22",
+        "muted": "#565d63",
+        "primary": "#b34700",
+        "onPrimary": "#ffffff",
+        "accent": "#ff7a1a",
+        "onAccent": "#111111",
+        "border": "#e1e2e2",
+        "deep": "#22282c",
+        "onDeep": "#ffffff",
+        "accentLight": "#ff7a1a",
+        "card": "#ffffff"
+      },
+      "dark": {
+        "background": "#0f1214",
+        "surface": "#202324",
+        "text": "#f3f4f6",
+        "muted": "#aaacae",
+        "primary": "#c77742",
+        "onPrimary": "#111111",
+        "accent": "#ff7a1a",
+        "onAccent": "#111111",
+        "border": "#3f4243",
+        "deep": "#090b0c",
+        "onDeep": "#ffffff",
+        "card": "#202324",
+        "accentLight": "#ff7a1a"
+      }
+    },
+    "font": {
+      "heading": "plus-jakarta-sans",
+      "body": "inter",
+      "baseSize": 16,
+      "scale": 1.27,
+      "headingWeight": 700,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "none",
+      "letterSpacing": -0.03,
+      "display": 1.1
+    },
+    "space": {
+      "unit": 4,
+      "section": "regular",
+      "container": 1360,
+      "gutter": 18
+    },
+    "radius": {
+      "small": 8,
+      "medium": 14,
+      "large": 20,
+      "button": "rounded"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": true
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "filled",
+    "headerSurface": "light",
+    "footerSurface": "dark",
+    "heroOverlay": "none",
+    "imageShape": "square",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "left",
+    "eyebrow": "pill",
+    "texture": "none",
+    "buttonStyle": "arrow"
+  },
+  "components": {
+    "site-header": "boxed",
+    "hero": "bento",
+    "service-grid": "cards",
+    "project-portfolio": "feature",
+    "stats": "cards",
+    "testimonials": "feature",
+    "cta": "card",
+    "content-section": "overlap",
+    "features": "pictures",
+    "timeline": "steps",
+    "faq": "split",
+    "listing": "spec-cards",
+    "posts-list": "cards",
+    "team": "cards",
+    "service-areas": "panel",
+    "quote-form": "steps",
+    "contact-form": "split-with-info",
+    "certifications": "logos",
+    "site-footer": "directory",
+    "entry-header": "band"
+  }
+}

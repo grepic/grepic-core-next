@@ -1,25 +1,120 @@
 {
   "$schema": "../../schemas/design-preset.schema.json",
   "id": "trades-pro",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "name": "Trade Pro",
-  "description": "Electric blue on dark, technical type and filled tiles for commercial electrical and mechanical contractors.",
+  "description": "For commercial contractors: graphite and lime, a wide mega menu, an angled picture and services as rows.",
   "scope": "industry",
   "industry": "trades",
-  "extends": "industrial",
+  "homeLayout": "pro",
+  "picture": "trades-mechanical",
   "tokens": {
     "color": {
       "light": {
-        "primary": "#1d4ed8"
+        "background": "#ffffff",
+        "surface": "#f1f3f2",
+        "text": "#15191c",
+        "muted": "#525a5f",
+        "primary": "#3f6b00",
+        "onPrimary": "#ffffff",
+        "accent": "#b6f03c",
+        "onAccent": "#111111",
+        "border": "#d4d7d6",
+        "deep": "#181d21",
+        "onDeep": "#ffffff",
+        "accentLight": "#b6f03c"
       },
       "dark": {
-        "primary": "#60a5fa",
-        "accent": "#22d3ee"
+        "background": "#0b0d0f",
+        "surface": "#1c1e20",
+        "text": "#f3f4f6",
+        "muted": "#a9aaac",
+        "primary": "#719142",
+        "onPrimary": "#111111",
+        "accent": "#b6f03c",
+        "onAccent": "#111111",
+        "border": "#3c3e3f",
+        "deep": "#070809",
+        "onDeep": "#ffffff",
+        "card": "#1c1e20",
+        "accentLight": "#b6f03c"
       }
+    },
+    "font": {
+      "heading": "sora",
+      "body": "inter",
+      "baseSize": 16,
+      "scale": 1.29,
+      "headingWeight": 650,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "none",
+      "letterSpacing": -0.03,
+      "display": 1.1
+    },
+    "space": {
+      "unit": 4,
+      "section": "regular",
+      "container": 1340,
+      "gutter": 20
+    },
+    "radius": {
+      "small": 2,
+      "medium": 2,
+      "large": 4,
+      "button": "square"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
     }
   },
+  "style": {
+    "card": "outlined",
+    "headerSurface": "dark",
+    "footerSurface": "dark",
+    "heroOverlay": "scrim",
+    "imageShape": "angled",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "split",
+    "eyebrow": "square",
+    "texture": "grid",
+    "buttonStyle": "arrow"
+  },
   "components": {
-    "service-grid": "tiles",
-    "site-header": "split-cta"
+    "site-header": "mega",
+    "hero": "angled",
+    "service-grid": "rows",
+    "project-portfolio": "feature",
+    "stats": "split",
+    "testimonials": "feature",
+    "cta": "split",
+    "content-section": "image-right",
+    "features": "panels",
+    "timeline": "horizontal",
+    "faq": "split",
+    "listing": "rows",
+    "posts-list": "list",
+    "team": "compact",
+    "service-areas": "columns",
+    "quote-form": "steps",
+    "contact-form": "split-with-info",
+    "certifications": "list",
+    "site-footer": "directory",
+    "entry-header": "band"
   }
 }

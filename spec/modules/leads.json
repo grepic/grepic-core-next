@@ -1,9 +1,9 @@
 {
   "$schema": "../schemas/module.schema.json",
   "id": "leads",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Lead management",
-  "description": "Stores every form submission as a lead with status, emails the team, exports CSV and deletes old leads after the retention period.",
+  "description": "Stores every form submission as a lead with status, notes, owner and where the visitor came from, emails the team, can confirm to the sender, exports CSV and deletes old leads after the retention period.",
   "category": "leads",
   "status": "stable",
   "phase": 1,
@@ -98,6 +98,54 @@
           "label": "Agreed to be contacted",
           "type": "checkbox",
           "public": false
+        },
+        {
+          "key": "assigned_to",
+          "label": "Who takes care of it",
+          "type": "text",
+          "public": false
+        },
+        {
+          "key": "notes",
+          "label": "Notes",
+          "type": "textarea",
+          "public": false
+        },
+        {
+          "key": "utm_source",
+          "label": "Campaign source",
+          "type": "text",
+          "public": false
+        },
+        {
+          "key": "utm_medium",
+          "label": "Campaign medium",
+          "type": "text",
+          "public": false
+        },
+        {
+          "key": "utm_campaign",
+          "label": "Campaign name",
+          "type": "text",
+          "public": false
+        },
+        {
+          "key": "referrer",
+          "label": "Came from",
+          "type": "text",
+          "public": false
+        },
+        {
+          "key": "landing_page",
+          "label": "First page",
+          "type": "text",
+          "public": false
+        },
+        {
+          "key": "language",
+          "label": "Language",
+          "type": "text",
+          "public": false
         }
       ],
       "icon": "email-alt"
@@ -130,6 +178,17 @@
         "minimum": 1,
         "maximum": 50,
         "default": 5
+      },
+      "autoReply": {
+        "type": "boolean",
+        "default": false,
+        "title": "Send the sender a confirmation email"
+      },
+      "autoReplyText": {
+        "type": "string",
+        "maxLength": 1000,
+        "default": "Hello {name},\n\nthank you for your message. We will get back to you soon.\n\n{site}",
+        "title": "Text of the confirmation"
       }
     }
   },

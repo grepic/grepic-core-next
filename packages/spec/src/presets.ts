@@ -1,6 +1,8 @@
 // Design preset resolution, ported from Grepic\Core\Spec\Presets (grepic-core-wp).
 // Follows "extends", deep-merges objects (arrays and scalars replace) and applies site overrides.
 
+import { on, readable } from './contrast.ts';
+
 export type Json = null | boolean | number | string | Json[] | { [key: string]: Json };
 export type JsonObject = { [key: string]: Json };
 
@@ -56,6 +58,22 @@ export interface Overrides {
   components?: Record<string, string>;
 }
 
+/** Colours that depend on the owner's own ones: text on them, and the dark version. */
+function follow(color: Record<string, Record<string, string>>, own: Record<string, string>): void {
+  const { light, dark } = color;
+  for (const [role, text] of [['primary', 'onPrimary'], ['accent', 'onAccent']] as const) {
+    if (!own[role]) continue;
+    if (!own[text]) light[text] = on(light[role]);
+    if (dark?.background && dark?.surface) {
+      dark[role] = role === 'primary' ? readable(light[role], [dark.background, dark.surface]) : light[role];
+      dark[text] = on(dark[role]);
+    }
+  }
+  if (own.accent) {
+    for (const mode of [light, dark]) if (mode?.deep) mode.accentLight = readable(mode.accent, [mode.deep]);
+  }
+}
+
 /** Apply manifest design.overrides to a resolved preset. */
 export function applyOverrides(preset: JsonObject, overrides: Overrides, scheme = ''): JsonObject {
   const p = structuredClone(preset);
@@ -64,6 +82,7 @@ export function applyOverrides(preset: JsonObject, overrides: Overrides, scheme 
   for (const [role, hex] of Object.entries(overrides.color ?? {})) {
     if ((COLOR_ROLES as readonly string[]).includes(role) && hex) light[role] = hex.toLowerCase();
   }
+  if (Object.keys(overrides.color ?? {}).length) follow(tokens.color as Record<string, Record<string, string>>, overrides.color!);
   for (const f of ['heading', 'body'] as const) {
     const v = overrides.font?.[f];
     if (v) (tokens.font as JsonObject)[f] = v;

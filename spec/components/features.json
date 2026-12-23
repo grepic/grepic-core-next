@@ -1,0 +1,113 @@
+{
+  "$schema": "../schemas/component.schema.json",
+  "id": "features",
+  "version": "1.0.0",
+  "name": "Features and audiences",
+  "description": "Reasons to choose the business, capabilities, or paths for different audiences. Text, icons, pictures and links are edited on the page.",
+  "category": "content",
+  "variants": [
+    {
+      "id": "icons",
+      "name": "Icon columns"
+    },
+    {
+      "id": "pictures",
+      "name": "Picture cards"
+    },
+    {
+      "id": "panels",
+      "name": "Tall picture panels",
+      "description": "For two to four audiences"
+    },
+    {
+      "id": "split-list",
+      "name": "Heading beside a ruled list"
+    }
+  ],
+  "props": {
+    "type": "object",
+    "properties": {
+      "heading": {
+        "type": "string",
+        "maxLength": 160
+      },
+      "intro": {
+        "type": "string",
+        "maxLength": 600
+      },
+      "background": {
+        "type": "string",
+        "enum": [
+          "default",
+          "surface",
+          "primary",
+          "dark"
+        ],
+        "default": "default"
+      },
+      "anchor": {
+        "type": "string",
+        "pattern": "^([a-z][a-z0-9-]{0,40})?$"
+      },
+      "eyebrow": {
+        "type": "string",
+        "maxLength": 80,
+        "description": "Short line above the heading"
+      },
+      "items": {
+        "type": "array",
+        "maxItems": 8,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string",
+              "maxLength": 80
+            },
+            "text": {
+              "type": "string",
+              "maxLength": 300
+            },
+            "icon": {
+              "type": "string",
+              "maxLength": 30,
+              "description": "Icon name"
+            },
+            "image": {
+              "type": "integer",
+              "minimum": 0,
+              "description": "Media id"
+            },
+            "link": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "label": {
+                  "type": "string",
+                  "maxLength": 60
+                },
+                "url": {
+                  "type": "string",
+                  "maxLength": 500
+                }
+              }
+            }
+          }
+        }
+      },
+      "image": {
+        "type": "integer",
+        "minimum": 0,
+        "description": "Media id"
+      }
+    }
+  },
+  "source": {
+    "kind": "none"
+  },
+  "a11y": [
+    "Items are a list",
+    "Pictures are decorative unless the media item has alternative text"
+  ]
+}

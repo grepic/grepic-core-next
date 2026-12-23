@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/component.schema.json",
   "id": "stats",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Statistics",
   "description": "Numbers about the business. Enter only figures you can back up.",
   "category": "data",
@@ -13,6 +13,14 @@
     {
       "id": "cards",
       "name": "Cards"
+    },
+    {
+      "id": "split",
+      "name": "Large figures with rules"
+    },
+    {
+      "id": "photo",
+      "name": "Figures over a picture"
     }
   ],
   "props": {
@@ -61,6 +69,25 @@
             }
           }
         }
+      },
+      "eyebrow": {
+        "type": "string",
+        "maxLength": 80,
+        "description": "Short line above the heading"
+      },
+      "image": {
+        "type": "integer",
+        "minimum": 0,
+        "description": "Media id"
+      },
+      "sample": {
+        "type": "boolean",
+        "default": false,
+        "description": "These figures are samples: they show only while the site has sample content."
+      },
+      "text": {
+        "type": "string",
+        "maxLength": 400
       }
     }
   },

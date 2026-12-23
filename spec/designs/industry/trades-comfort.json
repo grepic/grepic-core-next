@@ -1,25 +1,120 @@
 {
   "$schema": "../../schemas/design-preset.schema.json",
   "id": "trades-comfort",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "name": "Comfort",
-  "description": "Fresh sky blue and warm orange with soft cards for heating, cooling and home comfort companies.",
+  "description": "Soft and friendly: rounded shapes, teal and coral, a floating menu and a mosaic of pictures and figures.",
   "scope": "industry",
   "industry": "trades",
-  "extends": "clean",
+  "homeLayout": "comfort",
+  "picture": "trades-thermostat",
   "tokens": {
     "color": {
       "light": {
-        "primary": "#0369a1",
-        "accent": "#c2410c"
+        "background": "#ffffff",
+        "surface": "#eef7f6",
+        "text": "#0f2f33",
+        "muted": "#4a6467",
+        "primary": "#0b7a75",
+        "onPrimary": "#ffffff",
+        "accent": "#ff8a5c",
+        "onAccent": "#111111",
+        "border": "#d1dddd",
+        "deep": "#0d3b40",
+        "onDeep": "#ffffff",
+        "accentLight": "#ff8a5c"
+      },
+      "dark": {
+        "background": "#061b1d",
+        "surface": "#172b2d",
+        "text": "#f3f4f6",
+        "muted": "#a7afb1",
+        "primary": "#4a9d99",
+        "onPrimary": "#111111",
+        "accent": "#ff8a5c",
+        "onAccent": "#111111",
+        "border": "#37494a",
+        "deep": "#041011",
+        "onDeep": "#ffffff",
+        "card": "#172b2d",
+        "accentLight": "#ff8a5c"
       }
     },
     "font": {
-      "heading": "jost"
+      "heading": "outfit",
+      "body": "dm-sans",
+      "baseSize": 17,
+      "scale": 1.26,
+      "headingWeight": 600,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "none",
+      "letterSpacing": -0.02,
+      "display": 1.12
+    },
+    "space": {
+      "unit": 4,
+      "section": "airy",
+      "container": 1280,
+      "gutter": 22
+    },
+    "radius": {
+      "small": 12,
+      "medium": 20,
+      "large": 30,
+      "button": "pill"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": true
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
     }
   },
+  "style": {
+    "card": "filled",
+    "headerSurface": "light",
+    "footerSurface": "light",
+    "heroOverlay": "none",
+    "imageShape": "rounded",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "center",
+    "eyebrow": "pill",
+    "texture": "none",
+    "buttonStyle": "solid"
+  },
   "components": {
-    "service-grid": "cards",
-    "testimonials": "cards"
+    "site-header": "boxed",
+    "hero": "bento",
+    "service-grid": "bento",
+    "project-portfolio": "strip",
+    "stats": "cards",
+    "testimonials": "wall",
+    "cta": "card",
+    "content-section": "image-right",
+    "features": "pictures",
+    "timeline": "steps",
+    "faq": "split",
+    "listing": "grid",
+    "posts-list": "cards",
+    "team": "cards",
+    "service-areas": "chips",
+    "quote-form": "steps",
+    "contact-form": "split-with-info",
+    "certifications": "logos",
+    "site-footer": "split-panel",
+    "entry-header": "band"
   }
 }

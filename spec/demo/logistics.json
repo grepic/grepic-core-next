@@ -1,0 +1,535 @@
+{
+  "version": "1.0.0",
+  "industry": "logistics",
+  "notice": "Demo content for previews. Every item is marked as demo and the site shows a notice until it is removed. Sample reviews, certificates and figures are placeholders, not real claims.",
+  "items": [
+    {
+      "type": "service",
+      "title": "Full truckload",
+      "order": 1,
+      "content": "Dedicated trailers, point to point, with one driver who knows the load.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Dedicated trailers, point to point, with one driver who knows the load.",
+      "fields": {
+        "summary": "Dedicated trailers, point to point, with one driver who knows the load.",
+        "icon": "truck"
+      },
+      "terms": {
+        "service_category": [
+          "Road"
+        ]
+      },
+      "media": "logistics-highway"
+    },
+    {
+      "type": "service",
+      "title": "Less-than-truckload",
+      "order": 2,
+      "content": "Share a trailer and pay for the space you use.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Share a trailer and pay for the space you use.",
+      "fields": {
+        "summary": "Share a trailer and pay for the space you use.",
+        "icon": "box"
+      },
+      "terms": {
+        "service_category": [
+          "Road"
+        ]
+      },
+      "media": "logistics-parcels"
+    },
+    {
+      "type": "service",
+      "title": "Warehousing",
+      "order": 3,
+      "content": "Pallet storage, cross-dock and order picking.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Pallet storage, cross-dock and order picking.",
+      "fields": {
+        "summary": "Pallet storage, cross-dock and order picking.",
+        "icon": "warehouse"
+      },
+      "terms": {
+        "service_category": [
+          "Storage"
+        ]
+      },
+      "media": "logistics-warehouse"
+    },
+    {
+      "type": "service",
+      "title": "Port drayage",
+      "order": 4,
+      "content": "Containers from ship to dock without extra days.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Containers from ship to dock without extra days.",
+      "fields": {
+        "summary": "Containers from ship to dock without extra days.",
+        "icon": "layers"
+      },
+      "terms": {
+        "service_category": [
+          "Intermodal"
+        ]
+      },
+      "media": "logistics-port"
+    },
+    {
+      "type": "service",
+      "title": "Dock and cross-dock",
+      "order": 5,
+      "content": "In one door, out the other, on the same shift.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "In one door, out the other, on the same shift.",
+      "fields": {
+        "summary": "In one door, out the other, on the same shift.",
+        "icon": "route"
+      },
+      "terms": {
+        "service_category": [
+          "Storage"
+        ]
+      },
+      "media": "logistics-docks"
+    },
+    {
+      "type": "service",
+      "title": "Dedicated fleet",
+      "order": 6,
+      "content": "Trucks and drivers in your colours, on your schedule.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Trucks and drivers in your colours, on your schedule.",
+      "fields": {
+        "summary": "Trucks and drivers in your colours, on your schedule.",
+        "icon": "users"
+      },
+      "terms": {
+        "service_category": [
+          "Road"
+        ]
+      },
+      "media": "logistics-aerial"
+    },
+    {
+      "type": "project",
+      "title": "Sample lane: Midwest to coast",
+      "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "fields": {
+        "location": "Consumer goods",
+        "duration": "Weekly"
+      },
+      "terms": {
+        "project_type": [
+          "Truckload"
+        ]
+      },
+      "media": "logistics-highway"
+    },
+    {
+      "type": "project",
+      "title": "Sample case: seasonal warehouse",
+      "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "fields": {
+        "location": "Retail chain",
+        "duration": "4 months a year"
+      },
+      "terms": {
+        "project_type": [
+          "Warehousing"
+        ]
+      },
+      "media": "logistics-warehouse"
+    },
+    {
+      "type": "project",
+      "title": "Sample case: port programme",
+      "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "fields": {
+        "location": "Importer",
+        "duration": "Ongoing"
+      },
+      "terms": {
+        "project_type": [
+          "Drayage"
+        ]
+      },
+      "media": "logistics-port"
+    },
+    {
+      "type": "project",
+      "title": "Sample case: overnight cross-dock",
+      "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "fields": {
+        "location": "Parcel carrier",
+        "duration": "Daily"
+      },
+      "terms": {
+        "project_type": [
+          "Cross-dock"
+        ]
+      },
+      "media": "logistics-docks-aerial"
+    },
+    {
+      "type": "project",
+      "title": "Sample case: dedicated trucks",
+      "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "fields": {
+        "location": "Building materials",
+        "duration": "Ongoing"
+      },
+      "terms": {
+        "project_type": [
+          "Dedicated"
+        ]
+      },
+      "media": "logistics-aerial"
+    },
+    {
+      "type": "vehicle",
+      "title": "Sample: 53' dry van",
+      "content": "A sample entry. Replace it with your own.",
+      "excerpt": "A sample entry. Replace it with your own.",
+      "fields": {
+        "vehicle_type": "Dry van",
+        "capacity": "45,000 lb",
+        "count": "240"
+      },
+      "media": "logistics-highway"
+    },
+    {
+      "type": "vehicle",
+      "title": "Sample: container chassis",
+      "content": "A sample entry. Replace it with your own.",
+      "excerpt": "A sample entry. Replace it with your own.",
+      "fields": {
+        "vehicle_type": "Chassis",
+        "capacity": "20' to 45'",
+        "count": "60"
+      },
+      "media": "logistics-port"
+    },
+    {
+      "type": "vehicle",
+      "title": "Sample: day cab",
+      "content": "A sample entry. Replace it with your own.",
+      "excerpt": "A sample entry. Replace it with your own.",
+      "fields": {
+        "vehicle_type": "Tractor",
+        "capacity": "Regional",
+        "count": "45"
+      },
+      "media": "logistics-docks"
+    },
+    {
+      "type": "vehicle",
+      "title": "Sample: sleeper tractor",
+      "content": "A sample entry. Replace it with your own.",
+      "excerpt": "A sample entry. Replace it with your own.",
+      "fields": {
+        "vehicle_type": "Tractor",
+        "capacity": "Long haul",
+        "count": "135"
+      },
+      "media": "logistics-sunset"
+    },
+    {
+      "type": "job",
+      "title": "Sample job: regional driver",
+      "content": "A sample job opening. Replace it with a real one: duties, schedule, pay and how to apply.",
+      "fields": {
+        "location": "Riverbend",
+        "employment_type": "FULL_TIME"
+      }
+    },
+    {
+      "type": "job",
+      "title": "Sample job: warehouse lead, night shift",
+      "content": "A sample job opening. Replace it with a real one: duties, schedule, pay and how to apply.",
+      "fields": {
+        "location": "Oak Hollow",
+        "employment_type": "FULL_TIME"
+      }
+    },
+    {
+      "type": "job",
+      "title": "Sample job: dispatcher",
+      "content": "A sample job opening. Replace it with a real one: duties, schedule, pay and how to apply.",
+      "fields": {
+        "location": "Riverbend",
+        "employment_type": "FULL_TIME"
+      }
+    },
+    {
+      "type": "testimonial",
+      "title": "Sample review 1",
+      "content": "This is a sample review that shows the layout. Replace it with words from a real customer who agreed to be quoted.",
+      "fields": {
+        "author_name": "Sample customer 1",
+        "author_role": "Replace before launch",
+        "rating": "5",
+        "source": "direct",
+        "consent": "1"
+      }
+    },
+    {
+      "type": "testimonial",
+      "title": "Sample review 2",
+      "content": "A short sample. Real reviews work best when they name the job and the result.",
+      "fields": {
+        "author_name": "Sample customer 2",
+        "author_role": "Replace before launch",
+        "rating": "5",
+        "source": "direct",
+        "consent": "1"
+      }
+    },
+    {
+      "type": "testimonial",
+      "title": "Sample review 3",
+      "content": "Sample text in the length of a typical review, so you can see how the design handles two or three sentences. Replace it before launch.",
+      "fields": {
+        "author_name": "Sample customer 3",
+        "author_role": "Replace before launch",
+        "rating": "5",
+        "source": "direct",
+        "consent": "1"
+      }
+    },
+    {
+      "type": "testimonial",
+      "title": "Sample review 4",
+      "content": "One more sample review for the wall layout.",
+      "fields": {
+        "author_name": "Sample customer 4",
+        "author_role": "Replace before launch",
+        "rating": "5",
+        "source": "direct",
+        "consent": "1"
+      }
+    },
+    {
+      "type": "certification",
+      "title": "Sample: operating authority",
+      "content": "Replace with your real document.",
+      "fields": {
+        "issuer": "Replace with the issuer",
+        "number": "SAMPLE"
+      }
+    },
+    {
+      "type": "certification",
+      "title": "Sample: cargo insurance",
+      "content": "Replace with your real document.",
+      "fields": {
+        "issuer": "Replace with the issuer",
+        "number": "SAMPLE"
+      }
+    },
+    {
+      "type": "certification",
+      "title": "Sample: safety rating",
+      "content": "Replace with your real document.",
+      "fields": {
+        "issuer": "Replace with the issuer",
+        "number": "SAMPLE"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: owner",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Owner"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: operations lead",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Operations"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: customer contact",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Customer contact"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: crew lead",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Crew lead"
+      }
+    },
+    {
+      "type": "faq",
+      "title": "What do you need for a rate?",
+      "order": 1,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "Do you carry temperature-controlled freight?",
+      "order": 2,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "How do I track a load?",
+      "order": 3,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "What insurance do you carry?",
+      "order": 4,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "How soon can you pick up?",
+      "order": 5,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Riverbend",
+      "order": 1,
+      "content": "A sample service area. Describe what you do in Riverbend, how fast you can be there and one job you finished nearby.",
+      "excerpt": "Sample service area.",
+      "fields": {
+        "city": "Riverbend",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Oak Hollow",
+      "order": 2,
+      "content": "A sample service area. Describe what you do in Oak Hollow, how fast you can be there and one job you finished nearby.",
+      "excerpt": "Sample service area.",
+      "fields": {
+        "city": "Oak Hollow",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Millbrook",
+      "order": 3,
+      "content": "A sample service area. Describe what you do in Millbrook, how fast you can be there and one job you finished nearby.",
+      "excerpt": "Sample service area.",
+      "fields": {
+        "city": "Millbrook",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Stone Ridge",
+      "order": 4,
+      "content": "A sample service area. Describe what you do in Stone Ridge, how fast you can be there and one job you finished nearby.",
+      "excerpt": "Sample service area.",
+      "fields": {
+        "city": "Stone Ridge",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Cedar Point",
+      "order": 5,
+      "content": "A sample service area. Describe what you do in Cedar Point, how fast you can be there and one job you finished nearby.",
+      "excerpt": "Sample service area.",
+      "fields": {
+        "city": "Cedar Point",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Fairhaven",
+      "order": 6,
+      "content": "A sample service area. Describe what you do in Fairhaven, how fast you can be there and one job you finished nearby.",
+      "excerpt": "Sample service area.",
+      "fields": {
+        "city": "Fairhaven",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Eastgate",
+      "order": 7,
+      "content": "A sample service area. Describe what you do in Eastgate, how fast you can be there and one job you finished nearby.",
+      "excerpt": "Sample service area.",
+      "fields": {
+        "city": "Eastgate",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Lakeview",
+      "order": 8,
+      "content": "A sample service area. Describe what you do in Lakeview, how fast you can be there and one job you finished nearby.",
+      "excerpt": "Sample service area.",
+      "fields": {
+        "city": "Lakeview",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "post",
+      "title": "What to write on a rate request",
+      "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
+      "excerpt": "A sample article that shows the layout. Replace it with your own.",
+      "media": "logistics-parcels"
+    },
+    {
+      "type": "post",
+      "title": "Detention: how to avoid it",
+      "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
+      "excerpt": "A sample article that shows the layout. Replace it with your own.",
+      "media": "logistics-docks"
+    },
+    {
+      "type": "post",
+      "title": "When a dedicated truck makes sense",
+      "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
+      "excerpt": "A sample article that shows the layout. Replace it with your own.",
+      "media": "logistics-aerial"
+    }
+  ]
+}

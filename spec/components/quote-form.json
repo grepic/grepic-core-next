@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/component.schema.json",
   "id": "quote-form",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Quote request form",
   "description": "Quote request with service, address, budget and timeline, saved as a lead.",
   "category": "conversion",
@@ -13,6 +13,12 @@
     {
       "id": "compact",
       "name": "Compact with fewer fields"
+    },
+    {
+      "id": "steps",
+      "name": "Three short steps",
+      "description": "Steps with a progress line; one long form without JavaScript",
+      "script": true
     }
   ],
   "props": {
@@ -67,6 +73,11 @@
           "type": "string",
           "maxLength": 40
         }
+      },
+      "eyebrow": {
+        "type": "string",
+        "maxLength": 80,
+        "description": "Short line above the heading"
       }
     }
   },

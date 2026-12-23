@@ -4,7 +4,10 @@
 
 import { COLOR_ROLES, type JsonObject } from './presets.ts';
 
-export interface Font { id: string; family: string; fallback: string; file: string; weights: string }
+export interface Font { id: string; family: string; fallback: string; file: string; weights: string; ext?: string; stretch?: string }
+
+/** Letters covered by the "ext" font files. */
+const EXT_RANGE = 'U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF';
 
 const SPACE_STEPS = [1, 2, 3, 4, 6, 8, 12, 16];
 const SECTION: Record<string, [number, number]> = { compact: [2.5, 4], regular: [3.5, 6], airy: [4.5, 8.5] };
@@ -40,6 +43,17 @@ function n(v: unknown): number {
   return typeof v === 'number' ? v : Number(v ?? 0);
 }
 
+/** Optional colour roles, worked out from the required ones when a preset leaves them out. */
+function derived(c: Record<string, string>, dark: boolean): Record<string, string> {
+  return {
+    '--gc-color-deep': (c.deep ?? (dark ? c.surface : c.text)).toLowerCase(),
+    '--gc-color-on-deep': (c.onDeep ?? (dark ? c.text : c.background)).toLowerCase(),
+    '--gc-color-accent-light': (c.accentLight ?? c.accent).toLowerCase(),
+    '--gc-color-card': (c.card ?? (dark ? c.surface : c.background)).toLowerCase(),
+    '--gc-color-star': (c.star ?? (dark ? '#f5b301' : '#a15c00')).toLowerCase(),
+  };
+}
+
 export class TokenCompiler {
   private fonts: Map<string, Font>;
 
@@ -57,12 +71,15 @@ export class TokenCompiler {
     const t = preset.tokens as any;
     const vars: Record<string, string> = {};
     for (const role of COLOR_ROLES) vars[`--gc-color-${kebab(role)}`] = String(t.color.light[role]).toLowerCase();
+    Object.assign(vars, derived(t.color.light, false));
     vars['--gc-font-heading'] = this.family(t.font.heading);
     vars['--gc-font-body'] = this.family(t.font.body);
     vars['--gc-font-weight-heading'] = String(t.font.headingWeight);
     vars['--gc-font-weight-body'] = String(t.font.bodyWeight ?? 400);
     vars['--gc-line-height'] = num(n(t.font.lineHeight));
     vars['--gc-heading-case'] = t.font.headingCase ?? 'none';
+    vars['--gc-heading-stretch'] = Math.trunc(n(t.font.stretch ?? 100)) + '%';
+    vars['--gc-display'] = num(n(t.font.display ?? 1));
     vars['--gc-letter-spacing'] = num(n(t.font.letterSpacing ?? 0)) + 'em';
     const base = n(t.font.baseSize);
     const scale = n(t.font.scale);
@@ -97,7 +114,7 @@ export class TokenCompiler {
     const dark = (preset.tokens as any).color.dark;
     const vars: Record<string, string> = {};
     for (const role of COLOR_ROLES) vars[`--gc-color-${kebab(role)}`] = String(dark[role]).toLowerCase();
-    return vars;
+    return { ...vars, ...derived(dark, true) };
   }
 
   /** Complete stylesheet. fontUrl is the folder holding the woff2 files, with a trailing slash. */
@@ -105,7 +122,11 @@ export class TokenCompiler {
     let css = '';
     for (const id of (preset.fonts as string[]) ?? []) {
       const f = this.fonts.get(id);
-      if (f) css += `@font-face{font-family:"${f.family}";font-style:normal;font-display:swap;font-weight:${f.weights};src:url("${fontUrl}${f.file}") format("woff2");}\n`;
+      if (!f) continue;
+      const face = `font-family:"${f.family}";font-style:normal;font-display:swap;font-weight:${f.weights};${f.stretch ? `font-stretch:${f.stretch};` : ''}`;
+      css += `@font-face{${face}src:url("${fontUrl}${f.file}") format("woff2");}\n`;
+      // Accented letters of other languages load only when a page uses them.
+      if (f.ext) css += `@font-face{${face}src:url("${fontUrl}${f.ext}") format("woff2");unicode-range:${EXT_RANGE};}\n`;
     }
     const decl = (v: Record<string, string>) => Object.entries(v).map(([k, x]) => `${k}:${x};`).join('');
     const vars = this.variables(preset);

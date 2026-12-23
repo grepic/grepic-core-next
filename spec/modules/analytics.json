@@ -3,13 +3,47 @@
   "id": "analytics",
   "version": "1.0.0",
   "name": "Analytics",
-  "description": "Privacy-friendly analytics with consent and conversion tracking.",
+  "description": "Google Analytics 4, Google Tag Manager or Plausible, loaded only after the visitor agrees where that is needed, with conversions for forms, calls and emails.",
   "category": "integration",
-  "status": "planned",
+  "status": "stable",
   "phase": 2,
   "platforms": {
-    "wordpress": "planned",
+    "wordpress": "implemented",
     "drupal": "planned",
     "next": "planned"
+  },
+  "settings": {
+    "type": "object",
+    "properties": {
+      "provider": {
+        "type": "string",
+        "enum": [
+          "none",
+          "ga4",
+          "gtm",
+          "plausible"
+        ],
+        "default": "none",
+        "title": "Tool"
+      },
+      "trackingId": {
+        "type": "string",
+        "maxLength": 80,
+        "default": "",
+        "title": "ID",
+        "description": "G-XXXXXXX, GTM-XXXXXXX or the domain in Plausible."
+      },
+      "consentText": {
+        "type": "string",
+        "maxLength": 300,
+        "default": "",
+        "title": "Text of the cookie question"
+      },
+      "trackTeam": {
+        "type": "boolean",
+        "default": false,
+        "title": "Also count people who are signed in and can edit"
+      }
+    }
   }
 }

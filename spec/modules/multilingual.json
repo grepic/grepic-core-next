@@ -3,13 +3,45 @@
   "id": "multilingual",
   "version": "1.0.0",
   "name": "Multilingual content",
-  "description": "Translated content and language switching.",
+  "description": "Pages, menus, header and footer in more languages, each under its own address (/es/…), with a language switcher and hreflang links for search engines.",
   "category": "platform",
-  "status": "planned",
-  "phase": 3,
+  "status": "stable",
+  "phase": 2,
   "platforms": {
-    "wordpress": "planned",
+    "wordpress": "implemented",
     "drupal": "planned",
     "next": "planned"
+  },
+  "settings": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "languages": {
+        "type": "array",
+        "title": "Languages, main language first",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "code"
+          ],
+          "properties": {
+            "code": {
+              "type": "string",
+              "pattern": "^[a-z]{2}$"
+            },
+            "name": {
+              "type": "string",
+              "maxLength": 40
+            },
+            "locale": {
+              "type": "string",
+              "maxLength": 12
+            }
+          }
+        },
+        "default": []
+      }
+    }
   }
 }

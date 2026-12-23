@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/industry-profile.schema.json",
   "id": "construction",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "name": "Construction & General Contractors",
   "status": "ready",
   "description": "General contractors, home builders, remodellers and roofers. Sells trust and finished work, converts with quote requests.",
@@ -62,13 +62,19 @@
       "quote-requests",
       "seo",
       "local-seo",
+      "redirects",
+      "media-optimization",
       "security"
     ],
     "optional": [
       "careers",
       "equipment",
       "documents",
-      "events"
+      "events",
+      "multilingual",
+      "analytics",
+      "external-api",
+      "job-applications"
     ]
   },
   "fields": {
@@ -82,6 +88,21 @@
         "key": "permit_number",
         "label": "Permit number (if public)",
         "type": "text"
+      },
+      {
+        "key": "architect",
+        "label": "Architect",
+        "type": "text"
+      },
+      {
+        "key": "delivery",
+        "label": "Delivery method",
+        "type": "select",
+        "options": {
+          "design-bid-build": "Design-bid-build",
+          "design-build": "Design-build",
+          "cm-at-risk": "Construction management"
+        }
       }
     ],
     "service": [
@@ -128,17 +149,777 @@
     {
       "label": "Contact",
       "page": "contact"
-    },
-    {
-      "label": "Get a quote",
-      "page": "quote"
     }
   ],
+  "menus": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "description": "Main pages in one row, the rest under About.",
+      "items": [
+        {
+          "label": "Services",
+          "page": "services"
+        },
+        {
+          "label": "Projects",
+          "page": "projects"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "Service areas",
+              "page": "service-areas"
+            },
+            {
+              "label": "FAQ",
+              "page": "faq"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "mega",
+      "name": "Wide menu with services",
+      "description": "Services and areas open as a wide panel with live links to your content.",
+      "header": "mega",
+      "items": [
+        {
+          "label": "Services",
+          "page": "services",
+          "source": "services"
+        },
+        {
+          "label": "Projects",
+          "page": "projects"
+        },
+        {
+          "label": "Service areas",
+          "page": "service-areas",
+          "source": "service-areas"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "FAQ",
+              "page": "faq"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "short",
+      "name": "Short menu",
+      "description": "Four links for one-page and campaign sites.",
+      "items": [
+        {
+          "label": "Services",
+          "page": "services"
+        },
+        {
+          "label": "Projects",
+          "page": "projects"
+        },
+        {
+          "label": "About",
+          "page": "about"
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    }
+  ],
+  "chrome": {
+    "topText": "Homes, offices and additions",
+    "ctaLabel": "Get a quote",
+    "ctaPage": "quote",
+    "secondaryLabel": "Contact",
+    "secondaryPage": "contact",
+    "footerHeading": "Have plans? Let us price them.",
+    "footerText": "One contractor for the whole job, with a clear scope from the start."
+  },
   "pages": [
     {
       "slug": "",
       "title": "Home",
       "layouts": [
+        {
+          "id": "foundation",
+          "name": "Foundation",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "General contractor",
+                "heading": "We build what you will use for decades",
+                "text": "Homes, offices and additions with one crew, one schedule and one written price.",
+                "primary": {
+                  "label": "Get a quote",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "See our projects",
+                  "url": "/projects/"
+                },
+                "highlights": [
+                  "Written scope and price",
+                  "Weekly site updates"
+                ]
+              },
+              "media": {
+                "image": "construction-site"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "What we build",
+                "heading": "From the ground to the ridge",
+                "intro": "One contractor for the whole job, with a clear scope from the start.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "stats",
+              "props": {
+                "heading": "The company in numbers",
+                "text": "Replace these sample figures with ones you can back up.",
+                "background": "dark",
+                "items": [
+                  {
+                    "value": "25+",
+                    "label": "years of building"
+                  },
+                  {
+                    "value": "340",
+                    "label": "projects handed over"
+                  },
+                  {
+                    "value": "48",
+                    "label": "people on our crews"
+                  },
+                  {
+                    "value": "96%",
+                    "label": "finished on the agreed date"
+                  }
+                ],
+                "sample": true
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "About us",
+                "heading": "The people behind the building",
+                "text": "Tell your story here: who founded the company, what you build best and why clients come back.\n\nKeep it short and concrete. A photo of your own crew works better than any slogan.",
+                "points": [
+                  "Say what you do yourself",
+                  "Name the people clients will meet",
+                  "Show the area you cover"
+                ],
+                "link": {
+                  "label": "More about us",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "construction-framing-detail"
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "eyebrow": "Recent work",
+                "heading": "Projects we are proud to show",
+                "count": 4,
+                "link": {
+                  "label": "All projects",
+                  "url": "/projects/"
+                }
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "eyebrow": "The process",
+                "heading": "How a project runs",
+                "background": "surface",
+                "items": [
+                  {
+                    "title": "Tell us your plans",
+                    "text": "A short call or a form is enough to start."
+                  },
+                  {
+                    "title": "Get a written estimate",
+                    "text": "Scope, price and dates in one document."
+                  },
+                  {
+                    "title": "We build",
+                    "text": "Weekly updates with photos from the site."
+                  },
+                  {
+                    "title": "Final walkthrough",
+                    "text": "Nothing is finished until you say so."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Clients",
+                "heading": "What clients say",
+                "count": 3
+              }
+            },
+            {
+              "component": "service-areas",
+              "props": {
+                "eyebrow": "Where we work",
+                "heading": "Building across the region",
+                "intro": "Ask us if your town is not on the list.",
+                "count": 12,
+                "link": {
+                  "label": "All service areas",
+                  "url": "/service-areas/"
+                }
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Next step",
+                "heading": "Have plans? Let us price them.",
+                "text": "Send the drawings or just an idea. You get a written answer, not a sales call.",
+                "primary": {
+                  "label": "Get a quote",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              },
+              "media": {
+                "image": "construction-dusk"
+              }
+            }
+          ]
+        },
+        {
+          "id": "blueprint",
+          "name": "Blueprint",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Design and build",
+                "heading": "Drawn with care. Built to the millimetre.",
+                "text": "We join the architect, the engineer and the crew in one team, so the building matches the drawing.",
+                "primary": {
+                  "label": "Start a project",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "View work",
+                  "url": "/projects/"
+                },
+                "stats": [
+                  {
+                    "value": "25+",
+                    "label": "years of building"
+                  },
+                  {
+                    "value": "340",
+                    "label": "projects handed over"
+                  },
+                  {
+                    "value": "48",
+                    "label": "people on our crews"
+                  },
+                  {
+                    "value": "96%",
+                    "label": "finished on the agreed date"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "construction-aerial"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "What we build",
+                "heading": "From the ground to the ridge",
+                "intro": "One contractor for the whole job, with a clear scope from the start.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "eyebrow": "Recent work",
+                "heading": "Projects we are proud to show",
+                "background": "surface",
+                "count": 5,
+                "link": {
+                  "label": "All projects",
+                  "url": "/projects/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "variant": "split-list",
+              "props": {
+                "eyebrow": "The way we work",
+                "heading": "Four stages, no surprises",
+                "items": [
+                  {
+                    "title": "Site visit",
+                    "text": "We measure, take photos and listen before we quote."
+                  },
+                  {
+                    "title": "Drawings and permits",
+                    "text": "We coordinate the architect, the engineer and the city."
+                  },
+                  {
+                    "title": "Building",
+                    "text": "A fixed crew, a clean site and one point of contact."
+                  },
+                  {
+                    "title": "Handover",
+                    "text": "A final walk, a full file of documents and a warranty visit."
+                  }
+                ]
+              },
+              "media": {
+                "image": "construction-plans"
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "About us",
+                "heading": "The people behind the building",
+                "text": "Tell your story here: who founded the company, what you build best and why clients come back.\n\nKeep it short and concrete. A photo of your own crew works better than any slogan.",
+                "points": [
+                  "Say what you do yourself",
+                  "Name the people clients will meet",
+                  "Show the area you cover"
+                ],
+                "link": {
+                  "label": "More about us",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "construction-frame"
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "Before you build",
+                "background": "surface",
+                "count": 5
+              }
+            },
+            {
+              "component": "service-areas",
+              "props": {
+                "eyebrow": "Where we work",
+                "heading": "Building across the region",
+                "intro": "Ask us if your town is not on the list.",
+                "count": 12,
+                "link": {
+                  "label": "All service areas",
+                  "url": "/service-areas/"
+                }
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Next step",
+                "heading": "Have plans? Let us price them.",
+                "text": "Send the drawings or just an idea. You get a written answer, not a sales call.",
+                "primary": {
+                  "label": "Get a quote",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "ironworks",
+          "name": "Ironworks",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Commercial construction",
+                "heading": "Steel. Concrete. Deadlines met.",
+                "text": "Structures, shells and complete buildings for owners who need a date they can rely on.",
+                "primary": {
+                  "label": "Request a bid",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "Our work",
+                  "url": "/projects/"
+                },
+                "stats": [
+                  {
+                    "value": "25+",
+                    "label": "years of building"
+                  },
+                  {
+                    "value": "340",
+                    "label": "projects handed over"
+                  },
+                  {
+                    "value": "48",
+                    "label": "people on our crews"
+                  },
+                  {
+                    "value": "96%",
+                    "label": "finished on the agreed date"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "construction-dusk"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "What we build",
+                "heading": "From the ground to the ridge",
+                "intro": "One contractor for the whole job, with a clear scope from the start.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "About us",
+                "heading": "The people behind the building",
+                "text": "Tell your story here: who founded the company, what you build best and why clients come back.\n\nKeep it short and concrete. A photo of your own crew works better than any slogan.",
+                "background": "surface",
+                "points": [
+                  "Say what you do yourself",
+                  "Name the people clients will meet",
+                  "Show the area you cover"
+                ],
+                "link": {
+                  "label": "More about us",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "construction-lookup"
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "eyebrow": "Recent work",
+                "heading": "Projects we are proud to show",
+                "count": 5,
+                "link": {
+                  "label": "All projects",
+                  "url": "/projects/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "props": {
+                "eyebrow": "Who we build for",
+                "heading": "Start where you are",
+                "background": "surface",
+                "items": [
+                  {
+                    "title": "Homeowners",
+                    "text": "New homes, additions and remodels.",
+                    "link": {
+                      "label": "Plan a home project",
+                      "url": "/services/"
+                    }
+                  },
+                  {
+                    "title": "Businesses",
+                    "text": "Offices, retail and medical fit-outs.",
+                    "link": {
+                      "label": "See commercial work",
+                      "url": "/projects/"
+                    }
+                  },
+                  {
+                    "title": "Architects",
+                    "text": "Early pricing and buildability advice.",
+                    "link": {
+                      "label": "Start a conversation",
+                      "url": "/contact/"
+                    }
+                  }
+                ]
+              },
+              "media": {
+                "items": [
+                  "construction-house",
+                  "construction-lookup",
+                  "construction-plans"
+                ]
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Clients",
+                "heading": "What clients say",
+                "count": 1
+              }
+            },
+            {
+              "component": "stats",
+              "props": {
+                "heading": "The company in numbers",
+                "text": "Replace these sample figures with ones you can back up.",
+                "items": [
+                  {
+                    "value": "25+",
+                    "label": "years of building"
+                  },
+                  {
+                    "value": "340",
+                    "label": "projects handed over"
+                  },
+                  {
+                    "value": "48",
+                    "label": "people on our crews"
+                  },
+                  {
+                    "value": "96%",
+                    "label": "finished on the agreed date"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "construction-aerial"
+              }
+            },
+            {
+              "component": "posts-list",
+              "props": {
+                "eyebrow": "News",
+                "heading": "Notes from the site",
+                "count": 4,
+                "link": {
+                  "label": "All articles",
+                  "url": "/news/"
+                }
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Next step",
+                "heading": "Have plans? Let us price them.",
+                "text": "Send the drawings or just an idea. You get a written answer, not a sales call.",
+                "primary": {
+                  "label": "Get a quote",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              },
+              "media": {
+                "image": "construction-site"
+              }
+            }
+          ]
+        },
+        {
+          "id": "heritage",
+          "name": "Heritage",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Custom homes and careful remodels",
+                "heading": "A house should feel like it has always been yours",
+                "text": "We build a small number of homes each year and give every one the time it needs.",
+                "primary": {
+                  "label": "Talk to us",
+                  "url": "/contact/"
+                },
+                "secondary": {
+                  "label": "Homes we built",
+                  "url": "/projects/"
+                }
+              },
+              "media": {
+                "image": "construction-house"
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "eyebrow": "Recent work",
+                "heading": "Projects we are proud to show",
+                "count": 3,
+                "link": {
+                  "label": "All projects",
+                  "url": "/projects/"
+                }
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "What we build",
+                "heading": "From the ground to the ridge",
+                "intro": "One contractor for the whole job, with a clear scope from the start.",
+                "background": "surface",
+                "count": 4,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "About us",
+                "heading": "The people behind the building",
+                "text": "Tell your story here: who founded the company, what you build best and why clients come back.\n\nKeep it short and concrete. A photo of your own crew works better than any slogan.",
+                "points": [
+                  "Say what you do yourself",
+                  "Name the people clients will meet",
+                  "Show the area you cover"
+                ],
+                "link": {
+                  "label": "More about us",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "construction-kitchen"
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Clients",
+                "heading": "What clients say",
+                "background": "dark",
+                "count": 1
+              }
+            },
+            {
+              "component": "features",
+              "variant": "split-list",
+              "props": {
+                "eyebrow": "The way we work",
+                "heading": "Four stages, no surprises",
+                "items": [
+                  {
+                    "title": "Site visit",
+                    "text": "We measure, take photos and listen before we quote."
+                  },
+                  {
+                    "title": "Drawings and permits",
+                    "text": "We coordinate the architect, the engineer and the city."
+                  },
+                  {
+                    "title": "Building",
+                    "text": "A fixed crew, a clean site and one point of contact."
+                  },
+                  {
+                    "title": "Handover",
+                    "text": "A final walk, a full file of documents and a warranty visit."
+                  }
+                ]
+              },
+              "media": {
+                "image": "construction-framing-detail"
+              }
+            },
+            {
+              "component": "posts-list",
+              "props": {
+                "eyebrow": "News",
+                "heading": "Notes from the site",
+                "background": "surface",
+                "count": 3,
+                "link": {
+                  "label": "All articles",
+                  "url": "/news/"
+                }
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Next step",
+                "heading": "Have plans? Let us price them.",
+                "text": "Send the drawings or just an idea. You get a written answer, not a sales call.",
+                "primary": {
+                  "label": "Get a quote",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        },
         {
           "id": "showcase",
           "name": "Showcase: work first",
@@ -275,8 +1056,8 @@
       ],
       "required": true,
       "seo": {
-        "title": "General contractor",
-        "description": "Residential and commercial construction, renovations and additions."
+        "title": "From the ground to the ridge",
+        "description": "One contractor for the whole job, with a clear scope from the start."
       }
     },
     {
@@ -285,14 +1066,15 @@
       "layouts": [
         {
           "id": "grid",
-          "name": "Grid",
+          "name": "Services and process",
           "sections": [
             {
               "component": "hero",
               "variant": "minimal",
               "props": {
-                "heading": "Our services",
-                "intro": "From the first sketch to the final walkthrough."
+                "heading": "From the ground to the ridge",
+                "intro": "One contractor for the whole job, with a clear scope from the start.",
+                "background": "dark"
               }
             },
             {
@@ -303,14 +1085,39 @@
               }
             },
             {
-              "component": "cta",
-              "variant": "band",
+              "component": "timeline",
               "props": {
-                "heading": "Not sure what you need?",
+                "heading": "How a project runs",
+                "items": [
+                  {
+                    "title": "Tell us your plans",
+                    "text": "A short call or a form is enough to start."
+                  },
+                  {
+                    "title": "Get a written estimate",
+                    "text": "Scope, price and dates in one document."
+                  },
+                  {
+                    "title": "We build",
+                    "text": "Weekly updates with photos from the site."
+                  },
+                  {
+                    "title": "Final walkthrough",
+                    "text": "Nothing is finished until you say so."
+                  }
+                ],
+                "background": "surface"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Have plans? Let us price them.",
                 "primary": {
-                  "label": "Ask us",
-                  "url": "/contact/"
-                }
+                  "label": "Get a quote",
+                  "url": "/quote/"
+                },
+                "showPhone": true
               }
             }
           ]
@@ -318,8 +1125,8 @@
       ],
       "required": true,
       "seo": {
-        "title": "Construction services",
-        "description": "Construction, renovation and remodelling services."
+        "title": "Construction & General Contractors services",
+        "description": "One contractor for the whole job, with a clear scope from the start."
       }
     },
     {
@@ -334,8 +1141,8 @@
               "component": "hero",
               "variant": "minimal",
               "props": {
-                "heading": "Our projects",
-                "intro": "A selection of finished work."
+                "heading": "Projects we are proud to show",
+                "background": "dark"
               }
             },
             {
@@ -346,21 +1153,21 @@
             },
             {
               "component": "cta",
-              "variant": "band",
               "props": {
-                "heading": "Have a project like this?",
+                "heading": "Have plans? Let us price them.",
                 "primary": {
                   "label": "Get a quote",
                   "url": "/quote/"
-                }
+                },
+                "showPhone": true
               }
             }
           ]
         }
       ],
       "seo": {
-        "title": "Projects",
-        "description": "Finished construction projects with photos."
+        "title": "Projects we are proud to show",
+        "description": "Finished work with photos and details."
       }
     },
     {
@@ -375,58 +1182,85 @@
               "component": "hero",
               "variant": "minimal",
               "props": {
-                "heading": "About us"
+                "heading": "The people behind the building",
+                "background": "dark"
               }
             },
             {
               "component": "content-section",
               "variant": "image-right",
               "props": {
-                "heading": "Built on our word",
-                "text": "Tell your story here: when the company started, who leads it and how you work."
+                "heading": "Our story",
+                "text": "Tell your story here: who founded the company, what you build best and why clients come back.\n\nKeep it short and concrete. A photo of your own crew works better than any slogan.",
+                "points": [
+                  "Say what you do yourself",
+                  "Name the people clients will meet",
+                  "Show the area you cover"
+                ]
+              },
+              "media": {
+                "image": "construction-lookup"
               }
             },
             {
-              "component": "stats",
-              "variant": "band",
+              "component": "features",
+              "variant": "icons",
               "props": {
-                "items": []
+                "heading": "Building should feel calm",
+                "items": [
+                  {
+                    "icon": "ruler",
+                    "title": "One written scope",
+                    "text": "You see every line of the work and its price before you sign."
+                  },
+                  {
+                    "icon": "calendar",
+                    "title": "A schedule you can check",
+                    "text": "Weekly updates show what is done and what comes next."
+                  },
+                  {
+                    "icon": "hardhat",
+                    "title": "A lead on site every day",
+                    "text": "One person knows your job and answers your calls."
+                  },
+                  {
+                    "icon": "shield",
+                    "title": "Clean handover",
+                    "text": "We walk the building with you and close every open item."
+                  }
+                ],
+                "background": "surface"
               }
             },
             {
               "component": "timeline",
-              "variant": "vertical",
               "props": {
                 "heading": "How a project runs",
                 "items": [
                   {
-                    "label": "1",
-                    "title": "Site visit",
-                    "text": "We look at the site and listen to what you want."
+                    "title": "Tell us your plans",
+                    "text": "A short call or a form is enough to start."
                   },
                   {
-                    "label": "2",
-                    "title": "Written estimate",
-                    "text": "You get a clear scope, price and schedule."
+                    "title": "Get a written estimate",
+                    "text": "Scope, price and dates in one document."
                   },
                   {
-                    "label": "3",
-                    "title": "Build",
-                    "text": "One project lead keeps you updated every week."
+                    "title": "We build",
+                    "text": "Weekly updates with photos from the site."
                   },
                   {
-                    "label": "4",
-                    "title": "Walkthrough",
-                    "text": "We finish the punch list together."
+                    "title": "Final walkthrough",
+                    "text": "Nothing is finished until you say so."
                   }
                 ]
               }
             },
             {
               "component": "team",
-              "variant": "cards",
               "props": {
-                "heading": "Our team"
+                "heading": "The team",
+                "background": "surface"
               }
             },
             {
@@ -435,10 +1269,25 @@
               "props": {
                 "heading": "Licences and insurance"
               }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Have plans? Let us price them.",
+                "primary": {
+                  "label": "Get a quote",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
             }
           ]
         }
-      ]
+      ],
+      "seo": {
+        "title": "About us",
+        "description": "Who we are and how we work."
+      }
     },
     {
       "slug": "service-areas",
@@ -446,18 +1295,23 @@
       "layouts": [
         {
           "id": "list",
-          "name": "List",
+          "name": "List and map",
           "sections": [
             {
               "component": "hero",
               "variant": "minimal",
               "props": {
-                "heading": "Where we work"
+                "heading": "Building across the region",
+                "intro": "Ask us if your town is not on the list.",
+                "background": "dark"
               }
             },
             {
               "component": "service-areas",
-              "variant": "columns"
+              "variant": "columns",
+              "props": {
+                "count": 60
+              }
             },
             {
               "component": "map",
@@ -483,30 +1337,35 @@
               "component": "hero",
               "variant": "minimal",
               "props": {
-                "heading": "Frequently asked questions"
+                "heading": "Before you build",
+                "background": "dark"
               }
             },
             {
               "component": "faq",
               "variant": "accordion",
               "props": {
-                "count": 20
+                "count": 30
               }
             },
             {
               "component": "cta",
-              "variant": "band",
               "props": {
                 "heading": "Still have a question?",
                 "primary": {
                   "label": "Contact us",
                   "url": "/contact/"
-                }
+                },
+                "showPhone": true
               }
             }
           ]
         }
-      ]
+      ],
+      "seo": {
+        "title": "Questions and answers",
+        "description": "Answers to common questions."
+      }
     },
     {
       "slug": "news",
@@ -520,19 +1379,24 @@
               "component": "hero",
               "variant": "minimal",
               "props": {
-                "heading": "News and tips"
+                "heading": "Notes from the site",
+                "background": "dark"
               }
             },
             {
               "component": "posts-list",
               "variant": "cards",
               "props": {
-                "count": 9
+                "count": 12
               }
             }
           ]
         }
-      ]
+      ],
+      "seo": {
+        "title": "News and tips",
+        "description": "Articles and company news."
+      }
     },
     {
       "slug": "contact",
@@ -547,7 +1411,7 @@
               "variant": "minimal",
               "props": {
                 "heading": "Contact us",
-                "intro": "Tell us about your project and we will get back to you."
+                "background": "dark"
               }
             },
             {
@@ -568,7 +1432,8 @@
               "component": "hero",
               "variant": "minimal",
               "props": {
-                "heading": "Contact us"
+                "heading": "Contact us",
+                "background": "dark"
               }
             },
             {
@@ -589,7 +1454,7 @@
       "required": true,
       "seo": {
         "title": "Contact",
-        "description": "Call, email or send us a message."
+        "description": "Phone, email, address and a contact form."
       }
     },
     {
@@ -605,18 +1470,19 @@
               "variant": "minimal",
               "props": {
                 "heading": "Request a free quote",
-                "intro": "The more you tell us, the more accurate the estimate."
+                "intro": "Send the drawings or just an idea. You get a written answer, not a sales call.",
+                "background": "dark"
               }
             },
             {
-              "component": "quote-form",
-              "variant": "single"
+              "component": "quote-form"
             },
             {
               "component": "testimonials",
               "variant": "cards",
               "props": {
-                "count": 3
+                "count": 3,
+                "background": "surface"
               }
             }
           ]
@@ -624,15 +1490,15 @@
       ],
       "required": true,
       "seo": {
-        "title": "Request a quote",
-        "description": "Get a written estimate for your project."
+        "title": "Request a free quote",
+        "description": "Send the drawings or just an idea. You get a written answer, not a sales call."
       }
     }
   ],
   "conversionGoals": [
     {
       "id": "quote",
-      "label": "Quote request",
+      "label": "Get a quote",
       "primary": true,
       "component": "quote-form"
     },
@@ -648,7 +1514,7 @@
     }
   ],
   "seo": {
-    "titlePattern": "{title} | {site} \u2013 {city} contractor",
+    "titlePattern": "{title} | {site} – {city} contractor",
     "keywords": [
       "general contractor",
       "construction company",
@@ -673,21 +1539,33 @@
   },
   "integrations": [
     {
-      "id": "google-business-profile",
-      "name": "Google Business Profile",
-      "purpose": "Reviews and map listing",
-      "status": "planned"
-    },
-    {
       "id": "search-console",
       "name": "Google Search Console",
       "purpose": "Site verification meta tag",
       "status": "available"
     },
     {
-      "id": "crm",
-      "name": "CRM hand-off (HubSpot, Jobber, Buildertrend)",
-      "purpose": "Send leads to the sales tool",
+      "id": "webhooks",
+      "name": "Signed webhooks (Zapier, Make, own systems)",
+      "purpose": "Send every new lead to another tool",
+      "status": "available"
+    },
+    {
+      "id": "analytics",
+      "name": "Google Analytics 4, Tag Manager, Plausible",
+      "purpose": "Visits and conversions, after consent",
+      "status": "available"
+    },
+    {
+      "id": "google-business-profile",
+      "name": "Google Business Profile",
+      "purpose": "Reviews and map listing",
+      "status": "planned"
+    },
+    {
+      "id": "buildertrend",
+      "name": "Buildertrend, Procore, Jobber",
+      "purpose": "Hand new quote requests to the project tool",
       "status": "planned"
     }
   ],

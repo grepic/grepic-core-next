@@ -1,29 +1,120 @@
 {
   "$schema": "../../schemas/design-preset.schema.json",
   "id": "construction-blueprint",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "name": "Blueprint",
-  "description": "Calm blueprint blue, rounded cards and a split hero for design-build and remodelling firms.",
+  "description": "White drafting sheet with a fine grid, a floating menu bar, a wide headline over one long picture and services as a list of rows.",
   "scope": "industry",
   "industry": "construction",
-  "extends": "clean",
+  "homeLayout": "blueprint",
+  "picture": "construction-aerial",
   "tokens": {
     "color": {
       "light": {
-        "primary": "#1e40af",
-        "accent": "#0e7490"
+        "background": "#ffffff",
+        "surface": "#f1f5fb",
+        "text": "#0a1b33",
+        "muted": "#4b5b73",
+        "primary": "#1246c4",
+        "onPrimary": "#ffffff",
+        "accent": "#1246c4",
+        "onAccent": "#ffffff",
+        "border": "#d3d9e1",
+        "deep": "#0a1f44",
+        "onDeep": "#ffffff",
+        "accentLight": "#6789d9"
+      },
+      "dark": {
+        "background": "#040e1f",
+        "surface": "#161f2f",
+        "text": "#f3f4f6",
+        "muted": "#a7aab1",
+        "primary": "#6385d8",
+        "onPrimary": "#111111",
+        "accent": "#1246c4",
+        "onAccent": "#ffffff",
+        "border": "#373e4c",
+        "deep": "#020813",
+        "onDeep": "#ffffff",
+        "card": "#161f2f",
+        "accentLight": "#5076d3"
       }
     },
     "font": {
-      "heading": "outfit"
+      "heading": "space-grotesk",
+      "body": "ibm-plex-sans",
+      "baseSize": 17,
+      "scale": 1.3,
+      "headingWeight": 600,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "none",
+      "letterSpacing": -0.03,
+      "display": 1.18
+    },
+    "space": {
+      "unit": 4,
+      "section": "airy",
+      "container": 1320,
+      "gutter": 20
+    },
+    "radius": {
+      "small": 0,
+      "medium": 0,
+      "large": 0,
+      "button": "square"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
     }
   },
   "style": {
-    "card": "outlined"
+    "card": "outlined",
+    "headerSurface": "light",
+    "footerSurface": "light",
+    "heroOverlay": "none",
+    "imageShape": "square",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "ruled",
+    "eyebrow": "mono",
+    "texture": "grid",
+    "buttonStyle": "arrow"
   },
   "components": {
-    "hero": "split",
-    "project-portfolio": "grid",
-    "stats": "band"
+    "site-header": "boxed",
+    "hero": "editorial",
+    "service-grid": "rows",
+    "project-portfolio": "strip",
+    "stats": "band",
+    "testimonials": "cards",
+    "cta": "split",
+    "content-section": "wide",
+    "features": "split-list",
+    "timeline": "horizontal",
+    "faq": "two-column",
+    "listing": "spec-cards",
+    "posts-list": "list",
+    "team": "compact",
+    "service-areas": "columns",
+    "quote-form": "single",
+    "contact-form": "split-with-info",
+    "certifications": "list",
+    "site-footer": "split-panel",
+    "entry-header": "plain"
   }
 }

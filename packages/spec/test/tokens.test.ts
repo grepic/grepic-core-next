@@ -49,6 +49,15 @@ test('overrides change colours, fonts and scheme but keep the rest', () => {
   assert.match(compiler.css(p, '/fonts/'), /:root\{--gc-color-background:[^}]*color-scheme:dark;\}/);
 });
 
+test('own brand colours keep their text readable in light and dark', () => {
+  for (const id of Object.keys(designs)) {
+    const p = applyOverrides(resolvePreset(designs, id)!, { color: { primary: '#075985', accent: '#c2410c' } });
+    const { light, dark } = (p.tokens as any).color;
+    assert.ok(ratio(light.onAccent, light.accent) >= 4.5, id);
+    assert.ok(ratio(dark.primary, dark.background) >= 4.5 && ratio(dark.onPrimary, dark.primary) >= 4.5, id);
+  }
+});
+
 test('unknown and cyclic presets resolve to null', () => {
   assert.equal(resolvePreset(designs, 'nope'), null);
   assert.equal(resolvePreset({ a: { id: 'a', extends: 'b' }, b: { id: 'b', extends: 'a' } }, 'a'), null);

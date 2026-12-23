@@ -18,6 +18,28 @@ export function ratio(a: string, b: string): number {
   return (Math.max(la, lb) + 0.05) / (Math.min(la, lb) + 0.05);
 }
 
+/** Black or white, whichever people can read on a colour. */
+export function on(background: string): string {
+  return ratio('#ffffff', background) >= 4.5 ? '#ffffff' : '#111111';
+}
+
+export function mix(a: string, b: string, t: number): string {
+  const part = (h: string, i: number) => parseInt(h.replace(/^#/, '').slice(i, i + 2), 16);
+  return '#' + [0, 2, 4].map((i) => Math.round(part(a, i) + (part(b, i) - part(a, i)) * t).toString(16).padStart(2, '0')).join('');
+}
+
+/** Moves a colour toward black or white until it reads on every given background. */
+export function readable(color: string, backgrounds: string[], min = 4.6): string {
+  const dark = backgrounds.reduce((s, b) => s + luminance(b), 0) / backgrounds.length < 0.3;
+  let out = color;
+  let t = 0;
+  while (t < 1 && Math.min(...backgrounds.map((b) => ratio(out, b))) < min) {
+    t += 0.04;
+    out = mix(color, dark ? '#ffffff' : '#000000', Math.min(1, t));
+  }
+  return out;
+}
+
 /** Problems in {light:{...}, dark:{...}}; empty when every text pair reaches min:1. */
 export function checkPalette(colors: Record<string, Record<string, string>>, min = 4.5): string[] {
   const out: string[] = [];

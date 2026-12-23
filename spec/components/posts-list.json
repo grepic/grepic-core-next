@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/component.schema.json",
   "id": "posts-list",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "News and articles",
   "description": "Latest posts from the blog.",
   "category": "listing",
@@ -13,6 +13,10 @@
     {
       "id": "list",
       "name": "List"
+    },
+    {
+      "id": "feature",
+      "name": "One large story and a list"
     }
   ],
   "props": {
@@ -63,6 +67,11 @@
             "maxLength": 500
           }
         }
+      },
+      "eyebrow": {
+        "type": "string",
+        "maxLength": 80,
+        "description": "Short line above the heading"
       }
     }
   },

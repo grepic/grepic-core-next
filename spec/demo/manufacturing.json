@@ -1,0 +1,508 @@
+{
+  "version": "1.0.0",
+  "industry": "manufacturing",
+  "notice": "Demo content for previews. Every item is marked as demo and the site shows a notice until it is removed. Sample reviews, certificates and figures are placeholders, not real claims.",
+  "items": [
+    {
+      "type": "service",
+      "title": "CNC machining",
+      "order": 1,
+      "content": "Milling and turning of steel, aluminium and plastics, from one part to long runs.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Milling and turning of steel, aluminium and plastics, from one part to long runs.",
+      "fields": {
+        "summary": "Milling and turning of steel, aluminium and plastics, from one part to long runs.",
+        "icon": "gear"
+      },
+      "terms": {
+        "service_category": [
+          "Machining"
+        ]
+      },
+      "media": "manufacturing-cnc"
+    },
+    {
+      "type": "service",
+      "title": "Welding and fabrication",
+      "order": 2,
+      "content": "MIG, TIG and robot welding of frames, tanks and brackets.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "MIG, TIG and robot welding of frames, tanks and brackets.",
+      "fields": {
+        "summary": "MIG, TIG and robot welding of frames, tanks and brackets.",
+        "icon": "flame"
+      },
+      "terms": {
+        "service_category": [
+          "Fabrication"
+        ]
+      },
+      "media": "manufacturing-weld"
+    },
+    {
+      "type": "service",
+      "title": "Assembly lines",
+      "order": 3,
+      "content": "Assembly, testing and packing on one line.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Assembly, testing and packing on one line.",
+      "fields": {
+        "summary": "Assembly, testing and packing on one line.",
+        "icon": "factory"
+      },
+      "terms": {
+        "service_category": [
+          "Assembly"
+        ]
+      },
+      "media": "manufacturing-line"
+    },
+    {
+      "type": "service",
+      "title": "Gears and drives",
+      "order": 4,
+      "content": "Gear cutting and repair of industrial drives.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Gear cutting and repair of industrial drives.",
+      "fields": {
+        "summary": "Gear cutting and repair of industrial drives.",
+        "icon": "target"
+      },
+      "terms": {
+        "service_category": [
+          "Machining"
+        ]
+      },
+      "media": "manufacturing-gears"
+    },
+    {
+      "type": "service",
+      "title": "Sheet and coil processing",
+      "order": 5,
+      "content": "Slitting, cutting and forming from stock coils.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Slitting, cutting and forming from stock coils.",
+      "fields": {
+        "summary": "Slitting, cutting and forming from stock coils.",
+        "icon": "layers"
+      },
+      "terms": {
+        "service_category": [
+          "Fabrication"
+        ]
+      },
+      "media": "manufacturing-steel"
+    },
+    {
+      "type": "service",
+      "title": "Precision parts",
+      "order": 6,
+      "content": "Small parts to tight tolerances, with a measuring report.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Small parts to tight tolerances, with a measuring report.",
+      "fields": {
+        "summary": "Small parts to tight tolerances, with a measuring report.",
+        "icon": "ruler"
+      },
+      "terms": {
+        "service_category": [
+          "Machining"
+        ]
+      },
+      "media": "manufacturing-parts"
+    },
+    {
+      "type": "project",
+      "title": "Sample case: robot welding cell",
+      "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "fields": {
+        "location": "Vehicle supplier",
+        "duration": "4 months"
+      },
+      "terms": {
+        "project_type": [
+          "Automation"
+        ]
+      },
+      "media": "manufacturing-line"
+    },
+    {
+      "type": "project",
+      "title": "Sample case: gearbox series",
+      "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "fields": {
+        "location": "Mining equipment maker",
+        "duration": "10 weeks"
+      },
+      "terms": {
+        "project_type": [
+          "Machining"
+        ]
+      },
+      "media": "manufacturing-gears"
+    },
+    {
+      "type": "project",
+      "title": "Sample case: stainless frames",
+      "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "fields": {
+        "location": "Food industry",
+        "duration": "6 weeks"
+      },
+      "terms": {
+        "project_type": [
+          "Fabrication"
+        ]
+      },
+      "media": "manufacturing-weld"
+    },
+    {
+      "type": "project",
+      "title": "Sample case: turned parts",
+      "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "fields": {
+        "location": "Medical devices",
+        "duration": "Ongoing"
+      },
+      "terms": {
+        "project_type": [
+          "Machining"
+        ]
+      },
+      "media": "manufacturing-parts"
+    },
+    {
+      "type": "project",
+      "title": "Sample case: coil programme",
+      "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "fields": {
+        "location": "Building products",
+        "duration": "Ongoing"
+      },
+      "terms": {
+        "project_type": [
+          "Fabrication"
+        ]
+      },
+      "media": "manufacturing-steel"
+    },
+    {
+      "type": "product",
+      "title": "Sample: spur gear M4",
+      "content": "A sample entry. Replace it with your own.",
+      "excerpt": "A sample entry. Replace it with your own.",
+      "fields": {
+        "sku": "SG-M4-32",
+        "availability": "InStock",
+        "brand": "Sample brand"
+      },
+      "media": "manufacturing-gears"
+    },
+    {
+      "type": "product",
+      "title": "Sample: flange bearing housing",
+      "content": "A sample entry. Replace it with your own.",
+      "excerpt": "A sample entry. Replace it with your own.",
+      "fields": {
+        "sku": "FB-208",
+        "availability": "InStock",
+        "brand": "Sample brand"
+      },
+      "media": "manufacturing-parts"
+    },
+    {
+      "type": "product",
+      "title": "Sample: machined manifold",
+      "content": "A sample entry. Replace it with your own.",
+      "excerpt": "A sample entry. Replace it with your own.",
+      "fields": {
+        "sku": "MM-16",
+        "availability": "PreOrder",
+        "brand": "Sample brand"
+      },
+      "media": "manufacturing-cnc"
+    },
+    {
+      "type": "product",
+      "title": "Sample: slit coil 1.5 mm",
+      "content": "A sample entry. Replace it with your own.",
+      "excerpt": "A sample entry. Replace it with your own.",
+      "fields": {
+        "sku": "SC-15",
+        "availability": "InStock",
+        "brand": "Sample brand"
+      },
+      "media": "manufacturing-steel"
+    },
+    {
+      "type": "testimonial",
+      "title": "Sample review 1",
+      "content": "This is a sample review that shows the layout. Replace it with words from a real customer who agreed to be quoted.",
+      "fields": {
+        "author_name": "Sample customer 1",
+        "author_role": "Replace before launch",
+        "rating": "5",
+        "source": "direct",
+        "consent": "1"
+      }
+    },
+    {
+      "type": "testimonial",
+      "title": "Sample review 2",
+      "content": "A short sample. Real reviews work best when they name the job and the result.",
+      "fields": {
+        "author_name": "Sample customer 2",
+        "author_role": "Replace before launch",
+        "rating": "5",
+        "source": "direct",
+        "consent": "1"
+      }
+    },
+    {
+      "type": "testimonial",
+      "title": "Sample review 3",
+      "content": "Sample text in the length of a typical review, so you can see how the design handles two or three sentences. Replace it before launch.",
+      "fields": {
+        "author_name": "Sample customer 3",
+        "author_role": "Replace before launch",
+        "rating": "5",
+        "source": "direct",
+        "consent": "1"
+      }
+    },
+    {
+      "type": "testimonial",
+      "title": "Sample review 4",
+      "content": "One more sample review for the wall layout.",
+      "fields": {
+        "author_name": "Sample customer 4",
+        "author_role": "Replace before launch",
+        "rating": "5",
+        "source": "direct",
+        "consent": "1"
+      }
+    },
+    {
+      "type": "certification",
+      "title": "Sample: quality management certificate",
+      "content": "Replace with your real document.",
+      "fields": {
+        "issuer": "Replace with the issuer",
+        "number": "SAMPLE"
+      }
+    },
+    {
+      "type": "certification",
+      "title": "Sample: welding certificate",
+      "content": "Replace with your real document.",
+      "fields": {
+        "issuer": "Replace with the issuer",
+        "number": "SAMPLE"
+      }
+    },
+    {
+      "type": "certification",
+      "title": "Sample: environmental certificate",
+      "content": "Replace with your real document.",
+      "fields": {
+        "issuer": "Replace with the issuer",
+        "number": "SAMPLE"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: owner",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Owner"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: operations lead",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Operations"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: customer contact",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Customer contact"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: crew lead",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Crew lead"
+      }
+    },
+    {
+      "type": "faq",
+      "title": "What file formats do you accept?",
+      "order": 1,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "What is your smallest order?",
+      "order": 2,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "Can you supply a measuring report?",
+      "order": 3,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "Do you hold stock for call-offs?",
+      "order": 4,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "How do you protect our drawings?",
+      "order": 5,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Riverbend",
+      "order": 1,
+      "content": "A sample service area. Describe what you do in Riverbend, how fast you can be there and one job you finished nearby.",
+      "excerpt": "Sample service area.",
+      "fields": {
+        "city": "Riverbend",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Oak Hollow",
+      "order": 2,
+      "content": "A sample service area. Describe what you do in Oak Hollow, how fast you can be there and one job you finished nearby.",
+      "excerpt": "Sample service area.",
+      "fields": {
+        "city": "Oak Hollow",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Millbrook",
+      "order": 3,
+      "content": "A sample service area. Describe what you do in Millbrook, how fast you can be there and one job you finished nearby.",
+      "excerpt": "Sample service area.",
+      "fields": {
+        "city": "Millbrook",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Stone Ridge",
+      "order": 4,
+      "content": "A sample service area. Describe what you do in Stone Ridge, how fast you can be there and one job you finished nearby.",
+      "excerpt": "Sample service area.",
+      "fields": {
+        "city": "Stone Ridge",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Cedar Point",
+      "order": 5,
+      "content": "A sample service area. Describe what you do in Cedar Point, how fast you can be there and one job you finished nearby.",
+      "excerpt": "Sample service area.",
+      "fields": {
+        "city": "Cedar Point",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Fairhaven",
+      "order": 6,
+      "content": "A sample service area. Describe what you do in Fairhaven, how fast you can be there and one job you finished nearby.",
+      "excerpt": "Sample service area.",
+      "fields": {
+        "city": "Fairhaven",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Eastgate",
+      "order": 7,
+      "content": "A sample service area. Describe what you do in Eastgate, how fast you can be there and one job you finished nearby.",
+      "excerpt": "Sample service area.",
+      "fields": {
+        "city": "Eastgate",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Lakeview",
+      "order": 8,
+      "content": "A sample service area. Describe what you do in Lakeview, how fast you can be there and one job you finished nearby.",
+      "excerpt": "Sample service area.",
+      "fields": {
+        "city": "Lakeview",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "post",
+      "title": "How to write a drawing that gets a fast quote",
+      "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
+      "excerpt": "A sample article that shows the layout. Replace it with your own.",
+      "media": "manufacturing-parts"
+    },
+    {
+      "type": "post",
+      "title": "What robot welding changes for small series",
+      "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
+      "excerpt": "A sample article that shows the layout. Replace it with your own.",
+      "media": "manufacturing-line"
+    },
+    {
+      "type": "post",
+      "title": "Choosing steel for welded frames",
+      "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
+      "excerpt": "A sample article that shows the layout. Replace it with your own.",
+      "media": "manufacturing-steel"
+    }
+  ]
+}

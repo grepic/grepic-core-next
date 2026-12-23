@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "automotive-service-bay",
+  "version": "1.0.0",
+  "name": "Service Bay",
+  "description": "The repair shop next door: bright blue and yellow, a large phone number and an appointment form in the hero.",
+  "scope": "industry",
+  "industry": "automotive",
+  "homeLayout": "servicebay",
+  "picture": "automotive-bay",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#ffffff",
+        "surface": "#eef4fc",
+        "text": "#0b1f3f",
+        "muted": "#4a5c78",
+        "primary": "#0f56c2",
+        "onPrimary": "#ffffff",
+        "accent": "#ffd21f",
+        "onAccent": "#111111",
+        "border": "#d0d8e3",
+        "deep": "#0b2a5c",
+        "onDeep": "#ffffff",
+        "accentLight": "#ffd21f"
+      },
+      "dark": {
+        "background": "#051329",
+        "surface": "#162438",
+        "text": "#f3f4f6",
+        "muted": "#a7acb4",
+        "primary": "#618fd7",
+        "onPrimary": "#111111",
+        "accent": "#ffd21f",
+        "onAccent": "#111111",
+        "border": "#374354",
+        "deep": "#030b19",
+        "onDeep": "#ffffff",
+        "card": "#162438",
+        "accentLight": "#ffd21f"
+      }
+    },
+    "font": {
+      "heading": "plus-jakarta-sans",
+      "body": "inter",
+      "baseSize": 17,
+      "scale": 1.26,
+      "headingWeight": 800,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "none",
+      "letterSpacing": -0.025,
+      "display": 1.08
+    },
+    "space": {
+      "unit": 4,
+      "section": "regular",
+      "container": 1260,
+      "gutter": 24
+    },
+    "radius": {
+      "small": 6,
+      "medium": 10,
+      "large": 16,
+      "button": "rounded"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "soft"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": true
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "elevated",
+    "headerSurface": "light",
+    "footerSurface": "dark",
+    "heroOverlay": "brand",
+    "imageShape": "rounded",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "center",
+    "eyebrow": "pill",
+    "texture": "none",
+    "buttonStyle": "solid"
+  },
+  "components": {
+    "site-header": "stacked-call",
+    "hero": "form",
+    "service-grid": "raised",
+    "project-portfolio": "grid",
+    "stats": "cards",
+    "testimonials": "cards",
+    "cta": "band",
+    "content-section": "image-right",
+    "features": "icons",
+    "timeline": "steps",
+    "faq": "accordion",
+    "listing": "grid",
+    "posts-list": "cards",
+    "team": "cards",
+    "service-areas": "panel",
+    "quote-form": "compact",
+    "contact-form": "split-with-info",
+    "certifications": "logos",
+    "site-footer": "big-cta",
+    "entry-header": "band"
+  }
+}

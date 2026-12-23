@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/component.schema.json",
   "id": "service-grid",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Service grid",
   "description": "Lists services from the Services module.",
   "category": "listing",
@@ -21,6 +21,23 @@
     {
       "id": "numbered",
       "name": "Numbered list"
+    },
+    {
+      "id": "picture-tiles",
+      "name": "Picture tiles",
+      "description": "Text over the picture"
+    },
+    {
+      "id": "rows",
+      "name": "Large list rows"
+    },
+    {
+      "id": "bento",
+      "name": "Mixed-size tiles"
+    },
+    {
+      "id": "raised",
+      "name": "Cards that overlap the hero"
     }
   ],
   "props": {
@@ -76,6 +93,11 @@
             "maxLength": 500
           }
         }
+      },
+      "eyebrow": {
+        "type": "string",
+        "maxLength": 80,
+        "description": "Short line above the heading"
       }
     }
   },

@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/component.schema.json",
   "id": "cta",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Call to action",
   "description": "A short pitch with one or two buttons.",
   "category": "conversion",
@@ -17,6 +17,14 @@
     {
       "id": "split",
       "name": "Text and buttons side by side"
+    },
+    {
+      "id": "photo",
+      "name": "Picture background"
+    },
+    {
+      "id": "panel",
+      "name": "Two-tone panel"
     }
   ],
   "props": {
@@ -79,6 +87,16 @@
       "showPhone": {
         "type": "boolean",
         "default": false
+      },
+      "eyebrow": {
+        "type": "string",
+        "maxLength": 80,
+        "description": "Short line above the heading"
+      },
+      "image": {
+        "type": "integer",
+        "minimum": 0,
+        "description": "Media id"
       }
     },
     "required": [

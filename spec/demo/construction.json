@@ -1,164 +1,196 @@
 {
-  "version": "1.0.0",
+  "version": "2.0.0",
   "industry": "construction",
-  "notice": "Demo content for previews. Every item is marked as demo and the site shows a notice until it is removed. Sample testimonials and certifications are placeholders, not real claims.",
+  "notice": "Demo content for previews. Every item is marked as demo and the site shows a notice until it is removed. Sample reviews, certificates and figures are placeholders, not real claims.",
   "items": [
     {
       "type": "service",
       "title": "New home construction",
-      "content": "We manage the whole build: permits, site work, framing, trades and the final walkthrough.",
-      "excerpt": "Custom homes built to plan, on schedule.",
+      "order": 1,
+      "content": "Custom homes built from your plans or ours, from the first survey to the last coat of paint.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Custom homes built from your plans or ours, from the first survey to the last coat of paint.",
       "fields": {
-        "summary": "Custom homes built to plan, on schedule.",
+        "summary": "Custom homes built from your plans or ours, from the first survey to the last coat of paint.",
         "icon": "home"
       },
       "terms": {
         "service_category": [
           "Residential"
         ]
-      }
+      },
+      "media": "construction-frame"
     },
     {
       "type": "service",
-      "title": "Home additions",
-      "content": "More room without moving. We design and build additions that match your house.",
-      "excerpt": "Add space that looks like it was always there.",
+      "title": "Commercial build-outs",
+      "order": 2,
+      "content": "Offices, shops and clinics fitted out around your opening date.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Offices, shops and clinics fitted out around your opening date.",
       "fields": {
-        "summary": "Add space that looks like it was always there.",
-        "icon": "ruler"
+        "summary": "Offices, shops and clinics fitted out around your opening date.",
+        "icon": "box"
+      },
+      "terms": {
+        "service_category": [
+          "Commercial"
+        ]
+      },
+      "media": "construction-lookup"
+    },
+    {
+      "type": "service",
+      "title": "Additions",
+      "order": 3,
+      "content": "A second storey, a new wing or a garage that looks as if it was always there.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "A second storey, a new wing or a garage that looks as if it was always there.",
+      "fields": {
+        "summary": "A second storey, a new wing or a garage that looks as if it was always there.",
+        "icon": "layers"
       },
       "terms": {
         "service_category": [
           "Residential"
         ]
-      }
+      },
+      "media": "construction-framing-detail"
     },
     {
       "type": "service",
       "title": "Kitchen remodelling",
-      "content": "Layouts, cabinets, counters and lighting, coordinated by one project lead.",
-      "excerpt": "Kitchens planned around how you cook.",
+      "order": 4,
+      "content": "Layout, cabinets, plumbing and power handled by one crew with one schedule.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Layout, cabinets, plumbing and power handled by one crew with one schedule.",
       "fields": {
-        "summary": "Kitchens planned around how you cook.",
-        "icon": "wrench"
+        "summary": "Layout, cabinets, plumbing and power handled by one crew with one schedule.",
+        "icon": "hammer"
       },
       "terms": {
         "service_category": [
-          "Remodelling"
+          "Residential"
         ]
-      }
-    },
-    {
-      "type": "service",
-      "title": "Bathroom remodelling",
-      "content": "Showers, tubs, tile and ventilation done right, with waterproofing you never see.",
-      "excerpt": "Bathrooms that last.",
-      "fields": {
-        "summary": "Bathrooms that last.",
-        "icon": "drop"
       },
-      "terms": {
-        "service_category": [
-          "Remodelling"
-        ]
-      }
+      "media": "construction-kitchen"
     },
     {
       "type": "service",
-      "title": "Commercial build-outs",
-      "content": "Offices, retail and restaurant interiors with schedules that keep your opening date.",
-      "excerpt": "Interiors finished on your opening date.",
+      "title": "Structural steel and concrete",
+      "order": 5,
+      "content": "Foundations, slabs and frames for buildings that carry real loads.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Foundations, slabs and frames for buildings that carry real loads.",
       "fields": {
-        "summary": "Interiors finished on your opening date.",
-        "icon": "hardhat"
+        "summary": "Foundations, slabs and frames for buildings that carry real loads.",
+        "icon": "crane"
       },
       "terms": {
         "service_category": [
           "Commercial"
         ]
-      }
+      },
+      "media": "construction-aerial"
     },
     {
       "type": "service",
-      "title": "Roof replacement",
-      "content": "Tear-off, decking repairs and new roofing with a clean site every evening.",
-      "excerpt": "New roofs with a tidy site.",
+      "title": "Preconstruction planning",
+      "order": 6,
+      "content": "Budgets, permits and drawings settled before anyone digs.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Budgets, permits and drawings settled before anyone digs.",
       "fields": {
-        "summary": "New roofs with a tidy site.",
-        "icon": "shield"
+        "summary": "Budgets, permits and drawings settled before anyone digs.",
+        "icon": "ruler"
       },
       "terms": {
         "service_category": [
-          "Exterior"
+          "Planning"
         ]
-      }
-    },
-    {
-      "type": "project",
-      "title": "Sample project: two-storey addition",
-      "content": "A sample entry that shows how a finished project looks. Replace it with your own work and photos.",
-      "excerpt": "Sample project entry.",
-      "fields": {
-        "location": "Sample City",
-        "duration": "5 months"
       },
-      "terms": {
-        "project_type": [
-          "Addition"
-        ]
-      }
+      "media": "construction-plans"
     },
     {
       "type": "project",
-      "title": "Sample project: kitchen remodel",
-      "content": "A sample entry. Replace it with a real project.",
-      "excerpt": "Sample project entry.",
+      "title": "Sample project: hillside residence",
+      "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
       "fields": {
-        "location": "Sample City",
-        "duration": "8 weeks"
-      },
-      "terms": {
-        "project_type": [
-          "Remodel"
-        ]
-      }
-    },
-    {
-      "type": "project",
-      "title": "Sample project: retail build-out",
-      "content": "A sample entry. Replace it with a real project.",
-      "excerpt": "Sample project entry.",
-      "fields": {
-        "location": "Sample City",
-        "duration": "10 weeks"
-      },
-      "terms": {
-        "project_type": [
-          "Commercial"
-        ]
-      }
-    },
-    {
-      "type": "project",
-      "title": "Sample project: new custom home",
-      "content": "A sample entry. Replace it with a real project.",
-      "excerpt": "Sample project entry.",
-      "fields": {
-        "location": "Sample County",
+        "location": "Single-family home",
         "duration": "11 months"
       },
       "terms": {
         "project_type": [
           "New build"
         ]
-      }
+      },
+      "media": "construction-house"
+    },
+    {
+      "type": "project",
+      "title": "Sample project: riverside offices",
+      "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "fields": {
+        "location": "Four-storey office building",
+        "duration": "16 months"
+      },
+      "terms": {
+        "project_type": [
+          "Commercial"
+        ]
+      },
+      "media": "construction-dusk"
+    },
+    {
+      "type": "project",
+      "title": "Sample project: open kitchen",
+      "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "fields": {
+        "location": "Full kitchen remodel",
+        "duration": "9 weeks"
+      },
+      "terms": {
+        "project_type": [
+          "Remodel"
+        ]
+      },
+      "media": "construction-kitchen"
+    },
+    {
+      "type": "project",
+      "title": "Sample project: timber frame",
+      "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "fields": {
+        "location": "Two-storey addition",
+        "duration": "5 months"
+      },
+      "terms": {
+        "project_type": [
+          "Addition"
+        ]
+      },
+      "media": "construction-frame"
+    },
+    {
+      "type": "project",
+      "title": "Sample project: logistics hall",
+      "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "fields": {
+        "location": "Concrete and steel frame",
+        "duration": "8 months"
+      },
+      "terms": {
+        "project_type": [
+          "Commercial"
+        ]
+      },
+      "media": "construction-aerial"
     },
     {
       "type": "testimonial",
-      "title": "Sample testimonial 1",
-      "content": "This is a sample testimonial that shows the layout. Replace it with words from a real client who agreed to be quoted.",
+      "title": "Sample review 1",
+      "content": "This is a sample review that shows the layout. Replace it with words from a real customer who agreed to be quoted.",
       "fields": {
-        "author_name": "Sample client 1",
+        "author_name": "Sample customer 1",
         "author_role": "Replace before launch",
         "rating": "5",
         "source": "direct",
@@ -167,10 +199,10 @@
     },
     {
       "type": "testimonial",
-      "title": "Sample testimonial 2",
-      "content": "This is a sample testimonial that shows the layout. Replace it with words from a real client who agreed to be quoted.",
+      "title": "Sample review 2",
+      "content": "A short sample. Real reviews work best when they name the job and the result.",
       "fields": {
-        "author_name": "Sample client 2",
+        "author_name": "Sample customer 2",
         "author_role": "Replace before launch",
         "rating": "5",
         "source": "direct",
@@ -179,10 +211,22 @@
     },
     {
       "type": "testimonial",
-      "title": "Sample testimonial 3",
-      "content": "This is a sample testimonial that shows the layout. Replace it with words from a real client who agreed to be quoted.",
+      "title": "Sample review 3",
+      "content": "Sample text in the length of a typical review, so you can see how the design handles two or three sentences. Replace it before launch.",
       "fields": {
-        "author_name": "Sample client 3",
+        "author_name": "Sample customer 3",
+        "author_role": "Replace before launch",
+        "rating": "5",
+        "source": "direct",
+        "consent": "1"
+      }
+    },
+    {
+      "type": "testimonial",
+      "title": "Sample review 4",
+      "content": "One more sample review for the wall layout.",
+      "fields": {
+        "author_name": "Sample customer 4",
         "author_role": "Replace before launch",
         "rating": "5",
         "source": "direct",
@@ -191,41 +235,68 @@
     },
     {
       "type": "certification",
-      "title": "Sample state contractor licence",
-      "content": "Replace with your real licence.",
+      "title": "Sample: state contractor licence",
+      "content": "Replace with your real document.",
       "fields": {
-        "issuer": "Replace with the issuing authority",
+        "issuer": "Replace with the issuer",
         "number": "SAMPLE"
       }
     },
     {
       "type": "certification",
-      "title": "Sample liability insurance",
-      "content": "Replace with your real insurance details.",
+      "title": "Sample: general liability insurance",
+      "content": "Replace with your real document.",
       "fields": {
-        "issuer": "Replace with your insurer"
+        "issuer": "Replace with the issuer",
+        "number": "SAMPLE"
+      }
+    },
+    {
+      "type": "certification",
+      "title": "Sample: safety programme",
+      "content": "Replace with your real document.",
+      "fields": {
+        "issuer": "Replace with the issuer",
+        "number": "SAMPLE"
       }
     },
     {
       "type": "team_member",
-      "title": "Sample project lead",
-      "content": "Short bio of the person.",
+      "title": "Sample: owner",
+      "content": "Two sentences about the person.",
       "fields": {
-        "role": "Project lead"
+        "role": "Owner"
       }
     },
     {
       "type": "team_member",
-      "title": "Sample estimator",
-      "content": "Short bio of the person.",
+      "title": "Sample: operations lead",
+      "content": "Two sentences about the person.",
       "fields": {
-        "role": "Estimator"
+        "role": "Operations"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: customer contact",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Customer contact"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: crew lead",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Crew lead"
       }
     },
     {
       "type": "faq",
       "title": "Do you give free estimates?",
-      "content": "Describe how estimates work at your company: site visit, written scope, how long it takes.",
+      "order": 1,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
       "terms": {
         "faq_topic": [
           "General"
@@ -234,8 +305,9 @@
     },
     {
       "type": "faq",
-      "title": "Are you licensed and insured?",
-      "content": "List your real licence numbers and insurance here. Visitors can check them in Certifications.",
+      "title": "Who gets the permits?",
+      "order": 2,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
       "terms": {
         "faq_topic": [
           "General"
@@ -244,8 +316,9 @@
     },
     {
       "type": "faq",
-      "title": "How long does a typical project take?",
-      "content": "Give honest ranges for your common project types.",
+      "title": "Can we live in the house during the work?",
+      "order": 3,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
       "terms": {
         "faq_topic": [
           "General"
@@ -254,8 +327,20 @@
     },
     {
       "type": "faq",
-      "title": "Do you pull the permits?",
-      "content": "Explain who handles permits and inspections.",
+      "title": "How do changes work once we have started?",
+      "order": 4,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "What happens after handover?",
+      "order": 5,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
       "terms": {
         "faq_topic": [
           "General"
@@ -264,35 +349,112 @@
     },
     {
       "type": "service_area",
-      "title": "Sample City",
-      "content": "Construction and renovation services in Sample City.",
+      "title": "Riverbend",
+      "order": 1,
+      "content": "A sample service area. Describe what you do in Riverbend, how fast you can be there and one job you finished nearby.",
+      "excerpt": "Sample service area.",
       "fields": {
-        "city": "Sample City",
-        "region": "Sample State"
+        "city": "Riverbend",
+        "region": "Sample County"
       }
     },
     {
       "type": "service_area",
-      "title": "North Sample",
-      "content": "Construction and renovation services in North Sample.",
+      "title": "Oak Hollow",
+      "order": 2,
+      "content": "A sample service area. Describe what you do in Oak Hollow, how fast you can be there and one job you finished nearby.",
+      "excerpt": "Sample service area.",
       "fields": {
-        "city": "North Sample",
-        "region": "Sample State"
+        "city": "Oak Hollow",
+        "region": "Sample County"
       }
     },
     {
       "type": "service_area",
-      "title": "Sample Heights",
-      "content": "Construction and renovation services in Sample Heights.",
+      "title": "Millbrook",
+      "order": 3,
+      "content": "A sample service area. Describe what you do in Millbrook, how fast you can be there and one job you finished nearby.",
+      "excerpt": "Sample service area.",
       "fields": {
-        "city": "Sample Heights",
-        "region": "Sample State"
+        "city": "Millbrook",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Stone Ridge",
+      "order": 4,
+      "content": "A sample service area. Describe what you do in Stone Ridge, how fast you can be there and one job you finished nearby.",
+      "excerpt": "Sample service area.",
+      "fields": {
+        "city": "Stone Ridge",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Cedar Point",
+      "order": 5,
+      "content": "A sample service area. Describe what you do in Cedar Point, how fast you can be there and one job you finished nearby.",
+      "excerpt": "Sample service area.",
+      "fields": {
+        "city": "Cedar Point",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Fairhaven",
+      "order": 6,
+      "content": "A sample service area. Describe what you do in Fairhaven, how fast you can be there and one job you finished nearby.",
+      "excerpt": "Sample service area.",
+      "fields": {
+        "city": "Fairhaven",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Eastgate",
+      "order": 7,
+      "content": "A sample service area. Describe what you do in Eastgate, how fast you can be there and one job you finished nearby.",
+      "excerpt": "Sample service area.",
+      "fields": {
+        "city": "Eastgate",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Lakeview",
+      "order": 8,
+      "content": "A sample service area. Describe what you do in Lakeview, how fast you can be there and one job you finished nearby.",
+      "excerpt": "Sample service area.",
+      "fields": {
+        "city": "Lakeview",
+        "region": "Sample County"
       }
     },
     {
       "type": "post",
       "title": "Five questions to ask before you hire a contractor",
-      "content": "A sample article. Replace it with your own news or tips."
+      "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
+      "excerpt": "A sample article that shows the layout. Replace it with your own.",
+      "media": "construction-plans"
+    },
+    {
+      "type": "post",
+      "title": "What a site survey tells you",
+      "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
+      "excerpt": "A sample article that shows the layout. Replace it with your own.",
+      "media": "construction-aerial"
+    },
+    {
+      "type": "post",
+      "title": "Timber or steel: how to choose a frame",
+      "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
+      "excerpt": "A sample article that shows the layout. Replace it with your own.",
+      "media": "construction-frame"
     }
   ]
 }

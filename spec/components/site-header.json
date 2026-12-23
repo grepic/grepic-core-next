@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/component.schema.json",
   "id": "site-header",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Header and navigation",
   "description": "Logo, primary menu with dropdowns or a mega menu, mobile menu and an optional call button.",
   "category": "navigation",
@@ -22,6 +22,28 @@
       "id": "mega",
       "name": "Mega menu",
       "description": "Second-level items open as a wide panel",
+      "script": true
+    },
+    {
+      "id": "topbar",
+      "name": "Contact bar above the menu"
+    },
+    {
+      "id": "overlay",
+      "name": "Transparent over the hero"
+    },
+    {
+      "id": "boxed",
+      "name": "Floating bar"
+    },
+    {
+      "id": "stacked-call",
+      "name": "Large phone number, menu on a colour band"
+    },
+    {
+      "id": "fullscreen",
+      "name": "Full-screen menu",
+      "description": "Logo, one button and a menu that fills the screen",
       "script": true
     }
   ],
@@ -49,6 +71,41 @@
       "sticky": {
         "type": "boolean",
         "default": false
+      },
+      "secondary": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "label": {
+            "type": "string",
+            "maxLength": 60
+          },
+          "url": {
+            "type": "string",
+            "maxLength": 500
+          }
+        }
+      },
+      "topText": {
+        "type": "string",
+        "maxLength": 120
+      },
+      "showHours": {
+        "type": "boolean",
+        "default": true
+      },
+      "showLanguages": {
+        "type": "boolean",
+        "default": true
+      },
+      "showSearch": {
+        "type": "boolean",
+        "default": false
+      },
+      "callBar": {
+        "type": "boolean",
+        "default": false,
+        "description": "Call and quote buttons fixed to the bottom of small screens."
       }
     }
   },

@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "manufacturing-meridian",
+  "version": "1.0.0",
+  "name": "Meridian",
+  "description": "The established industrial group: deep blue and brass, a mega menu and a picture with a text panel.",
+  "scope": "industry",
+  "industry": "manufacturing",
+  "homeLayout": "meridian",
+  "picture": "manufacturing-plant",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#ffffff",
+        "surface": "#eef2f7",
+        "text": "#0c1d36",
+        "muted": "#4a5b75",
+        "primary": "#17458f",
+        "onPrimary": "#ffffff",
+        "accent": "#d6a531",
+        "onAccent": "#111111",
+        "border": "#d1d6de",
+        "deep": "#0b2347",
+        "onDeep": "#ffffff",
+        "accentLight": "#d6a531"
+      },
+      "dark": {
+        "background": "#051020",
+        "surface": "#162130",
+        "text": "#f3f4f6",
+        "muted": "#a7abb2",
+        "primary": "#6f8cba",
+        "onPrimary": "#111111",
+        "accent": "#d6a531",
+        "onAccent": "#111111",
+        "border": "#37404d",
+        "deep": "#030a13",
+        "onDeep": "#ffffff",
+        "card": "#162130",
+        "accentLight": "#d6a531"
+      }
+    },
+    "font": {
+      "heading": "source-serif-4",
+      "body": "source-sans-3",
+      "baseSize": 18,
+      "scale": 1.3,
+      "headingWeight": 600,
+      "bodyWeight": 400,
+      "lineHeight": 1.65,
+      "headingCase": "none",
+      "letterSpacing": -0.02,
+      "display": 1.05
+    },
+    "space": {
+      "unit": 4,
+      "section": "regular",
+      "container": 1240,
+      "gutter": 28
+    },
+    "radius": {
+      "small": 2,
+      "medium": 3,
+      "large": 4,
+      "button": "square"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "soft"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "elevated",
+    "headerSurface": "light",
+    "footerSurface": "brand",
+    "heroOverlay": "brand",
+    "imageShape": "square",
+    "sectionDivider": "none",
+    "accentBar": true,
+    "colorScheme": "light",
+    "sectionHead": "left",
+    "eyebrow": "plain",
+    "texture": "none",
+    "buttonStyle": "solid"
+  },
+  "components": {
+    "site-header": "mega",
+    "hero": "panel",
+    "service-grid": "icon-list",
+    "project-portfolio": "grid",
+    "stats": "photo",
+    "testimonials": "quote-large",
+    "cta": "panel",
+    "content-section": "image-right",
+    "features": "icons",
+    "timeline": "vertical",
+    "faq": "accordion",
+    "listing": "grid",
+    "posts-list": "feature",
+    "team": "portraits",
+    "service-areas": "columns",
+    "quote-form": "single",
+    "contact-form": "split-with-info",
+    "certifications": "list",
+    "site-footer": "big-cta",
+    "entry-header": "band"
+  }
+}

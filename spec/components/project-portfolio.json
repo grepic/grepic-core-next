@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/component.schema.json",
   "id": "project-portfolio",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Project portfolio",
   "description": "Finished projects from the Projects module.",
   "category": "listing",
@@ -17,6 +17,14 @@
     {
       "id": "list",
       "name": "List with details"
+    },
+    {
+      "id": "feature",
+      "name": "One large project and smaller ones"
+    },
+    {
+      "id": "strip",
+      "name": "Horizontal strip"
     }
   ],
   "props": {
@@ -72,6 +80,11 @@
             "maxLength": 500
           }
         }
+      },
+      "eyebrow": {
+        "type": "string",
+        "maxLength": 80,
+        "description": "Short line above the heading"
       }
     }
   },

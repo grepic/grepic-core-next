@@ -4,103 +4,279 @@
   "title": "Grepic site manifest",
   "description": "The whole configuration of one customer site, as the setup wizard exports and imports it. Platform-neutral; version 1.",
   "type": "object",
-  "required": ["manifestVersion", "platform", "business", "industry", "design", "modules", "pages"],
+  "required": [
+    "manifestVersion",
+    "platform",
+    "business",
+    "industry",
+    "design",
+    "modules",
+    "pages"
+  ],
   "additionalProperties": false,
   "properties": {
-    "$schema": { "type": "string" },
-    "manifestVersion": { "type": "string", "enum": ["1.0.0"] },
-    "generator": { "type": "string" },
-    "exportedAt": { "type": "string" },
-    "platform": { "type": "string", "enum": ["wordpress", "drupal", "next"] },
+    "$schema": {
+      "type": "string"
+    },
+    "manifestVersion": {
+      "type": "string",
+      "enum": [
+        "1.0.0"
+      ]
+    },
+    "generator": {
+      "type": "string"
+    },
+    "exportedAt": {
+      "type": "string"
+    },
+    "platform": {
+      "type": "string",
+      "enum": [
+        "wordpress",
+        "drupal",
+        "next"
+      ]
+    },
     "business": {
       "type": "object",
-      "required": ["name"],
+      "required": [
+        "name"
+      ],
       "additionalProperties": false,
       "properties": {
-        "name": { "type": "string", "minLength": 1, "maxLength": 120 },
-        "legalName": { "type": "string", "maxLength": 160 },
-        "tagline": { "type": "string", "maxLength": 160 },
-        "description": { "type": "string", "maxLength": 1000 },
-        "phone": { "type": "string", "pattern": "^[0-9+()\\-. xX]{0,30}$" },
-        "emergencyPhone": { "type": "string", "pattern": "^[0-9+()\\-. xX]{0,30}$" },
-        "email": { "type": "string", "format": "email-or-empty" },
-        "website": { "type": "string" },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "legalName": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "tagline": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "phone": {
+          "type": "string",
+          "pattern": "^[0-9+()\\-. xX]{0,30}$"
+        },
+        "emergencyPhone": {
+          "type": "string",
+          "pattern": "^[0-9+()\\-. xX]{0,30}$"
+        },
+        "email": {
+          "type": "string",
+          "format": "email-or-empty"
+        },
+        "website": {
+          "type": "string"
+        },
         "address": {
           "type": "object",
           "additionalProperties": false,
           "properties": {
-            "street": { "type": "string" },
-            "city": { "type": "string" },
-            "region": { "type": "string" },
-            "postalCode": { "type": "string" },
-            "country": { "type": "string", "pattern": "^([A-Z]{2})?$" }
+            "street": {
+              "type": "string"
+            },
+            "city": {
+              "type": "string"
+            },
+            "region": {
+              "type": "string"
+            },
+            "postalCode": {
+              "type": "string"
+            },
+            "country": {
+              "type": "string",
+              "pattern": "^([A-Z]{2})?$"
+            }
           }
         },
         "hours": {
           "type": "array",
           "items": {
             "type": "object",
-            "required": ["days", "opens", "closes"],
+            "required": [
+              "days",
+              "opens",
+              "closes"
+            ],
             "additionalProperties": false,
             "properties": {
-              "days": { "type": "array", "minItems": 1, "items": { "type": "string", "enum": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"] } },
-              "opens": { "type": "string", "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$" },
-              "closes": { "type": "string", "pattern": "^([01][0-9]|2[0-4]):[0-5][0-9]$" }
+              "days": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "Mo",
+                    "Tu",
+                    "We",
+                    "Th",
+                    "Fr",
+                    "Sa",
+                    "Su"
+                  ]
+                }
+              },
+              "opens": {
+                "type": "string",
+                "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$"
+              },
+              "closes": {
+                "type": "string",
+                "pattern": "^([01][0-9]|2[0-4]):[0-5][0-9]$"
+              }
             }
           }
         },
-        "emergency24x7": { "type": "boolean" },
-        "licenseNumbers": { "type": "array", "items": { "type": "string" }, "description": "Only what the business gives; never generated." },
-        "serviceArea": { "type": "array", "items": { "type": "string" } },
-        "social": { "type": "object", "additionalProperties": { "type": "string" } }
+        "emergency24x7": {
+          "type": "boolean"
+        },
+        "licenseNumbers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Only what the business gives; never generated."
+        },
+        "serviceArea": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "social": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        }
       }
     },
     "industry": {
       "type": "object",
-      "required": ["id"],
+      "required": [
+        "id"
+      ],
       "additionalProperties": false,
       "properties": {
-        "id": { "type": "string" },
-        "subIndustry": { "type": "string" },
-        "profileVersion": { "type": "string" }
+        "id": {
+          "type": "string"
+        },
+        "subIndustry": {
+          "type": "string"
+        },
+        "profileVersion": {
+          "type": "string"
+        }
       }
     },
     "design": {
       "type": "object",
-      "required": ["preset"],
+      "required": [
+        "preset"
+      ],
       "additionalProperties": false,
       "properties": {
-        "preset": { "type": "string" },
-        "colorScheme": { "type": "string", "enum": ["light", "dark", "auto"] },
+        "preset": {
+          "type": "string"
+        },
+        "colorScheme": {
+          "type": "string",
+          "enum": [
+            "light",
+            "dark",
+            "auto"
+          ]
+        },
         "overrides": {
           "type": "object",
           "additionalProperties": false,
           "properties": {
-            "color": { "type": "object", "additionalProperties": { "type": "string", "format": "hex-color" } },
+            "color": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "string",
+                "format": "hex-color"
+              }
+            },
             "font": {
               "type": "object",
               "additionalProperties": false,
-              "properties": { "heading": { "type": "string" }, "body": { "type": "string" } }
+              "properties": {
+                "heading": {
+                  "type": "string"
+                },
+                "body": {
+                  "type": "string"
+                }
+              }
             },
-            "radius": { "type": "object", "additionalProperties": false, "properties": { "button": { "type": "string", "enum": ["square", "rounded", "pill"] } } },
-            "style": { "type": "object" },
-            "components": { "type": "object", "additionalProperties": { "type": "string" } }
+            "radius": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "button": {
+                  "type": "string",
+                  "enum": [
+                    "square",
+                    "rounded",
+                    "pill"
+                  ]
+                }
+              }
+            },
+            "style": {
+              "type": "object"
+            },
+            "components": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "string"
+              }
+            }
           }
         },
-        "customCss": { "type": "string", "maxLength": 20000 },
-        "logo": { "type": "string", "description": "Media reference; platform-specific id or URL." }
+        "customCss": {
+          "type": "string",
+          "maxLength": 20000
+        },
+        "logo": {
+          "type": "string",
+          "description": "Media reference; platform-specific id or URL."
+        },
+        "presetData": {
+          "type": "object",
+          "description": "The whole preset, when it is the site's own (imported) and not in the library. The site that applies the manifest adds it to its own designs."
+        }
       }
     },
     "modules": {
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["id"],
+        "required": [
+          "id"
+        ],
         "additionalProperties": false,
         "properties": {
-          "id": { "type": "string" },
-          "version": { "type": "string" },
-          "settings": { "type": "object" }
+          "id": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string"
+          },
+          "settings": {
+            "type": "object"
+          }
         }
       }
     },
@@ -108,29 +284,67 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["slug", "title"],
+        "required": [
+          "slug",
+          "title"
+        ],
         "additionalProperties": false,
         "properties": {
-          "slug": { "type": "string", "pattern": "^[a-z0-9-]*$" },
-          "title": { "type": "string" },
-          "layout": { "type": "string" },
+          "slug": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]*$"
+          },
+          "title": {
+            "type": "string"
+          },
+          "layout": {
+            "type": "string"
+          },
           "sections": {
             "type": "array",
             "items": {
               "type": "object",
-              "required": ["component"],
+              "required": [
+                "component"
+              ],
               "additionalProperties": false,
               "properties": {
-                "component": { "type": "string" },
-                "variant": { "type": "string" },
-                "props": { "type": "object" }
+                "component": {
+                  "type": "string"
+                },
+                "variant": {
+                  "type": "string"
+                },
+                "props": {
+                  "type": "object"
+                },
+                "media": {
+                  "type": "object",
+                  "description": "Starter pictures: prop name to media id (or list of ids) from spec/media/media.json. The adapter imports them and fills the prop with its own media reference.",
+                  "additionalProperties": {
+                    "type": [
+                      "string",
+                      "array"
+                    ]
+                  }
+                }
               }
             }
           },
           "seo": {
             "type": "object",
             "additionalProperties": false,
-            "properties": { "title": { "type": "string" }, "description": { "type": "string" }, "noindex": { "type": "boolean" } }
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "description": {
+                "type": "string"
+              },
+              "noindex": {
+                "type": "boolean"
+              }
+            }
           }
         }
       }
@@ -139,35 +353,91 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["label", "page"],
-        "properties": { "label": { "type": "string" }, "page": { "type": "string" }, "children": { "type": "array" } }
+        "required": [
+          "label",
+          "page"
+        ],
+        "properties": {
+          "label": {
+            "type": "string"
+          },
+          "page": {
+            "type": "string"
+          },
+          "children": {
+            "type": "array"
+          }
+        }
       }
     },
     "content": {
       "type": "object",
       "additionalProperties": false,
       "properties": {
-        "source": { "type": "string", "enum": ["none", "demo", "manifest"] },
-        "items": { "type": "array", "items": { "type": "object" } }
+        "source": {
+          "type": "string",
+          "enum": [
+            "none",
+            "demo",
+            "manifest"
+          ]
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
       }
     },
     "seo": {
       "type": "object",
       "additionalProperties": false,
       "properties": {
-        "titlePattern": { "type": "string" },
-        "defaultDescription": { "type": "string", "maxLength": 300 },
-        "searchConsoleVerification": { "type": "string", "pattern": "^[A-Za-z0-9_\\-]{0,100}$" },
-        "noindexSite": { "type": "boolean" }
+        "titlePattern": {
+          "type": "string"
+        },
+        "defaultDescription": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "searchConsoleVerification": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_\\-]{0,100}$"
+        },
+        "noindexSite": {
+          "type": "boolean"
+        }
       }
     },
     "contact": {
       "type": "object",
       "additionalProperties": false,
       "properties": {
-        "leadRecipients": { "type": "array", "items": { "type": "string", "format": "email" } },
-        "thankYouMessage": { "type": "string", "maxLength": 500 }
+        "leadRecipients": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "email"
+          }
+        },
+        "thankYouMessage": {
+          "type": "string",
+          "maxLength": 500
+        }
       }
+    },
+    "languages": {
+      "type": "array",
+      "description": "Site languages, default first.",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z]{2}(-[a-z]{2})?$"
+      }
+    },
+    "chrome": {
+      "type": "object",
+      "description": "Header and footer options, with texts per language."
     }
   }
 }

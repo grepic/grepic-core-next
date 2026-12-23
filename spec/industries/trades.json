@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/industry-profile.schema.json",
   "id": "trades",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "name": "HVAC, Plumbing & Electrical",
   "status": "ready",
   "description": "Heating and cooling, plumbing and electrical contractors. Many calls are urgent, so the phone number and emergency service lead.",
@@ -43,6 +43,7 @@
   "modules": {
     "recommended": [
       "services",
+      "projects",
       "testimonials",
       "team",
       "certifications",
@@ -52,12 +53,18 @@
       "quote-requests",
       "seo",
       "local-seo",
+      "redirects",
+      "media-optimization",
       "security"
     ],
     "optional": [
-      "projects",
       "careers",
-      "documents"
+      "documents",
+      "events",
+      "multilingual",
+      "analytics",
+      "external-api",
+      "job-applications"
     ]
   },
   "fields": {
@@ -93,17 +100,17 @@
       "page": "services"
     },
     {
-      "label": "Service areas",
-      "page": "service-areas"
-    },
-    {
-      "label": "Reviews",
-      "page": "reviews"
+      "label": "Our work",
+      "page": "projects"
     },
     {
       "label": "About",
       "page": "about",
       "children": [
+        {
+          "label": "Service areas",
+          "page": "service-areas"
+        },
         {
           "label": "FAQ",
           "page": "faq"
@@ -117,17 +124,832 @@
     {
       "label": "Contact",
       "page": "contact"
-    },
-    {
-      "label": "Book service",
-      "page": "book"
     }
   ],
+  "menus": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "description": "Main pages in one row, the rest under About.",
+      "items": [
+        {
+          "label": "Services",
+          "page": "services"
+        },
+        {
+          "label": "Our work",
+          "page": "projects"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "Service areas",
+              "page": "service-areas"
+            },
+            {
+              "label": "FAQ",
+              "page": "faq"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "mega",
+      "name": "Wide menu with services",
+      "description": "Services and areas open as a wide panel with live links to your content.",
+      "header": "mega",
+      "items": [
+        {
+          "label": "Services",
+          "page": "services",
+          "source": "services"
+        },
+        {
+          "label": "Our work",
+          "page": "projects"
+        },
+        {
+          "label": "Service areas",
+          "page": "service-areas",
+          "source": "service-areas"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "FAQ",
+              "page": "faq"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "short",
+      "name": "Short menu",
+      "description": "Four links for one-page and campaign sites.",
+      "items": [
+        {
+          "label": "Services",
+          "page": "services"
+        },
+        {
+          "label": "Our work",
+          "page": "projects"
+        },
+        {
+          "label": "About",
+          "page": "about"
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    }
+  ],
+  "chrome": {
+    "topText": "Heating, cooling, plumbing and electrical",
+    "ctaLabel": "Request service",
+    "ctaPage": "quote",
+    "secondaryLabel": "Contact",
+    "secondaryPage": "contact",
+    "footerHeading": "Talk to a person, not a menu",
+    "footerText": "Heating, cooling, plumbing and electrical work by one local team."
+  },
   "pages": [
     {
       "slug": "",
       "title": "Home",
       "layouts": [
+        {
+          "id": "rapid",
+          "name": "Rapid Response",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Heating, cooling, plumbing, electrical",
+                "heading": "Something broke? We are on it.",
+                "text": "Tell us what happened. A local technician calls back and gives you a time.",
+                "highlights": [
+                  "Price before we start",
+                  "Stocked trucks",
+                  "Clean work"
+                ]
+              },
+              "media": {
+                "image": "trades-van"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Services",
+                "heading": "What needs fixing?",
+                "intro": "Heating, cooling, plumbing and electrical work by one local team.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "eyebrow": "Why people call us back",
+                "heading": "Good work is only half of it",
+                "background": "surface",
+                "items": [
+                  {
+                    "icon": "clock",
+                    "title": "A real arrival window",
+                    "text": "You get a text when the technician is on the way."
+                  },
+                  {
+                    "icon": "doc",
+                    "title": "Price before work",
+                    "text": "You approve the price in writing before we start."
+                  },
+                  {
+                    "icon": "truck",
+                    "title": "A stocked truck",
+                    "text": "Common parts travel with us, so one visit often does it."
+                  },
+                  {
+                    "icon": "star",
+                    "title": "Tidy work",
+                    "text": "Shoe covers, a clean-up and photos of what we did."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "features",
+              "variant": "split-list",
+              "props": {
+                "eyebrow": "First aid",
+                "heading": "What to do before we arrive",
+                "items": [
+                  {
+                    "title": "No cooling",
+                    "text": "Check the filter and the breaker first, then call us."
+                  },
+                  {
+                    "title": "Water where it should not be",
+                    "text": "Close the main valve and call. We tell you where it is."
+                  },
+                  {
+                    "title": "Breaker keeps tripping",
+                    "text": "Leave it off. A technician finds out why."
+                  },
+                  {
+                    "title": "High energy bills",
+                    "text": "A tune-up shows where the energy goes."
+                  }
+                ]
+              },
+              "media": {
+                "image": "trades-panel"
+              }
+            },
+            {
+              "component": "stats",
+              "props": {
+                "heading": "A team you can reach",
+                "text": "Replace these sample figures with ones you can back up.",
+                "background": "primary",
+                "items": [
+                  {
+                    "value": "24/7",
+                    "label": "emergency line"
+                  },
+                  {
+                    "value": "12",
+                    "label": "trucks on the road"
+                  },
+                  {
+                    "value": "18",
+                    "label": "years in the trade"
+                  },
+                  {
+                    "value": "4.8",
+                    "label": "average review score"
+                  }
+                ],
+                "sample": true
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Reviews",
+                "heading": "What neighbours say",
+                "count": 3
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "eyebrow": "How it works",
+                "heading": "From call to fixed",
+                "background": "surface",
+                "items": [
+                  {
+                    "title": "Call or book online",
+                    "text": "Tell us what is wrong and when you are home."
+                  },
+                  {
+                    "title": "We come and look",
+                    "text": "The technician explains the fault in plain words."
+                  },
+                  {
+                    "title": "You approve the price",
+                    "text": "Nothing starts without your yes."
+                  },
+                  {
+                    "title": "Fixed and checked",
+                    "text": "We test everything and leave the place clean."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "service-areas",
+              "props": {
+                "eyebrow": "Service area",
+                "heading": "We are probably close by",
+                "intro": "Not on the list? Call and ask.",
+                "count": 12,
+                "link": {
+                  "label": "All service areas",
+                  "url": "/service-areas/"
+                }
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "Good to know",
+                "count": 5
+              }
+            }
+          ]
+        },
+        {
+          "id": "comfort",
+          "name": "Comfort",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Heating and cooling",
+                "heading": "The right temperature in every room",
+                "text": "New systems, repairs and yearly care for a home that simply feels good.",
+                "primary": {
+                  "label": "Book a visit",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "Our services",
+                  "url": "/services/"
+                },
+                "actions": [
+                  {
+                    "label": "My AC stopped working",
+                    "icon": "snow",
+                    "url": "/quote/"
+                  },
+                  {
+                    "label": "I want a new system",
+                    "icon": "home",
+                    "url": "/services/"
+                  },
+                  {
+                    "label": "Yearly maintenance",
+                    "icon": "calendar",
+                    "url": "/services/"
+                  }
+                ],
+                "stats": [
+                  {
+                    "value": "24/7",
+                    "label": "emergency line"
+                  },
+                  {
+                    "value": "12",
+                    "label": "trucks on the road"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "trades-dusk",
+                "images": [
+                  "trades-thermostat"
+                ]
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Services",
+                "heading": "What needs fixing?",
+                "intro": "Heating, cooling, plumbing and electrical work by one local team.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "props": {
+                "eyebrow": "Who we help",
+                "heading": "At home, at work, on site",
+                "background": "surface",
+                "items": [
+                  {
+                    "title": "Homes",
+                    "text": "Repairs, tune-ups and new systems.",
+                    "link": {
+                      "label": "Home services",
+                      "url": "/services/"
+                    }
+                  },
+                  {
+                    "title": "Businesses",
+                    "text": "Maintenance plans and rooftop units.",
+                    "link": {
+                      "label": "Business services",
+                      "url": "/projects/"
+                    }
+                  },
+                  {
+                    "title": "New builds",
+                    "text": "Rough-in and finish work for builders.",
+                    "link": {
+                      "label": "Work with us",
+                      "url": "/contact/"
+                    }
+                  }
+                ]
+              },
+              "media": {
+                "items": [
+                  "trades-dusk",
+                  "trades-rooftop",
+                  "trades-copper"
+                ]
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "About us",
+                "heading": "Your neighbours with the toolbox",
+                "text": "Tell people who you are: when you started, who drives the trucks and what you care about.\n\nMention your training and the brands you know best. Use a photo of your own team.",
+                "points": [
+                  "Background-checked technicians, if you check them",
+                  "Prices agreed before work starts",
+                  "Work explained in plain words"
+                ],
+                "link": {
+                  "label": "Meet the team",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "trades-condenser"
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "eyebrow": "How it works",
+                "heading": "From call to fixed",
+                "background": "surface",
+                "items": [
+                  {
+                    "title": "Call or book online",
+                    "text": "Tell us what is wrong and when you are home."
+                  },
+                  {
+                    "title": "We come and look",
+                    "text": "The technician explains the fault in plain words."
+                  },
+                  {
+                    "title": "You approve the price",
+                    "text": "Nothing starts without your yes."
+                  },
+                  {
+                    "title": "Fixed and checked",
+                    "text": "We test everything and leave the place clean."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Reviews",
+                "heading": "What neighbours say",
+                "count": 3
+              }
+            },
+            {
+              "component": "service-areas",
+              "props": {
+                "eyebrow": "Service area",
+                "heading": "We are probably close by",
+                "intro": "Not on the list? Call and ask.",
+                "count": 12,
+                "link": {
+                  "label": "All service areas",
+                  "url": "/service-areas/"
+                }
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Need help now?",
+                "heading": "Talk to a person, not a menu",
+                "text": "Call us or send a request and we will confirm a time.",
+                "primary": {
+                  "label": "Request service",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "neighborhood",
+          "name": "Neighborhood",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Family-run trades",
+                "heading": "The folks who fix things around here",
+                "text": "Plumbing, heating and wiring from people you will meet again at the grocery store.",
+                "primary": {
+                  "label": "Ask for a visit",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "Meet the team",
+                  "url": "/about/"
+                },
+                "highlights": [
+                  "Local team",
+                  "Clear prices",
+                  "No mess left behind"
+                ]
+              },
+              "media": {
+                "image": "trades-dusk"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Services",
+                "heading": "What needs fixing?",
+                "intro": "Heating, cooling, plumbing and electrical work by one local team.",
+                "background": "surface",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "About us",
+                "heading": "Your neighbours with the toolbox",
+                "text": "Tell people who you are: when you started, who drives the trucks and what you care about.\n\nMention your training and the brands you know best. Use a photo of your own team.",
+                "points": [
+                  "Background-checked technicians, if you check them",
+                  "Prices agreed before work starts",
+                  "Work explained in plain words"
+                ],
+                "link": {
+                  "label": "Meet the team",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "trades-copper"
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Reviews",
+                "heading": "What neighbours say",
+                "background": "dark",
+                "count": 3
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "eyebrow": "Why people call us back",
+                "heading": "Good work is only half of it",
+                "items": [
+                  {
+                    "icon": "clock",
+                    "title": "A real arrival window",
+                    "text": "You get a text when the technician is on the way."
+                  },
+                  {
+                    "icon": "doc",
+                    "title": "Price before work",
+                    "text": "You approve the price in writing before we start."
+                  },
+                  {
+                    "icon": "truck",
+                    "title": "A stocked truck",
+                    "text": "Common parts travel with us, so one visit often does it."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "eyebrow": "Our work",
+                "heading": "Recent jobs",
+                "background": "surface",
+                "count": 3,
+                "link": {
+                  "label": "All jobs",
+                  "url": "/projects/"
+                }
+              }
+            },
+            {
+              "component": "service-areas",
+              "props": {
+                "eyebrow": "Service area",
+                "heading": "We are probably close by",
+                "intro": "Not on the list? Call and ask.",
+                "count": 12,
+                "link": {
+                  "label": "All service areas",
+                  "url": "/service-areas/"
+                }
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "Good to know",
+                "count": 5
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Need help now?",
+                "heading": "Talk to a person, not a menu",
+                "text": "Call us or send a request and we will confirm a time.",
+                "primary": {
+                  "label": "Request service",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              },
+              "media": {
+                "image": "trades-van"
+              }
+            }
+          ]
+        },
+        {
+          "id": "pro",
+          "name": "Trade Pro",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Commercial mechanical and electrical",
+                "heading": "Systems that keep buildings open",
+                "text": "Design-assist, installation and service for owners, builders and facility managers.",
+                "background": "dark",
+                "primary": {
+                  "label": "Request a bid",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "Projects",
+                  "url": "/projects/"
+                },
+                "stats": [
+                  {
+                    "value": "24/7",
+                    "label": "emergency line"
+                  },
+                  {
+                    "value": "12",
+                    "label": "trucks on the road"
+                  },
+                  {
+                    "value": "18",
+                    "label": "years in the trade"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "trades-mechanical"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Services",
+                "heading": "What needs fixing?",
+                "intro": "Heating, cooling, plumbing and electrical work by one local team.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "props": {
+                "eyebrow": "Who we help",
+                "heading": "At home, at work, on site",
+                "background": "dark",
+                "items": [
+                  {
+                    "title": "Homes",
+                    "text": "Repairs, tune-ups and new systems.",
+                    "link": {
+                      "label": "Home services",
+                      "url": "/services/"
+                    }
+                  },
+                  {
+                    "title": "Businesses",
+                    "text": "Maintenance plans and rooftop units.",
+                    "link": {
+                      "label": "Business services",
+                      "url": "/projects/"
+                    }
+                  },
+                  {
+                    "title": "New builds",
+                    "text": "Rough-in and finish work for builders.",
+                    "link": {
+                      "label": "Work with us",
+                      "url": "/contact/"
+                    }
+                  }
+                ]
+              },
+              "media": {
+                "items": [
+                  "trades-dusk",
+                  "trades-rooftop",
+                  "trades-copper"
+                ]
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "eyebrow": "Our work",
+                "heading": "Recent jobs",
+                "count": 4,
+                "link": {
+                  "label": "All jobs",
+                  "url": "/projects/"
+                }
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "About us",
+                "heading": "Your neighbours with the toolbox",
+                "text": "Tell people who you are: when you started, who drives the trucks and what you care about.\n\nMention your training and the brands you know best. Use a photo of your own team.",
+                "background": "surface",
+                "points": [
+                  "Background-checked technicians, if you check them",
+                  "Prices agreed before work starts",
+                  "Work explained in plain words"
+                ],
+                "link": {
+                  "label": "Meet the team",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "trades-rooftop"
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "eyebrow": "How it works",
+                "heading": "From call to fixed",
+                "items": [
+                  {
+                    "title": "Call or book online",
+                    "text": "Tell us what is wrong and when you are home."
+                  },
+                  {
+                    "title": "We come and look",
+                    "text": "The technician explains the fault in plain words."
+                  },
+                  {
+                    "title": "You approve the price",
+                    "text": "Nothing starts without your yes."
+                  },
+                  {
+                    "title": "Fixed and checked",
+                    "text": "We test everything and leave the place clean."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "certifications",
+              "props": {
+                "heading": "Licences and training",
+                "background": "surface"
+              }
+            },
+            {
+              "component": "posts-list",
+              "props": {
+                "eyebrow": "Tips",
+                "heading": "Look after your home",
+                "count": 3,
+                "link": {
+                  "label": "All articles",
+                  "url": "/news/"
+                }
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Need help now?",
+                "heading": "Talk to a person, not a menu",
+                "text": "Call us or send a request and we will confirm a time.",
+                "background": "dark",
+                "primary": {
+                  "label": "Request service",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              },
+              "media": {
+                "image": "trades-panel"
+              }
+            }
+          ]
+        },
         {
           "id": "call-first",
           "name": "Call first",
@@ -240,8 +1062,8 @@
       ],
       "required": true,
       "seo": {
-        "title": "Heating, cooling, plumbing and electrical",
-        "description": "Repairs, installations and maintenance by licensed technicians."
+        "title": "What needs fixing?",
+        "description": "Heating, cooling, plumbing and electrical work by one local team."
       }
     },
     {
@@ -250,29 +1072,56 @@
       "layouts": [
         {
           "id": "grid",
-          "name": "Grid",
+          "name": "Services and process",
           "sections": [
             {
               "component": "hero",
               "variant": "minimal",
               "props": {
-                "heading": "Services"
+                "heading": "What needs fixing?",
+                "intro": "Heating, cooling, plumbing and electrical work by one local team.",
+                "background": "dark"
               }
             },
             {
               "component": "service-grid",
               "props": {
-                "count": 24
+                "count": 24,
+                "showLink": true
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "heading": "From call to fixed",
+                "items": [
+                  {
+                    "title": "Call or book online",
+                    "text": "Tell us what is wrong and when you are home."
+                  },
+                  {
+                    "title": "We come and look",
+                    "text": "The technician explains the fault in plain words."
+                  },
+                  {
+                    "title": "You approve the price",
+                    "text": "Nothing starts without your yes."
+                  },
+                  {
+                    "title": "Fixed and checked",
+                    "text": "We test everything and leave the place clean."
+                  }
+                ],
+                "background": "surface"
               }
             },
             {
               "component": "cta",
-              "variant": "band",
               "props": {
-                "heading": "Not listed? Ask us.",
+                "heading": "Talk to a person, not a menu",
                 "primary": {
-                  "label": "Contact",
-                  "url": "/contact/"
+                  "label": "Request service",
+                  "url": "/quote/"
                 },
                 "showPhone": true
               }
@@ -280,71 +1129,52 @@
           ]
         }
       ],
-      "required": true
+      "required": true,
+      "seo": {
+        "title": "HVAC, Plumbing & Electrical services",
+        "description": "Heating, cooling, plumbing and electrical work by one local team."
+      }
     },
     {
-      "slug": "service-areas",
-      "title": "Service areas",
+      "slug": "projects",
+      "title": "Our work",
       "layouts": [
         {
-          "id": "list",
-          "name": "List",
+          "id": "portfolio",
+          "name": "Portfolio",
           "sections": [
             {
               "component": "hero",
               "variant": "minimal",
               "props": {
-                "heading": "Areas we serve"
+                "heading": "Recent jobs",
+                "background": "dark"
               }
             },
             {
-              "component": "service-areas",
-              "variant": "columns"
-            },
-            {
-              "component": "map",
-              "variant": "card"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "reviews",
-      "title": "Reviews",
-      "layouts": [
-        {
-          "id": "wall",
-          "name": "Wall",
-          "sections": [
-            {
-              "component": "hero",
-              "variant": "minimal",
+              "component": "project-portfolio",
               "props": {
-                "heading": "What customers say"
-              }
-            },
-            {
-              "component": "testimonials",
-              "variant": "wall",
-              "props": {
-                "count": 12
+                "count": 24
               }
             },
             {
               "component": "cta",
-              "variant": "band",
               "props": {
-                "heading": "Join them",
+                "heading": "Talk to a person, not a menu",
                 "primary": {
-                  "label": "Book service",
-                  "url": "/book/"
-                }
+                  "label": "Request service",
+                  "url": "/quote/"
+                },
+                "showPhone": true
               }
             }
           ]
         }
-      ]
+      ],
+      "seo": {
+        "title": "Recent jobs",
+        "description": "Finished work with photos and details."
+      }
     },
     {
       "slug": "about",
@@ -352,40 +1182,154 @@
       "layouts": [
         {
           "id": "story",
-          "name": "Story",
+          "name": "Story and team",
           "sections": [
             {
               "component": "hero",
               "variant": "minimal",
               "props": {
-                "heading": "About us"
+                "heading": "Your neighbours with the toolbox",
+                "background": "dark"
               }
             },
             {
               "component": "content-section",
-              "variant": "image-left",
+              "variant": "image-right",
               "props": {
-                "heading": "A local team you can trust",
-                "text": "Tell your story: how long you have served the area and what you promise every customer."
+                "heading": "Our story",
+                "text": "Tell people who you are: when you started, who drives the trucks and what you care about.\n\nMention your training and the brands you know best. Use a photo of your own team.",
+                "points": [
+                  "Background-checked technicians, if you check them",
+                  "Prices agreed before work starts",
+                  "Work explained in plain words"
+                ]
+              },
+              "media": {
+                "image": "trades-mechanical"
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "heading": "Good work is only half of it",
+                "items": [
+                  {
+                    "icon": "clock",
+                    "title": "A real arrival window",
+                    "text": "You get a text when the technician is on the way."
+                  },
+                  {
+                    "icon": "doc",
+                    "title": "Price before work",
+                    "text": "You approve the price in writing before we start."
+                  },
+                  {
+                    "icon": "truck",
+                    "title": "A stocked truck",
+                    "text": "Common parts travel with us, so one visit often does it."
+                  },
+                  {
+                    "icon": "star",
+                    "title": "Tidy work",
+                    "text": "Shoe covers, a clean-up and photos of what we did."
+                  }
+                ],
+                "background": "surface"
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "heading": "From call to fixed",
+                "items": [
+                  {
+                    "title": "Call or book online",
+                    "text": "Tell us what is wrong and when you are home."
+                  },
+                  {
+                    "title": "We come and look",
+                    "text": "The technician explains the fault in plain words."
+                  },
+                  {
+                    "title": "You approve the price",
+                    "text": "Nothing starts without your yes."
+                  },
+                  {
+                    "title": "Fixed and checked",
+                    "text": "We test everything and leave the place clean."
+                  }
+                ]
               }
             },
             {
               "component": "team",
-              "variant": "cards",
               "props": {
-                "heading": "Meet the technicians"
+                "heading": "The team",
+                "background": "surface"
               }
             },
             {
               "component": "certifications",
               "variant": "list",
               "props": {
-                "heading": "Licences and insurance"
+                "heading": "Licences and training"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Talk to a person, not a menu",
+                "primary": {
+                  "label": "Request service",
+                  "url": "/quote/"
+                },
+                "showPhone": true
               }
             }
           ]
         }
-      ]
+      ],
+      "seo": {
+        "title": "About us",
+        "description": "Who we are and how we work."
+      }
+    },
+    {
+      "slug": "service-areas",
+      "title": "Service areas",
+      "layouts": [
+        {
+          "id": "list",
+          "name": "List and map",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "We are probably close by",
+                "intro": "Not on the list? Call and ask.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "service-areas",
+              "variant": "columns",
+              "props": {
+                "count": 60
+              }
+            },
+            {
+              "component": "map",
+              "variant": "card"
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Service areas",
+        "description": "Cities and counties we serve."
+      }
     },
     {
       "slug": "faq",
@@ -399,30 +1343,35 @@
               "component": "hero",
               "variant": "minimal",
               "props": {
-                "heading": "Frequently asked questions"
+                "heading": "Good to know",
+                "background": "dark"
               }
             },
             {
               "component": "faq",
               "variant": "accordion",
               "props": {
-                "count": 20
+                "count": 30
               }
             },
             {
               "component": "cta",
-              "variant": "band",
               "props": {
                 "heading": "Still have a question?",
                 "primary": {
                   "label": "Contact us",
                   "url": "/contact/"
-                }
+                },
+                "showPhone": true
               }
             }
           ]
         }
-      ]
+      ],
+      "seo": {
+        "title": "Questions and answers",
+        "description": "Answers to common questions."
+      }
     },
     {
       "slug": "news",
@@ -436,19 +1385,24 @@
               "component": "hero",
               "variant": "minimal",
               "props": {
-                "heading": "News and tips"
+                "heading": "Look after your home",
+                "background": "dark"
               }
             },
             {
               "component": "posts-list",
               "variant": "cards",
               "props": {
-                "count": 9
+                "count": 12
               }
             }
           ]
         }
-      ]
+      ],
+      "seo": {
+        "title": "News and tips",
+        "description": "Articles and company news."
+      }
     },
     {
       "slug": "contact",
@@ -463,7 +1417,7 @@
               "variant": "minimal",
               "props": {
                 "heading": "Contact us",
-                "intro": "Tell us about your project and we will get back to you."
+                "background": "dark"
               }
             },
             {
@@ -484,7 +1438,8 @@
               "component": "hero",
               "variant": "minimal",
               "props": {
-                "heading": "Contact us"
+                "heading": "Contact us",
+                "background": "dark"
               }
             },
             {
@@ -505,12 +1460,12 @@
       "required": true,
       "seo": {
         "title": "Contact",
-        "description": "Call, email or send us a message."
+        "description": "Phone, email, address and a contact form."
       }
     },
     {
-      "slug": "book",
-      "title": "Book service",
+      "slug": "quote",
+      "title": "Request service",
       "layouts": [
         {
           "id": "form",
@@ -520,34 +1475,43 @@
               "component": "hero",
               "variant": "minimal",
               "props": {
-                "heading": "Book service",
-                "intro": "We confirm your appointment by phone or email."
+                "heading": "Request a visit",
+                "intro": "Call us or send a request and we will confirm a time.",
+                "background": "dark"
               }
             },
             {
-              "component": "quote-form",
-              "variant": "single",
+              "component": "quote-form"
+            },
+            {
+              "component": "testimonials",
+              "variant": "cards",
               "props": {
-                "submitLabel": "Request appointment"
+                "count": 3,
+                "background": "surface"
               }
             }
           ]
         }
       ],
-      "required": true
+      "required": true,
+      "seo": {
+        "title": "Request a visit",
+        "description": "Call us or send a request and we will confirm a time."
+      }
     }
   ],
   "conversionGoals": [
     {
-      "id": "call",
-      "label": "Phone call",
+      "id": "quote",
+      "label": "Request service",
       "primary": true,
-      "component": "emergency-banner"
+      "component": "quote-form"
     },
     {
-      "id": "book",
-      "label": "Service request",
-      "component": "quote-form"
+      "id": "call",
+      "label": "Phone call",
+      "component": "cta"
     },
     {
       "id": "contact",
@@ -556,7 +1520,7 @@
     }
   ],
   "seo": {
-    "titlePattern": "{title} | {site} \u2013 {city}",
+    "titlePattern": "{title} | {site} – {city}",
     "keywords": [
       "{city} plumber",
       "{city} HVAC repair",
@@ -566,6 +1530,7 @@
     "localLandingPages": true,
     "urlStructure": {
       "service": "/services/{slug}/",
+      "project": "/projects/{slug}/",
       "service_area": "/service-areas/{slug}/"
     }
   },
@@ -573,6 +1538,7 @@
     "organization": "HomeAndConstructionBusiness",
     "contentTypes": {
       "service": "Service",
+      "project": "CreativeWork",
       "testimonial": "Review",
       "faq": "FAQPage"
     }
@@ -585,21 +1551,27 @@
       "status": "available"
     },
     {
+      "id": "webhooks",
+      "name": "Signed webhooks (Zapier, Make, own systems)",
+      "purpose": "Send every new lead to another tool",
+      "status": "available"
+    },
+    {
+      "id": "analytics",
+      "name": "Google Analytics 4, Tag Manager, Plausible",
+      "purpose": "Visits and conversions, after consent",
+      "status": "available"
+    },
+    {
       "id": "google-business-profile",
       "name": "Google Business Profile",
       "purpose": "Reviews and map listing",
       "status": "planned"
     },
     {
-      "id": "field-service",
-      "name": "Field service software (ServiceTitan, Housecall Pro, Jobber)",
-      "purpose": "Online booking and job hand-off",
-      "status": "planned"
-    },
-    {
-      "id": "sms",
-      "name": "SMS alerts",
-      "purpose": "Text the on-call technician about urgent leads",
+      "id": "servicetitan",
+      "name": "ServiceTitan, Housecall Pro, Jobber",
+      "purpose": "Hand new service requests to the dispatch tool",
       "status": "planned"
     }
   ],

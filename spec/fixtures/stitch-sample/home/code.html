@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<!-- Self-made sample for the importer tests, not a real Stitch project. -->
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<title>Sample Roofline</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+tailwind.config = { darkMode: "class", theme: { extend: {
+  colors: { "primary": "#0F4C5C", "on-primary": "#ffffff", "secondary": "#E36414", "background": "#ffffff", "surface-container-low": "#F1F5F7", "on-surface-variant": "#8A97A3", "inverse-surface": "#0B1F2A" },
+  fontFamily: { "headline": ["Outfit"], "body": ["Inter"] },
+  borderRadius: { "DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.25rem", "full": "9999px" }
+} } }
+</script></head>
+<body class="bg-background font-body text-on-background">
+<nav class="fixed top-0 w-full bg-white shadow-sm z-50"><div class="max-w-7xl mx-auto flex justify-between items-center px-8 py-4">
+<div class="text-xl font-bold text-primary">Sample Roofline</div>
+<div class="hidden md:flex gap-8"><a href="#">Services</a><a href="#">Projects</a><a href="#">About</a></div>
+<div class="flex gap-4 items-center"><a href="tel:5125550100">(512) 555-0100</a><button class="bg-secondary text-white px-6 py-3 rounded-full">Get an estimate</button></div>
+</div></nav>
+<main>
+<section class="relative min-h-[80vh] flex items-center">
+<div class="absolute inset-0 bg-cover" style="background-image: url('https://example.invalid/roof.jpg')"></div>
+<div class="relative max-w-7xl mx-auto px-8 text-white">
+<span class="uppercase text-sm">Roofing and gutters</span>
+<h1 class="font-headline text-5xl md:text-7xl font-bold tracking-tight">A roof you can forget about</h1>
+<p class="text-xl mt-6">Repairs, replacements and storm work by one local crew.</p>
+<div class="flex gap-4 mt-8"><button class="bg-secondary text-white px-8 py-4 rounded-full">Get an estimate</button><button class="border border-white px-8 py-4 rounded-full">See our work</button></div>
+</div></section>
+<section class="py-24 bg-surface-container-low"><div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-12"><h2 class="font-headline text-4xl font-bold">Our roofing services</h2><p class="text-on-surface-variant">Pick the job and we tell you what it takes.</p></div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-white rounded-xl shadow-lg overflow-hidden md:col-span-2"><img src="https://example.invalid/a.jpg" alt=""/><div class="p-6"><h3>Roof replacement</h3><p>Tear-off, deck and new shingles.</p></div></div>
+<div class="bg-white rounded-xl shadow-lg overflow-hidden"><img src="https://example.invalid/b.jpg" alt=""/><div class="p-6"><h3>Leak repair</h3><p>Found and closed the same day when it can be.</p></div></div>
+<div class="bg-white rounded-xl shadow-lg overflow-hidden"><img src="https://example.invalid/c.jpg" alt=""/><div class="p-6"><h3>Gutters</h3><p>Seamless aluminium, cut on site.</p></div></div>
+<div class="bg-white rounded-xl shadow-lg overflow-hidden"><img src="https://example.invalid/d.jpg" alt=""/><div class="p-6"><h3>Storm damage</h3><p>Photos and papers for your insurer.</p></div></div>
+</div></div></section>
+<section class="py-16 bg-inverse-surface text-white"><div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+<div><div class="text-5xl font-bold">1,200+</div><div>Roofs finished</div></div>
+<div><div class="text-5xl font-bold">25</div><div>Years in business</div></div>
+<div><div class="text-5xl font-bold">98%</div><div>On schedule</div></div>
+<div><div class="text-5xl font-bold">4.9</div><div>Average rating</div></div>
+</div></section>
+<section class="py-24"><div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-12"><h2 class="font-headline text-4xl font-bold">How it works</h2></div>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="border rounded-xl p-8"><span class="text-4xl">01</span><h3>We look at the roof</h3><p>Photos from every side.</p></div>
+<div class="border rounded-xl p-8"><span class="text-4xl">02</span><h3>You get a written price</h3><p>With the dates.</p></div>
+<div class="border rounded-xl p-8"><span class="text-4xl">03</span><h3>We build and clean up</h3><p>Magnets for the nails included.</p></div>
+</div></div></section>
+<section class="py-24 bg-surface-container-low"><div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-12"><h2 class="font-headline text-4xl font-bold">What homeowners say</h2></div>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="bg-white rounded-xl shadow-lg p-8"><span class="material-symbols-outlined">format_quote</span><p>Invented sample review one.</p><strong>Person A</strong></div>
+<div class="bg-white rounded-xl shadow-lg p-8"><span class="material-symbols-outlined">format_quote</span><p>Invented sample review two.</p><strong>Person B</strong></div>
+<div class="bg-white rounded-xl shadow-lg p-8"><span class="material-symbols-outlined">format_quote</span><p>Invented sample review three.</p><strong>Person C</strong></div>
+</div></div></section>
+<section class="py-24"><div class="max-w-7xl mx-auto px-8 text-center">
+<h2 class="font-headline text-4xl font-bold">Is water coming in right now?</h2><p>Call and we cover the hole first.</p>
+<button class="bg-secondary text-white px-8 py-4 rounded-full mt-8">Get help today</button></div></section>
+</main>
+<footer class="bg-inverse-surface text-white py-16"><div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-8 px-8">
+<div><strong>Sample Roofline</strong><p>Roofs and gutters.</p></div><div><h4>Services</h4><a href="#">Repair</a></div><div><h4>Company</h4><a href="#">About</a></div><div><h4>Contact</h4><a href="#">Call</a></div>
+</div></footer>
+</body></html>

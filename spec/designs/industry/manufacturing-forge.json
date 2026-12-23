@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "manufacturing-forge",
+  "version": "1.0.0",
+  "name": "Forge",
+  "description": "Heat and steel: a dark page, molten orange and a full-screen photo of sparks under a huge headline.",
+  "scope": "industry",
+  "industry": "manufacturing",
+  "homeLayout": "forge",
+  "picture": "manufacturing-weld",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#ffffff",
+        "surface": "#f4f2f0",
+        "text": "#17120f",
+        "muted": "#5d5550",
+        "primary": "#b03a00",
+        "onPrimary": "#ffffff",
+        "accent": "#ff6a1a",
+        "onAccent": "#111111",
+        "border": "#d7d5d3",
+        "deep": "#14100e",
+        "onDeep": "#ffffff",
+        "accentLight": "#ff6a1a"
+      },
+      "dark": {
+        "background": "#141110",
+        "surface": "#1f1a18",
+        "text": "#f3f4f6",
+        "muted": "#acabac",
+        "primary": "#ff7a33",
+        "onPrimary": "#111111",
+        "accent": "#ff6a1a",
+        "onAccent": "#111111",
+        "border": "#3e3a38",
+        "deep": "#0c0a09",
+        "onDeep": "#ffffff",
+        "card": "#1f1a18",
+        "accentLight": "#ff6a1a"
+      }
+    },
+    "font": {
+      "heading": "big-shoulders",
+      "body": "ibm-plex-sans",
+      "baseSize": 17,
+      "scale": 1.38,
+      "headingWeight": 800,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "uppercase",
+      "letterSpacing": 0,
+      "display": 1.75
+    },
+    "space": {
+      "unit": 4,
+      "section": "airy",
+      "container": 1360,
+      "gutter": 14
+    },
+    "radius": {
+      "small": 0,
+      "medium": 0,
+      "large": 0,
+      "button": "square"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "filled",
+    "headerSurface": "dark",
+    "footerSurface": "dark",
+    "heroOverlay": "scrim",
+    "imageShape": "square",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "dark",
+    "sectionHead": "split",
+    "eyebrow": "bar",
+    "texture": "none",
+    "buttonStyle": "arrow"
+  },
+  "components": {
+    "site-header": "fullscreen",
+    "hero": "full-bleed",
+    "service-grid": "bento",
+    "project-portfolio": "mosaic",
+    "stats": "photo",
+    "testimonials": "quote-large",
+    "cta": "photo",
+    "content-section": "image-left",
+    "features": "panels",
+    "timeline": "horizontal",
+    "faq": "split",
+    "listing": "rows",
+    "posts-list": "feature",
+    "team": "compact",
+    "service-areas": "chips",
+    "quote-form": "compact",
+    "contact-form": "split-with-info",
+    "certifications": "logos",
+    "site-footer": "statement",
+    "entry-header": "photo"
+  }
+}

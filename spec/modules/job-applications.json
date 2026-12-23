@@ -3,13 +3,99 @@
   "id": "job-applications",
   "version": "1.0.0",
   "name": "Job applications",
-  "description": "Online job applications with CV upload, linked to a job opening.",
+  "description": "Applications for a job opening with a CV. Files are checked, kept outside the public folder and deleted after a set time.",
   "category": "leads",
-  "status": "planned",
+  "status": "stable",
   "phase": 2,
   "platforms": {
-    "wordpress": "planned",
+    "wordpress": "implemented",
     "drupal": "planned",
     "next": "planned"
-  }
+  },
+  "requires": [
+    "careers@^1.0",
+    "leads@^1.0"
+  ],
+  "settings": {
+    "type": "object",
+    "properties": {
+      "maxMegabytes": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 20,
+        "default": 5,
+        "title": "Largest CV in MB"
+      },
+      "retentionDays": {
+        "type": "integer",
+        "minimum": 30,
+        "maximum": 730,
+        "default": 180,
+        "title": "Delete applications after days"
+      }
+    }
+  },
+  "contentTypes": [
+    {
+      "id": "application",
+      "label": "Applications",
+      "singular": "Application",
+      "slug": "applications",
+      "public": false,
+      "archive": false,
+      "supports": [
+        "title",
+        "editor"
+      ],
+      "icon": "id-alt",
+      "fields": [
+        {
+          "key": "name",
+          "label": "Name",
+          "type": "text",
+          "public": false
+        },
+        {
+          "key": "email",
+          "label": "Email",
+          "type": "email",
+          "public": false
+        },
+        {
+          "key": "phone",
+          "label": "Phone",
+          "type": "tel",
+          "public": false
+        },
+        {
+          "key": "job",
+          "label": "Job (ID)",
+          "type": "number",
+          "public": false
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "type": "select",
+          "options": {
+            "new": "New",
+            "interview": "Interview",
+            "offer": "Offer",
+            "hired": "Hired",
+            "rejected": "Rejected"
+          },
+          "public": false
+        },
+        {
+          "key": "notes",
+          "label": "Notes",
+          "type": "textarea",
+          "public": false
+        }
+      ]
+    }
+  ],
+  "capabilities": [
+    "gc_manage_leads"
+  ]
 }

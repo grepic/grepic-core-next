@@ -28,7 +28,8 @@
       ],
       "fields": [],
       "schemaOrg": "Question",
-      "icon": "editor-help"
+      "icon": "editor-help",
+      "detailPages": false
     }
   ],
   "taxonomies": [

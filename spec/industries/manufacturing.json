@@ -1,0 +1,1580 @@
+{
+  "$schema": "../schemas/industry-profile.schema.json",
+  "id": "manufacturing",
+  "version": "1.0.0",
+  "name": "Industrial & Manufacturing",
+  "status": "ready",
+  "description": "Contract manufacturers, machine shops, fabricators and industrial groups. Sells capability and reliability to buyers and engineers, converts with quote requests that include a drawing.",
+  "subIndustries": [
+    {
+      "id": "machine-shop",
+      "name": "CNC machine shop",
+      "schemaOrg": "LocalBusiness",
+      "services": [
+        "Milling",
+        "Turning",
+        "Prototypes"
+      ]
+    },
+    {
+      "id": "fabrication",
+      "name": "Metal fabrication",
+      "schemaOrg": "LocalBusiness",
+      "services": [
+        "Welding",
+        "Cutting",
+        "Forming"
+      ]
+    },
+    {
+      "id": "assembly",
+      "name": "Contract assembly",
+      "schemaOrg": "LocalBusiness",
+      "services": [
+        "Assembly",
+        "Testing",
+        "Packing"
+      ]
+    },
+    {
+      "id": "industrial-supplier",
+      "name": "Industrial supplier",
+      "schemaOrg": "Store",
+      "services": [
+        "Standard parts",
+        "Call-off stock",
+        "Kitting"
+      ]
+    }
+  ],
+  "modules": {
+    "recommended": [
+      "services",
+      "projects",
+      "products",
+      "testimonials",
+      "team",
+      "certifications",
+      "faq",
+      "service-areas",
+      "leads",
+      "quote-requests",
+      "seo",
+      "local-seo",
+      "redirects",
+      "media-optimization",
+      "security"
+    ],
+    "optional": [
+      "careers",
+      "documents",
+      "events",
+      "multilingual",
+      "analytics",
+      "external-api",
+      "job-applications"
+    ]
+  },
+  "fields": {
+    "product": [
+      {
+        "key": "material",
+        "label": "Material",
+        "type": "text"
+      },
+      {
+        "key": "tolerance",
+        "label": "Tolerance",
+        "type": "text"
+      },
+      {
+        "key": "lead_time",
+        "label": "Lead time",
+        "type": "text"
+      },
+      {
+        "key": "moq",
+        "label": "Smallest order",
+        "type": "text"
+      }
+    ],
+    "service": [
+      {
+        "key": "max_size",
+        "label": "Largest part",
+        "type": "text"
+      },
+      {
+        "key": "materials",
+        "label": "Materials",
+        "type": "text"
+      },
+      {
+        "key": "tolerance",
+        "label": "Typical tolerance",
+        "type": "text"
+      }
+    ],
+    "project": [
+      {
+        "key": "volume",
+        "label": "Volume",
+        "type": "text"
+      },
+      {
+        "key": "sector",
+        "label": "Industry served",
+        "type": "text"
+      }
+    ]
+  },
+  "designs": [
+    "manufacturing-precision",
+    "manufacturing-forge",
+    "manufacturing-assembly",
+    "manufacturing-meridian"
+  ],
+  "navigation": [
+    {
+      "label": "Services",
+      "page": "services"
+    },
+    {
+      "label": "Case studies",
+      "page": "projects"
+    },
+    {
+      "label": "Products",
+      "page": "products"
+    },
+    {
+      "label": "About",
+      "page": "about",
+      "children": [
+        {
+          "label": "Service areas",
+          "page": "service-areas"
+        },
+        {
+          "label": "FAQ",
+          "page": "faq"
+        },
+        {
+          "label": "News",
+          "page": "news"
+        }
+      ]
+    },
+    {
+      "label": "Contact",
+      "page": "contact"
+    }
+  ],
+  "menus": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "description": "Main pages in one row, the rest under About.",
+      "items": [
+        {
+          "label": "Services",
+          "page": "services"
+        },
+        {
+          "label": "Case studies",
+          "page": "projects"
+        },
+        {
+          "label": "Products",
+          "page": "products"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "Service areas",
+              "page": "service-areas"
+            },
+            {
+              "label": "FAQ",
+              "page": "faq"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "mega",
+      "name": "Wide menu with services",
+      "description": "Services and areas open as a wide panel with live links to your content.",
+      "header": "mega",
+      "items": [
+        {
+          "label": "Services",
+          "page": "services",
+          "source": "services"
+        },
+        {
+          "label": "Case studies",
+          "page": "projects"
+        },
+        {
+          "label": "Products",
+          "page": "products"
+        },
+        {
+          "label": "Service areas",
+          "page": "service-areas",
+          "source": "service-areas"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "FAQ",
+              "page": "faq"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "short",
+      "name": "Short menu",
+      "description": "Four links for one-page and campaign sites.",
+      "items": [
+        {
+          "label": "Services",
+          "page": "services"
+        },
+        {
+          "label": "Case studies",
+          "page": "projects"
+        },
+        {
+          "label": "About",
+          "page": "about"
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    }
+  ],
+  "chrome": {
+    "topText": "Machining, welding and assembly",
+    "ctaLabel": "Request a quote",
+    "ctaPage": "quote",
+    "secondaryLabel": "Contact",
+    "secondaryPage": "contact",
+    "footerHeading": "Got a drawing? We will price it.",
+    "footerText": "From raw stock to a finished assembly, without sending your part around the country."
+  },
+  "pages": [
+    {
+      "slug": "",
+      "title": "Home",
+      "layouts": [
+        {
+          "id": "precision",
+          "name": "Precision",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Contract manufacturing",
+                "heading": "Parts that fit the first time",
+                "text": "CNC machining and assembly for companies that measure everything twice.",
+                "primary": {
+                  "label": "Request a quote",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "Capabilities",
+                  "url": "/services/"
+                },
+                "stats": [
+                  {
+                    "value": "±0.005 mm",
+                    "label": "tolerance on small parts"
+                  },
+                  {
+                    "value": "120,000 sq ft",
+                    "label": "of production floor"
+                  },
+                  {
+                    "value": "64",
+                    "label": "CNC machines"
+                  },
+                  {
+                    "value": "3",
+                    "label": "shifts a day"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "manufacturing-cnc"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Capabilities",
+                "heading": "Everything under one roof",
+                "intro": "From raw stock to a finished assembly, without sending your part around the country.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All capabilities",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "eyebrow": "Products",
+                "heading": "Standard products",
+                "background": "surface",
+                "contentType": "product",
+                "perPage": 6,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "Full catalogue",
+                  "url": "/products/"
+                }
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "The company",
+                "heading": "A factory you can walk through",
+                "text": "Describe the plant: what you make, for whom, and what sets the machines and the people apart.\n\nInvite customers to visit. Buyers trust a factory they have seen.",
+                "points": [
+                  "Name your key machines",
+                  "State real tolerances and sizes",
+                  "Say which standards you work to"
+                ],
+                "link": {
+                  "label": "About the company",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "manufacturing-parts"
+              }
+            },
+            {
+              "component": "features",
+              "variant": "split-list",
+              "props": {
+                "eyebrow": "From drawing to delivery",
+                "heading": "How we take on a part",
+                "items": [
+                  {
+                    "title": "Send the drawing",
+                    "text": "STEP, DWG or a PDF with the quantity you need."
+                  },
+                  {
+                    "title": "We check it",
+                    "text": "An engineer looks at tolerances, material and cost."
+                  },
+                  {
+                    "title": "First article",
+                    "text": "You approve a measured sample before the series."
+                  },
+                  {
+                    "title": "Series and stock",
+                    "text": "Call-offs, labels and packing the way your line needs them."
+                  }
+                ]
+              },
+              "media": {
+                "image": "manufacturing-gears"
+              }
+            },
+            {
+              "component": "certifications",
+              "props": {
+                "heading": "Quality standards",
+                "background": "surface"
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "For buyers and engineers",
+                "count": 5
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Next step",
+                "heading": "Got a drawing? We will price it.",
+                "text": "Send the file and the quantity. An engineer answers, not a form letter.",
+                "primary": {
+                  "label": "Request a quote",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "forge",
+          "name": "Forge",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Welding and heavy fabrication",
+                "heading": "Made in fire",
+                "text": "Frames, tanks and structures welded by people who sign their work.",
+                "primary": {
+                  "label": "Start a project",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "Case studies",
+                  "url": "/projects/"
+                },
+                "stats": [
+                  {
+                    "value": "±0.005 mm",
+                    "label": "tolerance on small parts"
+                  },
+                  {
+                    "value": "120,000 sq ft",
+                    "label": "of production floor"
+                  },
+                  {
+                    "value": "64",
+                    "label": "CNC machines"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "manufacturing-weld"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Capabilities",
+                "heading": "Everything under one roof",
+                "intro": "From raw stock to a finished assembly, without sending your part around the country.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All capabilities",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "The company",
+                "heading": "A factory you can walk through",
+                "text": "Describe the plant: what you make, for whom, and what sets the machines and the people apart.\n\nInvite customers to visit. Buyers trust a factory they have seen.",
+                "background": "surface",
+                "points": [
+                  "Name your key machines",
+                  "State real tolerances and sizes",
+                  "Say which standards you work to"
+                ],
+                "link": {
+                  "label": "About the company",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "manufacturing-steel"
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "eyebrow": "Case studies",
+                "heading": "Parts with a story",
+                "count": 5,
+                "link": {
+                  "label": "All case studies",
+                  "url": "/projects/"
+                }
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Customers",
+                "heading": "What buyers tell us",
+                "background": "surface",
+                "count": 1
+              }
+            },
+            {
+              "component": "features",
+              "props": {
+                "eyebrow": "Industries",
+                "heading": "Where our parts end up",
+                "items": [
+                  {
+                    "title": "Mobility",
+                    "text": "Brackets, frames and drive parts.",
+                    "link": {
+                      "label": "See capabilities",
+                      "url": "/services/"
+                    }
+                  },
+                  {
+                    "title": "Energy",
+                    "text": "Heavy welded structures and housings.",
+                    "link": {
+                      "label": "See case studies",
+                      "url": "/projects/"
+                    }
+                  },
+                  {
+                    "title": "Machinery",
+                    "text": "Assemblies ready to bolt on.",
+                    "link": {
+                      "label": "Browse products",
+                      "url": "/products/"
+                    }
+                  }
+                ]
+              },
+              "media": {
+                "items": [
+                  "manufacturing-line",
+                  "manufacturing-plant",
+                  "manufacturing-gears"
+                ]
+              }
+            },
+            {
+              "component": "stats",
+              "props": {
+                "heading": "Capacity at a glance",
+                "text": "Replace these sample figures with your own.",
+                "items": [
+                  {
+                    "value": "±0.005 mm",
+                    "label": "tolerance on small parts"
+                  },
+                  {
+                    "value": "120,000 sq ft",
+                    "label": "of production floor"
+                  },
+                  {
+                    "value": "64",
+                    "label": "CNC machines"
+                  },
+                  {
+                    "value": "3",
+                    "label": "shifts a day"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "manufacturing-plant"
+              }
+            },
+            {
+              "component": "posts-list",
+              "props": {
+                "eyebrow": "News",
+                "heading": "From the shop floor",
+                "count": 4,
+                "link": {
+                  "label": "All articles",
+                  "url": "/news/"
+                }
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Next step",
+                "heading": "Got a drawing? We will price it.",
+                "text": "Send the file and the quantity. An engineer answers, not a form letter.",
+                "primary": {
+                  "label": "Request a quote",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              },
+              "media": {
+                "image": "manufacturing-line"
+              }
+            }
+          ]
+        },
+        {
+          "id": "assembly",
+          "name": "Assembly",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Automation and assembly",
+                "heading": "The factory behind your product",
+                "text": "Robot welding, assembly and testing on lines that change over in hours.",
+                "primary": {
+                  "label": "Get a quote",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "Visit the plant",
+                  "url": "/contact/"
+                },
+                "actions": [
+                  {
+                    "label": "Send a drawing",
+                    "icon": "doc",
+                    "url": "/quote/"
+                  },
+                  {
+                    "label": "Browse products",
+                    "icon": "box",
+                    "url": "/products/"
+                  },
+                  {
+                    "label": "Join the team",
+                    "icon": "users",
+                    "url": "/about/"
+                  }
+                ],
+                "stats": [
+                  {
+                    "value": "±0.005 mm",
+                    "label": "tolerance on small parts"
+                  },
+                  {
+                    "value": "120,000 sq ft",
+                    "label": "of production floor"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "manufacturing-line",
+                "images": [
+                  "manufacturing-gears"
+                ]
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Capabilities",
+                "heading": "Everything under one roof",
+                "intro": "From raw stock to a finished assembly, without sending your part around the country.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All capabilities",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "eyebrow": "Working with us",
+                "heading": "Built for buyers and engineers",
+                "background": "dark",
+                "items": [
+                  {
+                    "icon": "ruler",
+                    "title": "Measured, not guessed",
+                    "text": "Every batch leaves with the inspection data you ask for."
+                  },
+                  {
+                    "icon": "clock",
+                    "title": "Lead times you can plan with",
+                    "text": "You get a date with the quote and a warning if it moves."
+                  },
+                  {
+                    "icon": "layers",
+                    "title": "Prototype to series",
+                    "text": "The same engineers stay with the part as volumes grow."
+                  },
+                  {
+                    "icon": "users",
+                    "title": "Engineers on the phone",
+                    "text": "Talk to the people who will make your part."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "eyebrow": "Case studies",
+                "heading": "Parts with a story",
+                "count": 4,
+                "link": {
+                  "label": "All case studies",
+                  "url": "/projects/"
+                }
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "The company",
+                "heading": "A factory you can walk through",
+                "text": "Describe the plant: what you make, for whom, and what sets the machines and the people apart.\n\nInvite customers to visit. Buyers trust a factory they have seen.",
+                "points": [
+                  "Name your key machines",
+                  "State real tolerances and sizes",
+                  "Say which standards you work to"
+                ],
+                "link": {
+                  "label": "About the company",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "manufacturing-cnc"
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "eyebrow": "Products",
+                "heading": "Standard products",
+                "background": "surface",
+                "contentType": "product",
+                "perPage": 3,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "Full catalogue",
+                  "url": "/products/"
+                }
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "eyebrow": "Ordering",
+                "heading": "Four steps to a series",
+                "items": [
+                  {
+                    "title": "Send a drawing",
+                    "text": "Any common CAD format or a PDF."
+                  },
+                  {
+                    "title": "Get price and date",
+                    "text": "With notes on how to make it cheaper."
+                  },
+                  {
+                    "title": "Approve the sample",
+                    "text": "Measured and documented."
+                  },
+                  {
+                    "title": "Start the series",
+                    "text": "Delivered on your schedule."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Customers",
+                "heading": "What buyers tell us",
+                "background": "surface",
+                "count": 3
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Next step",
+                "heading": "Got a drawing? We will price it.",
+                "text": "Send the file and the quantity. An engineer answers, not a form letter.",
+                "primary": {
+                  "label": "Request a quote",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "meridian",
+          "name": "Meridian",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Industrial group",
+                "heading": "Engineering that industry stands on",
+                "text": "Components, structures and drives for energy, mobility and machinery.",
+                "primary": {
+                  "label": "Talk to sales",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "Our industries",
+                  "url": "/services/"
+                },
+                "actions": [
+                  {
+                    "label": "Capabilities",
+                    "icon": "gear",
+                    "url": "/services/"
+                  },
+                  {
+                    "label": "Products",
+                    "icon": "box",
+                    "url": "/products/"
+                  },
+                  {
+                    "label": "Case studies",
+                    "icon": "doc",
+                    "url": "/projects/"
+                  }
+                ]
+              },
+              "media": {
+                "image": "manufacturing-plant"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Capabilities",
+                "heading": "Everything under one roof",
+                "intro": "From raw stock to a finished assembly, without sending your part around the country.",
+                "background": "surface",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All capabilities",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "variant": "panels",
+              "props": {
+                "eyebrow": "Industries",
+                "heading": "Where our parts end up",
+                "items": [
+                  {
+                    "title": "Mobility",
+                    "text": "Brackets, frames and drive parts.",
+                    "link": {
+                      "label": "See capabilities",
+                      "url": "/services/"
+                    }
+                  },
+                  {
+                    "title": "Energy",
+                    "text": "Heavy welded structures and housings.",
+                    "link": {
+                      "label": "See case studies",
+                      "url": "/projects/"
+                    }
+                  },
+                  {
+                    "title": "Machinery",
+                    "text": "Assemblies ready to bolt on.",
+                    "link": {
+                      "label": "Browse products",
+                      "url": "/products/"
+                    }
+                  }
+                ]
+              },
+              "media": {
+                "items": [
+                  "manufacturing-line",
+                  "manufacturing-plant",
+                  "manufacturing-gears"
+                ]
+              }
+            },
+            {
+              "component": "stats",
+              "props": {
+                "heading": "Capacity at a glance",
+                "text": "Replace these sample figures with your own.",
+                "items": [
+                  {
+                    "value": "±0.005 mm",
+                    "label": "tolerance on small parts"
+                  },
+                  {
+                    "value": "120,000 sq ft",
+                    "label": "of production floor"
+                  },
+                  {
+                    "value": "64",
+                    "label": "CNC machines"
+                  },
+                  {
+                    "value": "3",
+                    "label": "shifts a day"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "manufacturing-steel"
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "The company",
+                "heading": "A factory you can walk through",
+                "text": "Describe the plant: what you make, for whom, and what sets the machines and the people apart.\n\nInvite customers to visit. Buyers trust a factory they have seen.",
+                "points": [
+                  "Name your key machines",
+                  "State real tolerances and sizes",
+                  "Say which standards you work to"
+                ],
+                "link": {
+                  "label": "About the company",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "manufacturing-line"
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "eyebrow": "Case studies",
+                "heading": "Parts with a story",
+                "background": "surface",
+                "count": 3,
+                "link": {
+                  "label": "All case studies",
+                  "url": "/projects/"
+                }
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Customers",
+                "heading": "What buyers tell us",
+                "count": 1
+              }
+            },
+            {
+              "component": "posts-list",
+              "props": {
+                "eyebrow": "News",
+                "heading": "From the shop floor",
+                "background": "surface",
+                "count": 4,
+                "link": {
+                  "label": "All articles",
+                  "url": "/news/"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Everything under one roof",
+        "description": "From raw stock to a finished assembly, without sending your part around the country."
+      }
+    },
+    {
+      "slug": "services",
+      "title": "Services",
+      "layouts": [
+        {
+          "id": "grid",
+          "name": "Services and process",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Everything under one roof",
+                "intro": "From raw stock to a finished assembly, without sending your part around the country.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "count": 24,
+                "showLink": true
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "heading": "Four steps to a series",
+                "items": [
+                  {
+                    "title": "Send a drawing",
+                    "text": "Any common CAD format or a PDF."
+                  },
+                  {
+                    "title": "Get price and date",
+                    "text": "With notes on how to make it cheaper."
+                  },
+                  {
+                    "title": "Approve the sample",
+                    "text": "Measured and documented."
+                  },
+                  {
+                    "title": "Start the series",
+                    "text": "Delivered on your schedule."
+                  }
+                ],
+                "background": "surface"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Got a drawing? We will price it.",
+                "primary": {
+                  "label": "Request a quote",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Industrial & Manufacturing services",
+        "description": "From raw stock to a finished assembly, without sending your part around the country."
+      }
+    },
+    {
+      "slug": "projects",
+      "title": "Case studies",
+      "layouts": [
+        {
+          "id": "portfolio",
+          "name": "Portfolio",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Parts with a story",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "count": 24
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Got a drawing? We will price it.",
+                "primary": {
+                  "label": "Request a quote",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Parts with a story",
+        "description": "Finished work with photos and details."
+      }
+    },
+    {
+      "slug": "products",
+      "title": "Products",
+      "layouts": [
+        {
+          "id": "catalogue",
+          "name": "Catalogue with search",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Standard products",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "contentType": "product",
+                "perPage": 12,
+                "showSearch": true,
+                "showFilter": true
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Got a drawing? We will price it.",
+                "primary": {
+                  "label": "Request a quote",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Standard products",
+        "description": "Products with details, search and filters."
+      }
+    },
+    {
+      "slug": "about",
+      "title": "About",
+      "layouts": [
+        {
+          "id": "story",
+          "name": "Story and team",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "A factory you can walk through",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "content-section",
+              "variant": "image-right",
+              "props": {
+                "heading": "Our story",
+                "text": "Describe the plant: what you make, for whom, and what sets the machines and the people apart.\n\nInvite customers to visit. Buyers trust a factory they have seen.",
+                "points": [
+                  "Name your key machines",
+                  "State real tolerances and sizes",
+                  "Say which standards you work to"
+                ]
+              },
+              "media": {
+                "image": "manufacturing-weld"
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "heading": "Built for buyers and engineers",
+                "items": [
+                  {
+                    "icon": "ruler",
+                    "title": "Measured, not guessed",
+                    "text": "Every batch leaves with the inspection data you ask for."
+                  },
+                  {
+                    "icon": "clock",
+                    "title": "Lead times you can plan with",
+                    "text": "You get a date with the quote and a warning if it moves."
+                  },
+                  {
+                    "icon": "layers",
+                    "title": "Prototype to series",
+                    "text": "The same engineers stay with the part as volumes grow."
+                  },
+                  {
+                    "icon": "users",
+                    "title": "Engineers on the phone",
+                    "text": "Talk to the people who will make your part."
+                  }
+                ],
+                "background": "surface"
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "heading": "Four steps to a series",
+                "items": [
+                  {
+                    "title": "Send a drawing",
+                    "text": "Any common CAD format or a PDF."
+                  },
+                  {
+                    "title": "Get price and date",
+                    "text": "With notes on how to make it cheaper."
+                  },
+                  {
+                    "title": "Approve the sample",
+                    "text": "Measured and documented."
+                  },
+                  {
+                    "title": "Start the series",
+                    "text": "Delivered on your schedule."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "team",
+              "props": {
+                "heading": "The team",
+                "background": "surface"
+              }
+            },
+            {
+              "component": "certifications",
+              "variant": "list",
+              "props": {
+                "heading": "Quality standards"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Got a drawing? We will price it.",
+                "primary": {
+                  "label": "Request a quote",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "About us",
+        "description": "Who we are and how we work."
+      }
+    },
+    {
+      "slug": "service-areas",
+      "title": "Service areas",
+      "layouts": [
+        {
+          "id": "list",
+          "name": "List and map",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Where we ship",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "service-areas",
+              "variant": "columns",
+              "props": {
+                "count": 60
+              }
+            },
+            {
+              "component": "map",
+              "variant": "card"
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Service areas",
+        "description": "Cities and counties we serve."
+      }
+    },
+    {
+      "slug": "faq",
+      "title": "FAQ",
+      "layouts": [
+        {
+          "id": "accordion",
+          "name": "Accordion",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "For buyers and engineers",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "faq",
+              "variant": "accordion",
+              "props": {
+                "count": 30
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Still have a question?",
+                "primary": {
+                  "label": "Contact us",
+                  "url": "/contact/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Questions and answers",
+        "description": "Answers to common questions."
+      }
+    },
+    {
+      "slug": "news",
+      "title": "News",
+      "layouts": [
+        {
+          "id": "cards",
+          "name": "Cards",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "From the shop floor",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "posts-list",
+              "variant": "cards",
+              "props": {
+                "count": 12
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "News and tips",
+        "description": "Articles and company news."
+      }
+    },
+    {
+      "slug": "contact",
+      "title": "Contact",
+      "layouts": [
+        {
+          "id": "split",
+          "name": "Form and details",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "split-with-info"
+            },
+            {
+              "component": "map",
+              "variant": "card"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "name": "Form, details and map",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "stacked"
+            },
+            {
+              "component": "business-info",
+              "variant": "card"
+            },
+            {
+              "component": "map",
+              "variant": "embed"
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Contact",
+        "description": "Phone, email, address and a contact form."
+      }
+    },
+    {
+      "slug": "quote",
+      "title": "Request a quote",
+      "layouts": [
+        {
+          "id": "form",
+          "name": "Form",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Request a quote",
+                "intro": "Send the file and the quantity. An engineer answers, not a form letter.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "quote-form"
+            },
+            {
+              "component": "testimonials",
+              "variant": "cards",
+              "props": {
+                "count": 3,
+                "background": "surface"
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Request a quote",
+        "description": "Send the file and the quantity. An engineer answers, not a form letter."
+      }
+    }
+  ],
+  "conversionGoals": [
+    {
+      "id": "quote",
+      "label": "Request a quote",
+      "primary": true,
+      "component": "quote-form"
+    },
+    {
+      "id": "call",
+      "label": "Phone call",
+      "component": "cta"
+    },
+    {
+      "id": "contact",
+      "label": "Contact form",
+      "component": "contact-form"
+    }
+  ],
+  "seo": {
+    "titlePattern": "{title} | {site}",
+    "keywords": [
+      "contract manufacturing",
+      "CNC machining {city}",
+      "metal fabrication",
+      "industrial parts supplier"
+    ],
+    "localLandingPages": true,
+    "urlStructure": {
+      "service": "/services/{slug}/",
+      "project": "/projects/{slug}/",
+      "service_area": "/service-areas/{slug}/",
+      "product": "/products/{slug}/"
+    }
+  },
+  "structuredData": {
+    "organization": "LocalBusiness",
+    "contentTypes": {
+      "service": "Service",
+      "project": "CreativeWork",
+      "testimonial": "Review",
+      "faq": "FAQPage",
+      "product": "Product"
+    }
+  },
+  "integrations": [
+    {
+      "id": "search-console",
+      "name": "Google Search Console",
+      "purpose": "Site verification meta tag",
+      "status": "available"
+    },
+    {
+      "id": "webhooks",
+      "name": "Signed webhooks (Zapier, Make, own systems)",
+      "purpose": "Send every new lead to another tool",
+      "status": "available"
+    },
+    {
+      "id": "analytics",
+      "name": "Google Analytics 4, Tag Manager, Plausible",
+      "purpose": "Visits and conversions, after consent",
+      "status": "available"
+    },
+    {
+      "id": "google-business-profile",
+      "name": "Google Business Profile",
+      "purpose": "Reviews and map listing",
+      "status": "planned"
+    },
+    {
+      "id": "erp",
+      "name": "ERP hand-off (NetSuite, Epicor, SAP Business One)",
+      "purpose": "Send quote requests to the ERP",
+      "status": "planned"
+    }
+  ],
+  "demo": "demo/manufacturing.json"
+}

@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "automotive-refinish",
+  "version": "1.0.0",
+  "name": "Refinish",
+  "description": "For collision and paint work: a white studio page, deep blue and a before-and-after slider at the centre.",
+  "scope": "industry",
+  "industry": "automotive",
+  "homeLayout": "refinish",
+  "picture": "automotive-paint",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#ffffff",
+        "surface": "#f3f5f8",
+        "text": "#111722",
+        "muted": "#525d6e",
+        "primary": "#2438c9",
+        "onPrimary": "#ffffff",
+        "accent": "#2438c9",
+        "onAccent": "#ffffff",
+        "border": "#d6d8dc",
+        "deep": "#131a2c",
+        "onDeep": "#ffffff",
+        "accentLight": "#7380dc"
+      },
+      "dark": {
+        "background": "#090c14",
+        "surface": "#1a1d24",
+        "text": "#f3f4f6",
+        "muted": "#a8aaae",
+        "primary": "#7380dc",
+        "onPrimary": "#111111",
+        "accent": "#2438c9",
+        "onAccent": "#ffffff",
+        "border": "#3a3d43",
+        "deep": "#05070c",
+        "onDeep": "#ffffff",
+        "card": "#1a1d24",
+        "accentLight": "#6170d8"
+      }
+    },
+    "font": {
+      "heading": "space-grotesk",
+      "body": "inter",
+      "baseSize": 17,
+      "scale": 1.32,
+      "headingWeight": 600,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "none",
+      "letterSpacing": -0.035,
+      "display": 1.2
+    },
+    "space": {
+      "unit": 4,
+      "section": "airy",
+      "container": 1300,
+      "gutter": 22
+    },
+    "radius": {
+      "small": 10,
+      "medium": 16,
+      "large": 24,
+      "button": "pill"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "flat",
+    "headerSurface": "light",
+    "footerSurface": "light",
+    "heroOverlay": "none",
+    "imageShape": "rounded",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "split",
+    "eyebrow": "mono",
+    "texture": "none",
+    "buttonStyle": "arrow"
+  },
+  "components": {
+    "site-header": "boxed",
+    "hero": "editorial",
+    "service-grid": "bento",
+    "project-portfolio": "feature",
+    "stats": "split",
+    "testimonials": "feature",
+    "cta": "card",
+    "content-section": "image-left",
+    "features": "pictures",
+    "timeline": "steps",
+    "faq": "split",
+    "listing": "grid",
+    "posts-list": "cards",
+    "team": "cards",
+    "service-areas": "chips",
+    "quote-form": "steps",
+    "contact-form": "split-with-info",
+    "certifications": "logos",
+    "site-footer": "split-panel",
+    "entry-header": "plain"
+  }
+}

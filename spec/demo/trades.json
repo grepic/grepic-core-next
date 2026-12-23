@@ -1,137 +1,196 @@
 {
-  "version": "1.0.0",
+  "version": "2.0.0",
   "industry": "trades",
-  "notice": "Demo content for previews. Every item is marked as demo and the site shows a notice until it is removed. Sample testimonials and certifications are placeholders, not real claims.",
+  "notice": "Demo content for previews. Every item is marked as demo and the site shows a notice until it is removed. Sample reviews, certificates and figures are placeholders, not real claims.",
   "items": [
     {
       "type": "service",
-      "title": "AC repair",
-      "content": "We diagnose and repair all major brands, and tell you the price before we start.",
-      "excerpt": "Cool again, with the price agreed first.",
+      "title": "Air conditioning repair",
+      "order": 1,
+      "content": "Cooling back on, usually with parts from the truck.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Cooling back on, usually with parts from the truck.",
       "fields": {
-        "summary": "Cool again, with the price agreed first.",
-        "icon": "snow",
-        "emergency": "1"
+        "summary": "Cooling back on, usually with parts from the truck.",
+        "icon": "snow"
       },
       "terms": {
         "service_category": [
-          "Heating & cooling"
+          "HVAC"
         ]
-      }
-    },
-    {
-      "type": "service",
-      "title": "Furnace repair",
-      "content": "Heat back on fast, with safety checks on every visit.",
-      "excerpt": "Heat back on fast.",
-      "fields": {
-        "summary": "Heat back on fast.",
-        "icon": "flame",
-        "emergency": "1"
       },
-      "terms": {
-        "service_category": [
-          "Heating & cooling"
-        ]
-      }
+      "media": "trades-condenser"
     },
     {
       "type": "service",
-      "title": "Maintenance plans",
-      "content": "Two tune-ups a year and priority scheduling.",
-      "excerpt": "Fewer breakdowns, lower bills.",
+      "title": "Heating and furnaces",
+      "order": 2,
+      "content": "Repair, tune-ups and new systems sized for your house.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Repair, tune-ups and new systems sized for your house.",
       "fields": {
-        "summary": "Fewer breakdowns, lower bills.",
-        "icon": "check"
-      },
-      "terms": {
-        "service_category": [
-          "Heating & cooling"
-        ]
-      }
-    },
-    {
-      "type": "service",
-      "title": "Leak repair",
-      "content": "Pipes, fixtures and fittings repaired without tearing up more than needed.",
-      "excerpt": "Leaks found and fixed.",
-      "fields": {
-        "summary": "Leaks found and fixed.",
-        "icon": "drop",
-        "emergency": "1"
-      },
-      "terms": {
-        "service_category": [
-          "Plumbing"
-        ]
-      }
-    },
-    {
-      "type": "service",
-      "title": "Water heaters",
-      "content": "Repair and replacement of tank and tankless water heaters.",
-      "excerpt": "Hot water back today.",
-      "fields": {
-        "summary": "Hot water back today.",
+        "summary": "Repair, tune-ups and new systems sized for your house.",
         "icon": "flame"
       },
       "terms": {
         "service_category": [
-          "Plumbing"
+          "HVAC"
         ]
-      }
+      },
+      "media": "trades-mechanical"
     },
     {
       "type": "service",
-      "title": "Drain cleaning",
-      "content": "Clogs cleared and lines inspected with a camera when needed.",
-      "excerpt": "Drains flowing again.",
+      "title": "Plumbing repair",
+      "order": 3,
+      "content": "Leaks, water heaters and blocked drains fixed cleanly.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Leaks, water heaters and blocked drains fixed cleanly.",
       "fields": {
-        "summary": "Drains flowing again.",
-        "icon": "wrench"
+        "summary": "Leaks, water heaters and blocked drains fixed cleanly.",
+        "icon": "drop"
       },
       "terms": {
         "service_category": [
           "Plumbing"
         ]
-      }
+      },
+      "media": "trades-copper"
     },
     {
       "type": "service",
-      "title": "Panel upgrades",
-      "content": "Safer, larger electrical panels for modern homes and EV chargers.",
-      "excerpt": "Power for everything you add.",
+      "title": "Electrical panels",
+      "order": 4,
+      "content": "Safe panels with room for a car charger or a workshop.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Safe panels with room for a car charger or a workshop.",
       "fields": {
-        "summary": "Power for everything you add.",
+        "summary": "Safe panels with room for a car charger or a workshop.",
         "icon": "bolt"
       },
       "terms": {
         "service_category": [
           "Electrical"
         ]
-      }
+      },
+      "media": "trades-panel"
     },
     {
       "type": "service",
-      "title": "Lighting and wiring",
-      "content": "New circuits, fixtures and outdoor lighting, done to code.",
-      "excerpt": "Wiring done to code.",
+      "title": "Rooftop units",
+      "order": 5,
+      "content": "Service contracts for shops, offices and restaurants.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Service contracts for shops, offices and restaurants.",
       "fields": {
-        "summary": "Wiring done to code.",
-        "icon": "bolt"
+        "summary": "Service contracts for shops, offices and restaurants.",
+        "icon": "factory"
       },
       "terms": {
         "service_category": [
+          "Commercial"
+        ]
+      },
+      "media": "trades-rooftop"
+    },
+    {
+      "type": "service",
+      "title": "Smart thermostats",
+      "order": 6,
+      "content": "Set-up and training, so you really use it.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Set-up and training, so you really use it.",
+      "fields": {
+        "summary": "Set-up and training, so you really use it.",
+        "icon": "target"
+      },
+      "terms": {
+        "service_category": [
+          "HVAC"
+        ]
+      },
+      "media": "trades-thermostat"
+    },
+    {
+      "type": "project",
+      "title": "Sample job: new air conditioner",
+      "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "fields": {
+        "location": "Single-family home",
+        "duration": "1 day"
+      },
+      "terms": {
+        "project_type": [
+          "HVAC"
+        ]
+      },
+      "media": "trades-condenser"
+    },
+    {
+      "type": "project",
+      "title": "Sample job: boiler room",
+      "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "fields": {
+        "location": "Apartment building",
+        "duration": "3 weeks"
+      },
+      "terms": {
+        "project_type": [
+          "Commercial"
+        ]
+      },
+      "media": "trades-mechanical"
+    },
+    {
+      "type": "project",
+      "title": "Sample job: panel upgrade",
+      "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "fields": {
+        "location": "Older house",
+        "duration": "1 day"
+      },
+      "terms": {
+        "project_type": [
           "Electrical"
         ]
-      }
+      },
+      "media": "trades-panel"
+    },
+    {
+      "type": "project",
+      "title": "Sample job: copper repipe",
+      "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "fields": {
+        "location": "Family home",
+        "duration": "4 days"
+      },
+      "terms": {
+        "project_type": [
+          "Plumbing"
+        ]
+      },
+      "media": "trades-copper"
+    },
+    {
+      "type": "project",
+      "title": "Sample job: rooftop units",
+      "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "fields": {
+        "location": "Retail centre",
+        "duration": "2 weeks"
+      },
+      "terms": {
+        "project_type": [
+          "Commercial"
+        ]
+      },
+      "media": "trades-rooftop"
     },
     {
       "type": "testimonial",
-      "title": "Sample testimonial 1",
-      "content": "This is a sample testimonial that shows the layout. Replace it with words from a real client who agreed to be quoted.",
+      "title": "Sample review 1",
+      "content": "This is a sample review that shows the layout. Replace it with words from a real customer who agreed to be quoted.",
       "fields": {
-        "author_name": "Sample client 1",
+        "author_name": "Sample customer 1",
         "author_role": "Replace before launch",
         "rating": "5",
         "source": "direct",
@@ -140,10 +199,10 @@
     },
     {
       "type": "testimonial",
-      "title": "Sample testimonial 2",
-      "content": "This is a sample testimonial that shows the layout. Replace it with words from a real client who agreed to be quoted.",
+      "title": "Sample review 2",
+      "content": "A short sample. Real reviews work best when they name the job and the result.",
       "fields": {
-        "author_name": "Sample client 2",
+        "author_name": "Sample customer 2",
         "author_role": "Replace before launch",
         "rating": "5",
         "source": "direct",
@@ -152,10 +211,10 @@
     },
     {
       "type": "testimonial",
-      "title": "Sample testimonial 3",
-      "content": "This is a sample testimonial that shows the layout. Replace it with words from a real client who agreed to be quoted.",
+      "title": "Sample review 3",
+      "content": "Sample text in the length of a typical review, so you can see how the design handles two or three sentences. Replace it before launch.",
       "fields": {
-        "author_name": "Sample client 3",
+        "author_name": "Sample customer 3",
         "author_role": "Replace before launch",
         "rating": "5",
         "source": "direct",
@@ -164,10 +223,10 @@
     },
     {
       "type": "testimonial",
-      "title": "Sample testimonial 4",
-      "content": "This is a sample testimonial that shows the layout. Replace it with words from a real client who agreed to be quoted.",
+      "title": "Sample review 4",
+      "content": "One more sample review for the wall layout.",
       "fields": {
-        "author_name": "Sample client 4",
+        "author_name": "Sample customer 4",
         "author_role": "Replace before launch",
         "rating": "5",
         "source": "direct",
@@ -176,41 +235,68 @@
     },
     {
       "type": "certification",
-      "title": "Sample state contractor licence",
-      "content": "Replace with your real licence.",
+      "title": "Sample: HVAC licence",
+      "content": "Replace with your real document.",
       "fields": {
-        "issuer": "Replace with the issuing authority",
+        "issuer": "Replace with the issuer",
         "number": "SAMPLE"
       }
     },
     {
       "type": "certification",
-      "title": "Sample liability insurance",
-      "content": "Replace with your real insurance details.",
+      "title": "Sample: master plumber licence",
+      "content": "Replace with your real document.",
       "fields": {
-        "issuer": "Replace with your insurer"
+        "issuer": "Replace with the issuer",
+        "number": "SAMPLE"
+      }
+    },
+    {
+      "type": "certification",
+      "title": "Sample: electrical contractor licence",
+      "content": "Replace with your real document.",
+      "fields": {
+        "issuer": "Replace with the issuer",
+        "number": "SAMPLE"
       }
     },
     {
       "type": "team_member",
-      "title": "Sample lead technician",
-      "content": "Short bio.",
+      "title": "Sample: owner",
+      "content": "Two sentences about the person.",
       "fields": {
-        "role": "Lead technician"
+        "role": "Owner"
       }
     },
     {
       "type": "team_member",
-      "title": "Sample dispatcher",
-      "content": "Short bio.",
+      "title": "Sample: operations lead",
+      "content": "Two sentences about the person.",
       "fields": {
-        "role": "Dispatcher"
+        "role": "Operations"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: customer contact",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Customer contact"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: crew lead",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Crew lead"
       }
     },
     {
       "type": "faq",
-      "title": "Do you offer emergency service?",
-      "content": "Say when you answer emergencies and whether nights and weekends cost extra.",
+      "title": "Do you charge for a visit?",
+      "order": 1,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
       "terms": {
         "faq_topic": [
           "General"
@@ -219,8 +305,20 @@
     },
     {
       "type": "faq",
-      "title": "Do you charge for a diagnosis?",
-      "content": "Explain your diagnostic or trip fee honestly.",
+      "title": "How fast can you come?",
+      "order": 2,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "Do you work on weekends?",
+      "order": 3,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
       "terms": {
         "faq_topic": [
           "General"
@@ -230,7 +328,8 @@
     {
       "type": "faq",
       "title": "Which brands do you service?",
-      "content": "List the brands you work on.",
+      "order": 4,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
       "terms": {
         "faq_topic": [
           "General"
@@ -239,8 +338,9 @@
     },
     {
       "type": "faq",
-      "title": "Do you offer financing?",
-      "content": "Only describe financing you really offer.",
+      "title": "What does a tune-up include?",
+      "order": 5,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
       "terms": {
         "faq_topic": [
           "General"
@@ -249,44 +349,112 @@
     },
     {
       "type": "service_area",
-      "title": "Sample City",
-      "content": "Heating, cooling, plumbing and electrical service in Sample City.",
+      "title": "Riverbend",
+      "order": 1,
+      "content": "A sample service area. Describe what you do in Riverbend, how fast you can be there and one job you finished nearby.",
+      "excerpt": "Sample service area.",
       "fields": {
-        "city": "Sample City",
-        "region": "Sample State"
+        "city": "Riverbend",
+        "region": "Sample County"
       }
     },
     {
       "type": "service_area",
-      "title": "East Sample",
-      "content": "Heating, cooling, plumbing and electrical service in East Sample.",
+      "title": "Oak Hollow",
+      "order": 2,
+      "content": "A sample service area. Describe what you do in Oak Hollow, how fast you can be there and one job you finished nearby.",
+      "excerpt": "Sample service area.",
       "fields": {
-        "city": "East Sample",
-        "region": "Sample State"
+        "city": "Oak Hollow",
+        "region": "Sample County"
       }
     },
     {
       "type": "service_area",
-      "title": "Sample Valley",
-      "content": "Heating, cooling, plumbing and electrical service in Sample Valley.",
+      "title": "Millbrook",
+      "order": 3,
+      "content": "A sample service area. Describe what you do in Millbrook, how fast you can be there and one job you finished nearby.",
+      "excerpt": "Sample service area.",
       "fields": {
-        "city": "Sample Valley",
-        "region": "Sample State"
+        "city": "Millbrook",
+        "region": "Sample County"
       }
     },
     {
       "type": "service_area",
-      "title": "Lakeside Sample",
-      "content": "Heating, cooling, plumbing and electrical service in Lakeside Sample.",
+      "title": "Stone Ridge",
+      "order": 4,
+      "content": "A sample service area. Describe what you do in Stone Ridge, how fast you can be there and one job you finished nearby.",
+      "excerpt": "Sample service area.",
       "fields": {
-        "city": "Lakeside Sample",
-        "region": "Sample State"
+        "city": "Stone Ridge",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Cedar Point",
+      "order": 5,
+      "content": "A sample service area. Describe what you do in Cedar Point, how fast you can be there and one job you finished nearby.",
+      "excerpt": "Sample service area.",
+      "fields": {
+        "city": "Cedar Point",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Fairhaven",
+      "order": 6,
+      "content": "A sample service area. Describe what you do in Fairhaven, how fast you can be there and one job you finished nearby.",
+      "excerpt": "Sample service area.",
+      "fields": {
+        "city": "Fairhaven",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Eastgate",
+      "order": 7,
+      "content": "A sample service area. Describe what you do in Eastgate, how fast you can be there and one job you finished nearby.",
+      "excerpt": "Sample service area.",
+      "fields": {
+        "city": "Eastgate",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Lakeview",
+      "order": 8,
+      "content": "A sample service area. Describe what you do in Lakeview, how fast you can be there and one job you finished nearby.",
+      "excerpt": "Sample service area.",
+      "fields": {
+        "city": "Lakeview",
+        "region": "Sample County"
       }
     },
     {
       "type": "post",
-      "title": "How to keep your AC running all summer",
-      "content": "A sample article. Replace it with your own tips."
+      "title": "When to replace an air conditioner",
+      "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
+      "excerpt": "A sample article that shows the layout. Replace it with your own.",
+      "media": "trades-condenser"
+    },
+    {
+      "type": "post",
+      "title": "Three signs of a tired electrical panel",
+      "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
+      "excerpt": "A sample article that shows the layout. Replace it with your own.",
+      "media": "trades-panel"
+    },
+    {
+      "type": "post",
+      "title": "How to shut off your water in a hurry",
+      "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
+      "excerpt": "A sample article that shows the layout. Replace it with your own.",
+      "media": "trades-copper"
     }
   ]
 }

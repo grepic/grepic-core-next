@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "logistics-nightfreight",
+  "version": "1.0.0",
+  "name": "Nightfreight",
+  "description": "Freight that moves at night: a dark page, amber lights and a menu that lies over a full-screen sunset.",
+  "scope": "industry",
+  "industry": "logistics",
+  "homeLayout": "nightfreight",
+  "picture": "logistics-sunset",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#ffffff",
+        "surface": "#f3f3f6",
+        "text": "#12131c",
+        "muted": "#54566a",
+        "primary": "#8a5200",
+        "onPrimary": "#ffffff",
+        "accent": "#ffab2e",
+        "onAccent": "#111111",
+        "border": "#d6d6da",
+        "deep": "#10111a",
+        "onDeep": "#ffffff",
+        "accentLight": "#ffab2e"
+      },
+      "dark": {
+        "background": "#11121b",
+        "surface": "#1b1d2a",
+        "text": "#f3f4f6",
+        "muted": "#abacb0",
+        "primary": "#ffab2e",
+        "onPrimary": "#111111",
+        "accent": "#ffab2e",
+        "onAccent": "#111111",
+        "border": "#3b3d48",
+        "deep": "#0a0b12",
+        "onDeep": "#ffffff",
+        "card": "#1b1d2a",
+        "accentLight": "#ffab2e"
+      }
+    },
+    "font": {
+      "heading": "sora",
+      "body": "inter",
+      "baseSize": 16,
+      "scale": 1.32,
+      "headingWeight": 600,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "none",
+      "letterSpacing": -0.035,
+      "display": 1.35
+    },
+    "space": {
+      "unit": 4,
+      "section": "airy",
+      "container": 1340,
+      "gutter": 18
+    },
+    "radius": {
+      "small": 8,
+      "medium": 14,
+      "large": 22,
+      "button": "pill"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "filled",
+    "headerSurface": "dark",
+    "footerSurface": "dark",
+    "heroOverlay": "scrim",
+    "imageShape": "square",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "dark",
+    "sectionHead": "split",
+    "eyebrow": "pill",
+    "texture": "dots",
+    "buttonStyle": "arrow"
+  },
+  "components": {
+    "site-header": "overlay",
+    "hero": "full-bleed",
+    "service-grid": "bento",
+    "project-portfolio": "mosaic",
+    "stats": "cards",
+    "testimonials": "quote-large",
+    "cta": "photo",
+    "content-section": "image-left",
+    "features": "panels",
+    "timeline": "horizontal",
+    "faq": "split",
+    "listing": "spec-cards",
+    "posts-list": "feature",
+    "team": "compact",
+    "service-areas": "chips",
+    "quote-form": "compact",
+    "contact-form": "split-with-info",
+    "certifications": "logos",
+    "site-footer": "statement",
+    "entry-header": "photo"
+  }
+}

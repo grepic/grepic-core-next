@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/component.schema.json",
   "id": "testimonials",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Testimonials",
   "description": "Client testimonials that have consent. No Review structured data: Google ignores self-published reviews of your own business, and showing them as rich results would mislead.",
   "category": "social-proof",
@@ -17,6 +17,10 @@
     {
       "id": "wall",
       "name": "Wall of quotes"
+    },
+    {
+      "id": "feature",
+      "name": "One large quote with others beside it"
     }
   ],
   "props": {
@@ -53,6 +57,11 @@
       "showRating": {
         "type": "boolean",
         "default": true
+      },
+      "eyebrow": {
+        "type": "string",
+        "maxLength": 80,
+        "description": "Short line above the heading"
       }
     }
   },

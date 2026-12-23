@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/component.schema.json",
   "id": "faq",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "FAQ",
   "description": "Questions and answers, with FAQPage structured data.",
   "category": "content",
@@ -13,6 +13,10 @@
     {
       "id": "two-column",
       "name": "Two columns, all open"
+    },
+    {
+      "id": "split",
+      "name": "Heading left, questions right"
     }
   ],
   "props": {
@@ -49,6 +53,11 @@
       "category": {
         "type": "string",
         "maxLength": 80
+      },
+      "eyebrow": {
+        "type": "string",
+        "maxLength": 80,
+        "description": "Short line above the heading"
       }
     }
   },

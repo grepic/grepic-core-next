@@ -14,7 +14,7 @@ The WordPress adapter and the source of truth for the contract live in grepic-co
 | Path | What it is |
 |---|---|
 | `spec/` | Synced copy of the platform-neutral contract: JSON Schemas v1, module definitions, component contracts, design presets, industry profiles, fictional demo content, open fonts (SIL OFL) and token fixtures. Do not edit here; `spec/SOURCE_COMMIT` names the commit it was synced from. |
-| `packages/spec` | `@grepic/spec`: TypeScript port of the design preset resolver, token compiler and contrast checks. Tests prove it produces exactly the same CSS variables as the PHP reference compiler for all 12 presets. |
+| `packages/spec` | `@grepic/spec`: TypeScript port of the design preset resolver, token compiler and contrast checks. Tests prove it produces exactly the same CSS variables as the PHP reference compiler for every preset. |
 | `docs/ADAPTER-CONTRACT.md` | What the Next.js adapter has to implement. |
 
 ```bash

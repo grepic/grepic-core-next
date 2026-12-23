@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "logistics-dockline",
+  "version": "1.0.0",
+  "name": "Dockline",
+  "description": "Warehousing first: white and signal red, a mosaic start page and a clear split between shippers and drivers.",
+  "scope": "industry",
+  "industry": "logistics",
+  "homeLayout": "dockline",
+  "picture": "logistics-docks",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#ffffff",
+        "surface": "#f5f5f5",
+        "text": "#18181b",
+        "muted": "#55555c",
+        "primary": "#c4161c",
+        "onPrimary": "#ffffff",
+        "accent": "#c4161c",
+        "onAccent": "#ffffff",
+        "border": "#d8d8d9",
+        "deep": "#1d1d22",
+        "onDeep": "#ffffff",
+        "accentLight": "#d76165"
+      },
+      "dark": {
+        "background": "#0d0d0f",
+        "surface": "#1e1e20",
+        "text": "#f3f4f6",
+        "muted": "#a9aaac",
+        "primary": "#d86569",
+        "onPrimary": "#111111",
+        "accent": "#c4161c",
+        "onAccent": "#ffffff",
+        "border": "#3e3e3f",
+        "deep": "#080809",
+        "onDeep": "#ffffff",
+        "card": "#1e1e20",
+        "accentLight": "#d24e52"
+      }
+    },
+    "font": {
+      "heading": "manrope",
+      "body": "manrope",
+      "baseSize": 16,
+      "scale": 1.27,
+      "headingWeight": 800,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "none",
+      "letterSpacing": -0.035,
+      "display": 1.12
+    },
+    "space": {
+      "unit": 4,
+      "section": "regular",
+      "container": 1360,
+      "gutter": 18
+    },
+    "radius": {
+      "small": 6,
+      "medium": 10,
+      "large": 16,
+      "button": "rounded"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": true
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "outlined",
+    "headerSurface": "light",
+    "footerSurface": "light",
+    "heroOverlay": "none",
+    "imageShape": "square",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "center",
+    "eyebrow": "square",
+    "texture": "none",
+    "buttonStyle": "solid"
+  },
+  "components": {
+    "site-header": "split-cta",
+    "hero": "bento",
+    "service-grid": "cards",
+    "project-portfolio": "strip",
+    "stats": "band",
+    "testimonials": "wall",
+    "cta": "card",
+    "content-section": "overlap",
+    "features": "panels",
+    "timeline": "steps",
+    "faq": "two-column",
+    "listing": "grid",
+    "posts-list": "cards",
+    "team": "cards",
+    "service-areas": "columns",
+    "quote-form": "single",
+    "contact-form": "split-with-info",
+    "certifications": "logos",
+    "site-footer": "split-panel",
+    "entry-header": "band"
+  }
+}

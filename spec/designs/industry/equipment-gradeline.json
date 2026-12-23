@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "equipment-gradeline",
+  "version": "1.0.0",
+  "name": "Grade Line",
+  "description": "Survey lines on navy: made for rental yards, with the machine catalogue near the top and day rates in view.",
+  "scope": "industry",
+  "industry": "heavy-equipment",
+  "homeLayout": "gradeline",
+  "picture": "equipment-dozer",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#ffffff",
+        "surface": "#eff3f6",
+        "text": "#0d2233",
+        "muted": "#4b5f70",
+        "primary": "#0b5c8a",
+        "onPrimary": "#ffffff",
+        "accent": "#ff8b1f",
+        "onAccent": "#111111",
+        "border": "#d2d8dd",
+        "deep": "#0e2a40",
+        "onDeep": "#ffffff",
+        "accentLight": "#ff8b1f"
+      },
+      "dark": {
+        "background": "#06131d",
+        "surface": "#17242d",
+        "text": "#f3f4f6",
+        "muted": "#a7acb1",
+        "primary": "#5e93b2",
+        "onPrimary": "#111111",
+        "accent": "#ff8b1f",
+        "onAccent": "#111111",
+        "border": "#37434a",
+        "deep": "#040b11",
+        "onDeep": "#ffffff",
+        "card": "#17242d",
+        "accentLight": "#ff8b1f"
+      }
+    },
+    "font": {
+      "heading": "manrope",
+      "body": "inter",
+      "baseSize": 16,
+      "scale": 1.28,
+      "headingWeight": 800,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "none",
+      "letterSpacing": -0.03,
+      "display": 1.12
+    },
+    "space": {
+      "unit": 4,
+      "section": "regular",
+      "container": 1340,
+      "gutter": 20
+    },
+    "radius": {
+      "small": 4,
+      "medium": 8,
+      "large": 12,
+      "button": "rounded"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "outlined",
+    "headerSurface": "dark",
+    "footerSurface": "dark",
+    "heroOverlay": "brand",
+    "imageShape": "square",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "ruled",
+    "eyebrow": "mono",
+    "texture": "topo",
+    "buttonStyle": "solid"
+  },
+  "components": {
+    "site-header": "split-cta",
+    "hero": "actions",
+    "service-grid": "tiles",
+    "project-portfolio": "strip",
+    "stats": "split",
+    "testimonials": "wall",
+    "cta": "card",
+    "content-section": "wide",
+    "features": "pictures",
+    "timeline": "steps",
+    "faq": "split",
+    "listing": "spec-cards",
+    "posts-list": "list",
+    "team": "cards",
+    "service-areas": "panel",
+    "quote-form": "steps",
+    "contact-form": "split-with-info",
+    "certifications": "list",
+    "site-footer": "split-panel",
+    "entry-header": "band"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/component.schema.json",
   "id": "service-areas",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Service areas",
   "description": "Cities and regions served, linking to their pages.",
   "category": "listing",
@@ -13,6 +13,10 @@
     {
       "id": "columns",
       "name": "Columns"
+    },
+    {
+      "id": "panel",
+      "name": "Colour panel with a list"
     }
   ],
   "props": {
@@ -45,6 +49,25 @@
         "minimum": 1,
         "maximum": 60,
         "default": 24
+      },
+      "eyebrow": {
+        "type": "string",
+        "maxLength": 80,
+        "description": "Short line above the heading"
+      },
+      "link": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "label": {
+            "type": "string",
+            "maxLength": 60
+          },
+          "url": {
+            "type": "string",
+            "maxLength": 500
+          }
+        }
       }
     }
   },

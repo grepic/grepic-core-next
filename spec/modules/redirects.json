@@ -3,12 +3,12 @@
   "id": "redirects",
   "version": "1.0.0",
   "name": "Redirect management",
-  "description": "Redirects from old URLs with CSV import and 404 log.",
+  "description": "Redirects from old addresses by hand, from a CSV file or by itself when a page moves, with a list of addresses visitors did not find.",
   "category": "seo",
-  "status": "planned",
+  "status": "stable",
   "phase": 2,
   "platforms": {
-    "wordpress": "planned",
+    "wordpress": "implemented",
     "drupal": "planned",
     "next": "planned"
   }

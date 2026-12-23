@@ -56,7 +56,8 @@
         }
       ],
       "schemaOrg": "Person",
-      "icon": "groups"
+      "icon": "groups",
+      "detailPages": false
     }
   ],
   "components": [

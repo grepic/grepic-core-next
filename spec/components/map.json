@@ -56,6 +56,11 @@
         "type": "number",
         "minimum": -180,
         "maximum": 180
+      },
+      "eyebrow": {
+        "type": "string",
+        "maxLength": 80,
+        "description": "Short line above the heading"
       }
     }
   },

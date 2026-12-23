@@ -1,9 +1,9 @@
 {
   "$schema": "../schemas/module.schema.json",
   "id": "local-seo",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Local SEO",
-  "description": "LocalBusiness structured data from the business profile: name, address, phone, opening hours, service areas and the industry's schema.org type.",
+  "description": "LocalBusiness structured data from the business profile: name, address, phone, opening hours, service areas and the industry's schema.org type. Prepares landing pages for a service in a city as drafts, one per pair.",
   "category": "seo",
   "status": "stable",
   "phase": 1,

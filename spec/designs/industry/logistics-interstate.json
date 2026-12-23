@@ -1,0 +1,121 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "logistics-interstate",
+  "version": "1.0.0",
+  "name": "Interstate",
+  "description": "A national carrier look: deep navy, a red accent, the road at full width and quick actions for shippers and drivers.",
+  "scope": "industry",
+  "industry": "logistics",
+  "homeLayout": "interstate",
+  "picture": "logistics-highway",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#ffffff",
+        "surface": "#eef2f7",
+        "text": "#0a1c33",
+        "muted": "#4a5a70",
+        "primary": "#1552b8",
+        "onPrimary": "#ffffff",
+        "accent": "#ff4d2e",
+        "onAccent": "#1a0500",
+        "border": "#d0d6de",
+        "deep": "#0a2142",
+        "onDeep": "#ffffff",
+        "accentLight": "#ff4d2e"
+      },
+      "dark": {
+        "background": "#040f1e",
+        "surface": "#16202e",
+        "text": "#f3f4f6",
+        "muted": "#a7abb1",
+        "primary": "#6089cf",
+        "onPrimary": "#111111",
+        "accent": "#ff4d2e",
+        "onAccent": "#111111",
+        "border": "#373f4b",
+        "deep": "#020912",
+        "onDeep": "#ffffff",
+        "card": "#16202e",
+        "accentLight": "#ff4d2e"
+      }
+    },
+    "font": {
+      "heading": "archivo",
+      "body": "inter",
+      "baseSize": 17,
+      "scale": 1.27,
+      "headingWeight": 780,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "none",
+      "letterSpacing": -0.02,
+      "display": 1.12,
+      "stretch": 112
+    },
+    "space": {
+      "unit": 4,
+      "section": "regular",
+      "container": 1320,
+      "gutter": 22
+    },
+    "radius": {
+      "small": 3,
+      "medium": 5,
+      "large": 8,
+      "button": "rounded"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "elevated",
+    "headerSurface": "light",
+    "footerSurface": "dark",
+    "heroOverlay": "brand",
+    "imageShape": "square",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "left",
+    "eyebrow": "bar",
+    "texture": "topo",
+    "buttonStyle": "arrow"
+  },
+  "components": {
+    "site-header": "topbar",
+    "hero": "actions",
+    "service-grid": "icon-list",
+    "project-portfolio": "feature",
+    "stats": "photo",
+    "testimonials": "cards",
+    "cta": "panel",
+    "content-section": "image-right",
+    "features": "panels",
+    "timeline": "steps",
+    "faq": "split",
+    "listing": "rows",
+    "posts-list": "cards",
+    "team": "compact",
+    "service-areas": "panel",
+    "quote-form": "steps",
+    "contact-form": "split-with-info",
+    "certifications": "logos",
+    "site-footer": "directory",
+    "entry-header": "photo"
+  }
+}

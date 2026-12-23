@@ -1,0 +1,121 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "equipment-bedrock",
+  "version": "1.0.0",
+  "name": "Bedrock",
+  "description": "Stone and rust: a contact bar, an angled quarry picture and machines listed with their numbers.",
+  "scope": "industry",
+  "industry": "heavy-equipment",
+  "homeLayout": "bedrock",
+  "picture": "equipment-quarry",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#f7f5f2",
+        "surface": "#ffffff",
+        "text": "#231f1c",
+        "muted": "#5e5751",
+        "primary": "#9c3d12",
+        "onPrimary": "#ffffff",
+        "accent": "#e0662a",
+        "onAccent": "#111111",
+        "border": "#e2e2e1",
+        "deep": "#2b2623",
+        "onDeep": "#ffffff",
+        "accentLight": "#e26f37",
+        "card": "#ffffff"
+      },
+      "dark": {
+        "background": "#131110",
+        "surface": "#242221",
+        "text": "#f3f4f6",
+        "muted": "#ababac",
+        "primary": "#bc7b5e",
+        "onPrimary": "#111111",
+        "accent": "#e0662a",
+        "onAccent": "#111111",
+        "border": "#434140",
+        "deep": "#0b0a0a",
+        "onDeep": "#ffffff",
+        "card": "#242221",
+        "accentLight": "#e0662a"
+      }
+    },
+    "font": {
+      "heading": "barlow-condensed",
+      "body": "inter",
+      "baseSize": 17,
+      "scale": 1.36,
+      "headingWeight": 600,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "uppercase",
+      "letterSpacing": 0.005,
+      "display": 1.35
+    },
+    "space": {
+      "unit": 4,
+      "section": "regular",
+      "container": 1300,
+      "gutter": 20
+    },
+    "radius": {
+      "small": 2,
+      "medium": 3,
+      "large": 4,
+      "button": "square"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "soft"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "elevated",
+    "headerSurface": "light",
+    "footerSurface": "dark",
+    "heroOverlay": "none",
+    "imageShape": "angled",
+    "sectionDivider": "angle",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "left",
+    "eyebrow": "bar",
+    "texture": "none",
+    "buttonStyle": "arrow"
+  },
+  "components": {
+    "site-header": "topbar",
+    "hero": "angled",
+    "service-grid": "raised",
+    "project-portfolio": "feature",
+    "stats": "photo",
+    "testimonials": "feature",
+    "cta": "panel",
+    "content-section": "overlap",
+    "features": "icons",
+    "timeline": "horizontal",
+    "faq": "accordion",
+    "listing": "rows",
+    "posts-list": "cards",
+    "team": "compact",
+    "service-areas": "columns",
+    "quote-form": "steps",
+    "contact-form": "split-with-info",
+    "certifications": "logos",
+    "site-footer": "columns",
+    "entry-header": "band"
+  }
+}

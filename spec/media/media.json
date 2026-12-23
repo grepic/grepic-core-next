@@ -1,0 +1,306 @@
+{
+  "version": "1.0.0",
+  "credit": "Computer-rendered artwork made for the Grepic framework. Free to use on sites built with it.",
+  "media": [
+    {
+      "id": "construction-site",
+      "file": "construction-site.webp",
+      "alt": "Building under construction with a tower crane at golden hour",
+      "industry": "construction"
+    },
+    {
+      "id": "construction-lookup",
+      "file": "construction-lookup.webp",
+      "alt": "Glass office building seen from the street",
+      "industry": "construction"
+    },
+    {
+      "id": "construction-aerial",
+      "file": "construction-aerial.webp",
+      "alt": "Concrete frame of a building seen from above",
+      "industry": "construction"
+    },
+    {
+      "id": "construction-dusk",
+      "file": "construction-dusk.webp",
+      "alt": "Steel frame and crane against an evening sky",
+      "industry": "construction"
+    },
+    {
+      "id": "construction-frame",
+      "file": "construction-frame.webp",
+      "alt": "Timber frame of a new house",
+      "industry": "construction"
+    },
+    {
+      "id": "construction-framing-detail",
+      "file": "construction-framing-detail.webp",
+      "alt": "Close view of timber wall framing",
+      "industry": "construction"
+    },
+    {
+      "id": "construction-house",
+      "file": "construction-house.webp",
+      "alt": "Modern house with lit windows at dusk",
+      "industry": "construction"
+    },
+    {
+      "id": "construction-kitchen",
+      "file": "construction-kitchen.webp",
+      "alt": "Bright kitchen with an island and wooden stools",
+      "industry": "construction"
+    },
+    {
+      "id": "construction-plans",
+      "file": "construction-plans.webp",
+      "alt": "Construction drawings, a ruler and a hard hat on a desk",
+      "industry": "construction"
+    },
+    {
+      "id": "trades-dusk",
+      "file": "trades-dusk.webp",
+      "alt": "Family house with warm windows and a service van in the evening",
+      "industry": "trades"
+    },
+    {
+      "id": "trades-van",
+      "file": "trades-van.webp",
+      "alt": "White service van in front of a house",
+      "industry": "trades"
+    },
+    {
+      "id": "trades-condenser",
+      "file": "trades-condenser.webp",
+      "alt": "Outdoor air conditioning unit beside a wall",
+      "industry": "trades"
+    },
+    {
+      "id": "trades-copper",
+      "file": "trades-copper.webp",
+      "alt": "Copper pipes with valves",
+      "industry": "trades"
+    },
+    {
+      "id": "trades-panel",
+      "file": "trades-panel.webp",
+      "alt": "Open electrical panel with breakers",
+      "industry": "trades"
+    },
+    {
+      "id": "trades-mechanical",
+      "file": "trades-mechanical.webp",
+      "alt": "Boiler room with insulated pipes",
+      "industry": "trades"
+    },
+    {
+      "id": "trades-thermostat",
+      "file": "trades-thermostat.webp",
+      "alt": "Round thermostat on a wall",
+      "industry": "trades"
+    },
+    {
+      "id": "trades-rooftop",
+      "file": "trades-rooftop.webp",
+      "alt": "Rooftop air conditioning units above a city",
+      "industry": "trades"
+    },
+    {
+      "id": "manufacturing-line",
+      "file": "manufacturing-line.webp",
+      "alt": "Robot arms along a production line",
+      "industry": "manufacturing"
+    },
+    {
+      "id": "manufacturing-cnc",
+      "file": "manufacturing-cnc.webp",
+      "alt": "CNC machine cutting a metal part",
+      "industry": "manufacturing"
+    },
+    {
+      "id": "manufacturing-weld",
+      "file": "manufacturing-weld.webp",
+      "alt": "Welding robot with bright sparks",
+      "industry": "manufacturing"
+    },
+    {
+      "id": "manufacturing-gears",
+      "file": "manufacturing-gears.webp",
+      "alt": "Steel gears in close view",
+      "industry": "manufacturing"
+    },
+    {
+      "id": "manufacturing-parts",
+      "file": "manufacturing-parts.webp",
+      "alt": "Machined metal parts in rows",
+      "industry": "manufacturing"
+    },
+    {
+      "id": "manufacturing-steel",
+      "file": "manufacturing-steel.webp",
+      "alt": "Steel coils in a warehouse",
+      "industry": "manufacturing"
+    },
+    {
+      "id": "manufacturing-plant",
+      "file": "manufacturing-plant.webp",
+      "alt": "Industrial plant with silos in the evening",
+      "industry": "manufacturing"
+    },
+    {
+      "id": "equipment-excavation",
+      "file": "equipment-excavation.webp",
+      "alt": "Yellow excavator digging in brown soil",
+      "industry": "heavy-equipment"
+    },
+    {
+      "id": "equipment-lowangle",
+      "file": "equipment-lowangle.webp",
+      "alt": "Excavator seen from the ground",
+      "industry": "heavy-equipment"
+    },
+    {
+      "id": "equipment-aerial",
+      "file": "equipment-aerial.webp",
+      "alt": "Excavator and trench from above",
+      "industry": "heavy-equipment"
+    },
+    {
+      "id": "equipment-sunset",
+      "file": "equipment-sunset.webp",
+      "alt": "Excavator on a hill at sunset",
+      "industry": "heavy-equipment"
+    },
+    {
+      "id": "equipment-dozer",
+      "file": "equipment-dozer.webp",
+      "alt": "Bulldozer grading a building site",
+      "industry": "heavy-equipment"
+    },
+    {
+      "id": "equipment-clearing",
+      "file": "equipment-clearing.webp",
+      "alt": "Machine clearing trees at the edge of a forest",
+      "industry": "heavy-equipment"
+    },
+    {
+      "id": "equipment-utilities",
+      "file": "equipment-utilities.webp",
+      "alt": "Pipes in an open trench",
+      "industry": "heavy-equipment"
+    },
+    {
+      "id": "equipment-quarry",
+      "file": "equipment-quarry.webp",
+      "alt": "Haul truck on a quarry road",
+      "industry": "heavy-equipment"
+    },
+    {
+      "id": "equipment-bucket",
+      "file": "equipment-bucket.webp",
+      "alt": "Excavator bucket full of soil",
+      "industry": "heavy-equipment"
+    },
+    {
+      "id": "logistics-highway",
+      "file": "logistics-highway.webp",
+      "alt": "Truck on an open highway",
+      "industry": "logistics"
+    },
+    {
+      "id": "logistics-aerial",
+      "file": "logistics-aerial.webp",
+      "alt": "Highway with a truck seen from above",
+      "industry": "logistics"
+    },
+    {
+      "id": "logistics-sunset",
+      "file": "logistics-sunset.webp",
+      "alt": "Truck driving at sunset",
+      "industry": "logistics"
+    },
+    {
+      "id": "logistics-port",
+      "file": "logistics-port.webp",
+      "alt": "Container port with cranes",
+      "industry": "logistics"
+    },
+    {
+      "id": "logistics-docks",
+      "file": "logistics-docks.webp",
+      "alt": "Trailers at warehouse loading docks",
+      "industry": "logistics"
+    },
+    {
+      "id": "logistics-docks-aerial",
+      "file": "logistics-docks-aerial.webp",
+      "alt": "Loading docks from above",
+      "industry": "logistics"
+    },
+    {
+      "id": "logistics-warehouse",
+      "file": "logistics-warehouse.webp",
+      "alt": "Warehouse aisle with tall racks",
+      "industry": "logistics"
+    },
+    {
+      "id": "logistics-parcels",
+      "file": "logistics-parcels.webp",
+      "alt": "Parcels on a conveyor",
+      "industry": "logistics"
+    },
+    {
+      "id": "automotive-studio",
+      "file": "automotive-studio.webp",
+      "alt": "Red car in a dark photo studio",
+      "industry": "automotive"
+    },
+    {
+      "id": "automotive-detail",
+      "file": "automotive-detail.webp",
+      "alt": "Close view of a polished car front",
+      "industry": "automotive"
+    },
+    {
+      "id": "automotive-bay",
+      "file": "automotive-bay.webp",
+      "alt": "Car on a lift in a repair shop",
+      "industry": "automotive"
+    },
+    {
+      "id": "automotive-underbody",
+      "file": "automotive-underbody.webp",
+      "alt": "Underside of a car on a lift",
+      "industry": "automotive"
+    },
+    {
+      "id": "automotive-paint",
+      "file": "automotive-paint.webp",
+      "alt": "Car in a white paint booth",
+      "industry": "automotive"
+    },
+    {
+      "id": "automotive-tires",
+      "file": "automotive-tires.webp",
+      "alt": "Wheel and tire in close view",
+      "industry": "automotive"
+    },
+    {
+      "id": "automotive-shop",
+      "file": "automotive-shop.webp",
+      "alt": "Repair shop building with open bays",
+      "industry": "automotive"
+    },
+    {
+      "id": "automotive-before",
+      "file": "automotive-before.webp",
+      "alt": "Car panel in grey primer before painting",
+      "industry": "automotive"
+    },
+    {
+      "id": "automotive-after",
+      "file": "automotive-after.webp",
+      "alt": "The same car panel after painting",
+      "industry": "automotive"
+    }
+  ]
+}

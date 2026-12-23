@@ -3,13 +3,42 @@
   "id": "media-optimization",
   "version": "1.0.0",
   "name": "Media optimization",
-  "description": "WebP or AVIF images, responsive sizes, alt text review.",
+  "description": "WebP versions of new and existing pictures, a size limit for uploads, correct picture sizes per device and a list of pictures without a description.",
   "category": "platform",
-  "status": "planned",
+  "status": "stable",
   "phase": 2,
   "platforms": {
-    "wordpress": "planned",
+    "wordpress": "implemented",
     "drupal": "planned",
     "next": "planned"
+  },
+  "settings": {
+    "type": "object",
+    "properties": {
+      "webp": {
+        "type": "boolean",
+        "default": true,
+        "title": "Make WebP versions"
+      },
+      "quality": {
+        "type": "integer",
+        "minimum": 50,
+        "maximum": 95,
+        "default": 80,
+        "title": "Quality"
+      },
+      "maxWidth": {
+        "type": "integer",
+        "minimum": 1200,
+        "maximum": 4000,
+        "default": 2400,
+        "title": "Largest width in pixels"
+      },
+      "lightHead": {
+        "type": "boolean",
+        "default": true,
+        "title": "Leave out WordPress extras (emoji script, version tag)"
+      }
+    }
   }
 }

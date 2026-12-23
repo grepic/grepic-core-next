@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/component.schema.json",
   "id": "team",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Team",
   "description": "Team members from the Team module.",
   "category": "social-proof",
@@ -13,6 +13,10 @@
     {
       "id": "compact",
       "name": "Compact list"
+    },
+    {
+      "id": "portraits",
+      "name": "Large portraits"
     }
   ],
   "props": {
@@ -45,6 +49,11 @@
         "minimum": 1,
         "maximum": 24,
         "default": 8
+      },
+      "eyebrow": {
+        "type": "string",
+        "maxLength": 80,
+        "description": "Short line above the heading"
       }
     }
   },

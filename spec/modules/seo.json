@@ -1,9 +1,9 @@
 {
   "$schema": "../schemas/module.schema.json",
   "id": "seo",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "SEO basics",
-  "description": "Editable title and description, canonical link, Open Graph tags, noindex switch, search engine verification and default titles from a pattern.",
+  "description": "Editable title and description, canonical link, sharing tags and picture, breadcrumbs, robots.txt, sitemap choice, search engine verification, and a check for missing or repeated titles.",
   "category": "seo",
   "status": "stable",
   "phase": 1,
@@ -32,6 +32,38 @@
       "noindexSite": {
         "type": "boolean",
         "default": false
+      },
+      "breadcrumbs": {
+        "type": "boolean",
+        "default": true,
+        "title": "Show the path to a page (breadcrumbs)"
+      },
+      "shareImage": {
+        "type": "integer",
+        "minimum": 0,
+        "default": 0,
+        "title": "Picture for sharing when a page has none (media ID)"
+      },
+      "noindexThin": {
+        "type": "boolean",
+        "default": true,
+        "title": "Hide search results, date and author lists and empty lists from search engines"
+      },
+      "robotsExtra": {
+        "type": "string",
+        "maxLength": 2000,
+        "default": "",
+        "title": "Extra lines for robots.txt"
+      },
+      "sitemapExclude": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "default": [],
+        "title": "Leave out of the sitemap",
+        "description": "Content types, for example gc_testimonial."
       }
     }
   }

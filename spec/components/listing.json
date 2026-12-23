@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/component.schema.json",
   "id": "listing",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Catalogue with search and filters",
   "description": "Searchable, filterable catalogue for any listing module: equipment, fleet, products, properties, documents, careers.",
   "category": "listing",
@@ -13,6 +13,14 @@
     {
       "id": "table",
       "name": "Table"
+    },
+    {
+      "id": "spec-cards",
+      "name": "Cards with specifications"
+    },
+    {
+      "id": "rows",
+      "name": "Picture rows"
     }
   ],
   "props": {
@@ -68,6 +76,25 @@
       "showFilter": {
         "type": "boolean",
         "default": true
+      },
+      "eyebrow": {
+        "type": "string",
+        "maxLength": 80,
+        "description": "Short line above the heading"
+      },
+      "link": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "label": {
+            "type": "string",
+            "maxLength": 60
+          },
+          "url": {
+            "type": "string",
+            "maxLength": 500
+          }
+        }
       }
     },
     "required": [

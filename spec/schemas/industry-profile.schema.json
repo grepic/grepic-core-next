@@ -4,36 +4,93 @@
   "title": "Grepic industry profile",
   "description": "An editable preset for one industry: which modules, pages, navigation, fields, designs, SEO and demo content a new site starts with. Version 1.",
   "type": "object",
-  "required": ["id", "version", "name", "modules", "designs", "pages", "navigation", "conversionGoals", "seo", "structuredData"],
+  "required": [
+    "id",
+    "version",
+    "name",
+    "modules",
+    "designs",
+    "pages",
+    "navigation",
+    "conversionGoals",
+    "seo",
+    "structuredData"
+  ],
   "additionalProperties": false,
   "properties": {
-    "$schema": { "type": "string" },
-    "id": { "type": "string", "pattern": "^[a-z][a-z0-9-]{1,40}$" },
-    "version": { "type": "string", "format": "semver" },
-    "name": { "type": "string" },
-    "description": { "type": "string" },
-    "status": { "type": "string", "enum": ["ready", "planned"] },
+    "$schema": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]{1,40}$"
+    },
+    "version": {
+      "type": "string",
+      "format": "semver"
+    },
+    "name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "ready",
+        "planned"
+      ]
+    },
     "subIndustries": {
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["id", "name"],
+        "required": [
+          "id",
+          "name"
+        ],
         "additionalProperties": false,
         "properties": {
-          "id": { "type": "string", "pattern": "^[a-z][a-z0-9-]{1,40}$" },
-          "name": { "type": "string" },
-          "schemaOrg": { "type": "string" },
-          "services": { "type": "array", "items": { "type": "string" } }
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]{1,40}$"
+          },
+          "name": {
+            "type": "string"
+          },
+          "schemaOrg": {
+            "type": "string"
+          },
+          "services": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
         }
       }
     },
     "modules": {
       "type": "object",
-      "required": ["recommended"],
+      "required": [
+        "recommended"
+      ],
       "additionalProperties": false,
       "properties": {
-        "recommended": { "type": "array", "minItems": 1, "items": { "type": "string" } },
-        "optional": { "type": "array", "items": { "type": "string" } }
+        "recommended": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "optional": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
       }
     },
     "fields": {
@@ -43,33 +100,67 @@
         "type": "array",
         "items": {
           "type": "object",
-          "required": ["key", "label", "type"],
+          "required": [
+            "key",
+            "label",
+            "type"
+          ],
           "properties": {
-            "key": { "type": "string", "pattern": "^[a-z][a-z0-9_]{1,30}$" },
-            "label": { "type": "string" },
-            "type": { "type": "string" }
+            "key": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_]{1,30}$"
+            },
+            "label": {
+              "type": "string"
+            },
+            "type": {
+              "type": "string"
+            }
           }
         }
       }
     },
-    "designs": { "type": "array", "minItems": 4, "items": { "type": "string" } },
+    "designs": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "string"
+      }
+    },
     "navigation": {
       "type": "array",
       "minItems": 2,
       "items": {
         "type": "object",
-        "required": ["label", "page"],
+        "required": [
+          "label",
+          "page"
+        ],
         "additionalProperties": false,
         "properties": {
-          "label": { "type": "string" },
-          "page": { "type": "string" },
+          "label": {
+            "type": "string"
+          },
+          "page": {
+            "type": "string"
+          },
           "children": {
             "type": "array",
             "items": {
               "type": "object",
-              "required": ["label", "page"],
+              "required": [
+                "label",
+                "page"
+              ],
               "additionalProperties": false,
-              "properties": { "label": { "type": "string" }, "page": { "type": "string" } }
+              "properties": {
+                "label": {
+                  "type": "string"
+                },
+                "page": {
+                  "type": "string"
+                }
+              }
             }
           }
         }
@@ -80,38 +171,83 @@
       "minItems": 3,
       "items": {
         "type": "object",
-        "required": ["slug", "title", "layouts"],
+        "required": [
+          "slug",
+          "title",
+          "layouts"
+        ],
         "additionalProperties": false,
         "properties": {
-          "slug": { "type": "string", "pattern": "^[a-z0-9-]*$", "description": "Empty slug = front page." },
-          "title": { "type": "string" },
-          "required": { "type": "boolean" },
+          "slug": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]*$",
+            "description": "Empty slug = front page."
+          },
+          "title": {
+            "type": "string"
+          },
+          "required": {
+            "type": "boolean"
+          },
           "seo": {
             "type": "object",
             "additionalProperties": false,
-            "properties": { "title": { "type": "string" }, "description": { "type": "string" } }
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "description": {
+                "type": "string"
+              }
+            }
           },
           "layouts": {
             "type": "array",
             "minItems": 1,
             "items": {
               "type": "object",
-              "required": ["id", "name", "sections"],
+              "required": [
+                "id",
+                "name",
+                "sections"
+              ],
               "additionalProperties": false,
               "properties": {
-                "id": { "type": "string" },
-                "name": { "type": "string" },
+                "id": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                },
                 "sections": {
                   "type": "array",
                   "minItems": 1,
                   "items": {
                     "type": "object",
-                    "required": ["component"],
+                    "required": [
+                      "component"
+                    ],
                     "additionalProperties": false,
                     "properties": {
-                      "component": { "type": "string" },
-                      "variant": { "type": "string" },
-                      "props": { "type": "object" }
+                      "component": {
+                        "type": "string"
+                      },
+                      "variant": {
+                        "type": "string"
+                      },
+                      "props": {
+                        "type": "object"
+                      },
+                      "media": {
+                        "type": "object",
+                        "description": "Starter pictures: prop name to media id (or list of ids) from spec/media/media.json. The adapter imports them and fills the prop with its own media reference.",
+                        "additionalProperties": {
+                          "type": [
+                            "string",
+                            "array"
+                          ]
+                        }
+                      }
                     }
                   }
                 }
@@ -126,50 +262,199 @@
       "minItems": 1,
       "items": {
         "type": "object",
-        "required": ["id", "label"],
+        "required": [
+          "id",
+          "label"
+        ],
         "additionalProperties": false,
         "properties": {
-          "id": { "type": "string" },
-          "label": { "type": "string" },
-          "primary": { "type": "boolean" },
-          "component": { "type": "string" }
+          "id": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "primary": {
+            "type": "boolean"
+          },
+          "component": {
+            "type": "string"
+          }
         }
       }
     },
     "seo": {
       "type": "object",
-      "required": ["titlePattern"],
+      "required": [
+        "titlePattern"
+      ],
       "additionalProperties": false,
       "properties": {
-        "titlePattern": { "type": "string" },
-        "keywords": { "type": "array", "items": { "type": "string" } },
-        "localLandingPages": { "type": "boolean" },
-        "urlStructure": { "type": "object", "additionalProperties": { "type": "string" } }
+        "titlePattern": {
+          "type": "string"
+        },
+        "keywords": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "localLandingPages": {
+          "type": "boolean"
+        },
+        "urlStructure": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        }
       }
     },
     "structuredData": {
       "type": "object",
-      "required": ["organization"],
+      "required": [
+        "organization"
+      ],
       "additionalProperties": false,
       "properties": {
-        "organization": { "type": "string" },
-        "contentTypes": { "type": "object", "additionalProperties": { "type": "string" } }
+        "organization": {
+          "type": "string"
+        },
+        "contentTypes": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        }
       }
     },
     "integrations": {
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["id", "name", "status"],
+        "required": [
+          "id",
+          "name",
+          "status"
+        ],
         "additionalProperties": false,
         "properties": {
-          "id": { "type": "string" },
-          "name": { "type": "string" },
-          "purpose": { "type": "string" },
-          "status": { "type": "string", "enum": ["available", "planned"] }
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "purpose": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "available",
+              "planned"
+            ]
+          }
         }
       }
     },
-    "demo": { "type": "string", "description": "Path of the demo content file, relative to spec/." }
+    "demo": {
+      "type": "string",
+      "description": "Path of the demo content file, relative to spec/."
+    },
+    "menus": {
+      "type": "array",
+      "description": "Menu templates the site owner can load.",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "items"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]{1,40}$"
+          },
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "header": {
+            "type": "string",
+            "description": "Header variant the template is made for."
+          },
+          "items": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "label"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "label": {
+                  "type": "string"
+                },
+                "page": {
+                  "type": "string"
+                },
+                "source": {
+                  "type": "string",
+                  "enum": [
+                    "services",
+                    "service-categories",
+                    "service-areas",
+                    "projects",
+                    "equipment",
+                    "vehicles",
+                    "products"
+                  ]
+                },
+                "children": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "chrome": {
+      "type": "object",
+      "description": "Default header and footer texts.",
+      "additionalProperties": false,
+      "properties": {
+        "topText": {
+          "type": "string"
+        },
+        "ctaLabel": {
+          "type": "string"
+        },
+        "ctaPage": {
+          "type": "string"
+        },
+        "secondaryLabel": {
+          "type": "string"
+        },
+        "secondaryPage": {
+          "type": "string"
+        },
+        "footerHeading": {
+          "type": "string"
+        },
+        "footerText": {
+          "type": "string"
+        }
+      }
+    }
   }
 }

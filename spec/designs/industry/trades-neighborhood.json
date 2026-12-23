@@ -1,26 +1,120 @@
 {
   "$schema": "../../schemas/design-preset.schema.json",
   "id": "trades-neighborhood",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "name": "Neighborhood",
-  "description": "Friendly local feel with a serif headline, green accents and plenty of space for family-run trades.",
+  "description": "The local family firm: cream and forest green, a warm evening picture, reviews as a wall.",
   "scope": "industry",
   "industry": "trades",
-  "extends": "editorial",
+  "homeLayout": "neighborhood",
+  "picture": "trades-dusk",
   "tokens": {
-    "font": {
-      "heading": "newsreader",
-      "body": "dm-sans"
-    },
     "color": {
       "light": {
-        "primary": "#14532d",
-        "accent": "#9a3412"
+        "background": "#fffaf0",
+        "surface": "#f6eddb",
+        "text": "#1f2a1f",
+        "muted": "#586052",
+        "primary": "#24603c",
+        "onPrimary": "#ffffff",
+        "accent": "#e8a317",
+        "onAccent": "#111111",
+        "border": "#dad4c3",
+        "deep": "#1d3b2a",
+        "onDeep": "#ffffff",
+        "accentLight": "#e8a317"
+      },
+      "dark": {
+        "background": "#0d1b13",
+        "surface": "#1e2b24",
+        "text": "#f3f4f6",
+        "muted": "#a9afad",
+        "primary": "#739982",
+        "onPrimary": "#111111",
+        "accent": "#e8a317",
+        "onAccent": "#111111",
+        "border": "#3e4943",
+        "deep": "#08100b",
+        "onDeep": "#ffffff",
+        "card": "#1e2b24",
+        "accentLight": "#e8a317"
       }
+    },
+    "font": {
+      "heading": "bricolage-grotesque",
+      "body": "source-sans-3",
+      "baseSize": 18,
+      "scale": 1.28,
+      "headingWeight": 750,
+      "bodyWeight": 400,
+      "lineHeight": 1.65,
+      "headingCase": "none",
+      "letterSpacing": -0.02,
+      "display": 1.08
+    },
+    "space": {
+      "unit": 4,
+      "section": "regular",
+      "container": 1200,
+      "gutter": 26
+    },
+    "radius": {
+      "small": 6,
+      "medium": 12,
+      "large": 18,
+      "button": "rounded"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
     }
   },
+  "style": {
+    "card": "flat",
+    "headerSurface": "light",
+    "footerSurface": "brand",
+    "heroOverlay": "none",
+    "imageShape": "rounded",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "left",
+    "eyebrow": "plain",
+    "texture": "dots",
+    "buttonStyle": "solid"
+  },
   "components": {
+    "site-header": "classic",
     "hero": "split",
-    "service-grid": "cards"
+    "service-grid": "cards",
+    "project-portfolio": "grid",
+    "stats": "cards",
+    "testimonials": "wall",
+    "cta": "panel",
+    "content-section": "image-left",
+    "features": "pictures",
+    "timeline": "vertical",
+    "faq": "accordion",
+    "listing": "grid",
+    "posts-list": "cards",
+    "team": "cards",
+    "service-areas": "chips",
+    "quote-form": "single",
+    "contact-form": "split-with-info",
+    "certifications": "list",
+    "site-footer": "directory",
+    "entry-header": "plain"
   }
 }

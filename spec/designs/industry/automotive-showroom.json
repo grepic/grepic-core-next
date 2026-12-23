@@ -1,0 +1,121 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "automotive-showroom",
+  "version": "1.0.0",
+  "name": "Showroom",
+  "description": "A dark studio: black and red, the car in the spotlight under a giant headline.",
+  "scope": "industry",
+  "industry": "automotive",
+  "homeLayout": "showroom",
+  "picture": "automotive-studio",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#ffffff",
+        "surface": "#f4f4f5",
+        "text": "#131316",
+        "muted": "#55555d",
+        "primary": "#c2131f",
+        "onPrimary": "#ffffff",
+        "accent": "#e5212e",
+        "onAccent": "#ffffff",
+        "border": "#d7d7d8",
+        "deep": "#0d0d10",
+        "onDeep": "#ffffff",
+        "accentLight": "#e83743"
+      },
+      "dark": {
+        "background": "#101013",
+        "surface": "#1b1b20",
+        "text": "#f3f4f6",
+        "muted": "#aaabad",
+        "primary": "#ff5a60",
+        "onPrimary": "#111111",
+        "accent": "#e5212e",
+        "onAccent": "#ffffff",
+        "border": "#3b3b3f",
+        "deep": "#08080a",
+        "onDeep": "#ffffff",
+        "card": "#1b1b20",
+        "accentLight": "#e72e3b"
+      }
+    },
+    "font": {
+      "heading": "archivo",
+      "body": "inter",
+      "baseSize": 17,
+      "scale": 1.34,
+      "headingWeight": 700,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "uppercase",
+      "letterSpacing": -0.02,
+      "display": 1.35,
+      "stretch": 125
+    },
+    "space": {
+      "unit": 4,
+      "section": "airy",
+      "container": 1360,
+      "gutter": 16
+    },
+    "radius": {
+      "small": 0,
+      "medium": 0,
+      "large": 0,
+      "button": "square"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "filled",
+    "headerSurface": "dark",
+    "footerSurface": "dark",
+    "heroOverlay": "scrim",
+    "imageShape": "square",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "dark",
+    "sectionHead": "left",
+    "eyebrow": "bar",
+    "texture": "none",
+    "buttonStyle": "arrow"
+  },
+  "components": {
+    "site-header": "overlay",
+    "hero": "showcase",
+    "service-grid": "picture-tiles",
+    "project-portfolio": "mosaic",
+    "stats": "photo",
+    "testimonials": "quote-large",
+    "cta": "photo",
+    "content-section": "image-left",
+    "features": "panels",
+    "timeline": "horizontal",
+    "faq": "split",
+    "listing": "spec-cards",
+    "posts-list": "feature",
+    "team": "compact",
+    "service-areas": "chips",
+    "quote-form": "compact",
+    "contact-form": "split-with-info",
+    "certifications": "logos",
+    "site-footer": "statement",
+    "entry-header": "photo"
+  }
+}

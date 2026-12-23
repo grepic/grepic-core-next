@@ -3,13 +3,29 @@
   "id": "external-api",
   "version": "1.0.0",
   "name": "External API integrations",
-  "description": "Connections to third-party APIs through a common, secure layer.",
+  "description": "Sends new leads and applications to other tools (Zapier, Make, n8n, own systems) as signed messages, with retries and a delivery list.",
   "category": "integration",
-  "status": "planned",
-  "phase": 3,
+  "status": "stable",
+  "phase": 2,
   "platforms": {
-    "wordpress": "planned",
+    "wordpress": "implemented",
     "drupal": "planned",
     "next": "planned"
+  },
+  "settings": {
+    "type": "object",
+    "properties": {
+      "webhooks": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "maxItems": 10,
+        "default": [],
+        "title": "Send events to",
+        "description": "Addresses that start with https://, one per line."
+      }
+    }
   }
 }

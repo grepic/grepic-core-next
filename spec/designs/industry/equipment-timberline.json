@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "equipment-timberline",
+  "version": "1.0.0",
+  "name": "Timberline",
+  "description": "For land clearing and forestry mulching: forest green and bark, wide nature pictures and an easy pace.",
+  "scope": "industry",
+  "industry": "heavy-equipment",
+  "homeLayout": "timberline",
+  "picture": "equipment-clearing",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#faf8f3",
+        "surface": "#ece8dc",
+        "text": "#1d241b",
+        "muted": "#596052",
+        "primary": "#3c5a23",
+        "onPrimary": "#ffffff",
+        "accent": "#d98324",
+        "onAccent": "#111111",
+        "border": "#d1cfc3",
+        "deep": "#1f2f1c",
+        "onDeep": "#ffffff",
+        "accentLight": "#d98324"
+      },
+      "dark": {
+        "background": "#0e150d",
+        "surface": "#1f251e",
+        "text": "#f3f4f6",
+        "muted": "#aaadab",
+        "primary": "#7e926e",
+        "onPrimary": "#111111",
+        "accent": "#d98324",
+        "onAccent": "#111111",
+        "border": "#3e443e",
+        "deep": "#080d08",
+        "onDeep": "#ffffff",
+        "card": "#1f251e",
+        "accentLight": "#d98324"
+      }
+    },
+    "font": {
+      "heading": "bitter",
+      "body": "source-sans-3",
+      "baseSize": 18,
+      "scale": 1.3,
+      "headingWeight": 700,
+      "bodyWeight": 400,
+      "lineHeight": 1.65,
+      "headingCase": "none",
+      "letterSpacing": -0.02,
+      "display": 1.12
+    },
+    "space": {
+      "unit": 4,
+      "section": "airy",
+      "container": 1220,
+      "gutter": 26
+    },
+    "radius": {
+      "small": 4,
+      "medium": 8,
+      "large": 12,
+      "button": "rounded"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "flat",
+    "headerSurface": "light",
+    "footerSurface": "dark",
+    "heroOverlay": "brand",
+    "imageShape": "square",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "split",
+    "eyebrow": "plain",
+    "texture": "topo",
+    "buttonStyle": "solid"
+  },
+  "components": {
+    "site-header": "centered",
+    "hero": "centered",
+    "service-grid": "cards",
+    "project-portfolio": "list",
+    "stats": "split",
+    "testimonials": "quote-large",
+    "cta": "photo",
+    "content-section": "image-left",
+    "features": "split-list",
+    "timeline": "vertical",
+    "faq": "two-column",
+    "listing": "grid",
+    "posts-list": "cards",
+    "team": "portraits",
+    "service-areas": "chips",
+    "quote-form": "single",
+    "contact-form": "split-with-info",
+    "certifications": "list",
+    "site-footer": "directory",
+    "entry-header": "photo"
+  }
+}

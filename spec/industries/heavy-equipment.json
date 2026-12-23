@@ -1,0 +1,1591 @@
+{
+  "$schema": "../schemas/industry-profile.schema.json",
+  "id": "heavy-equipment",
+  "version": "1.0.0",
+  "name": "Heavy Equipment, Excavation & Land Clearing",
+  "status": "ready",
+  "description": "Excavation, grading, land clearing, underground utilities and equipment rental. Sells own machines and experience, converts with site visits and rental requests.",
+  "subIndustries": [
+    {
+      "id": "excavation",
+      "name": "Excavation contractor",
+      "schemaOrg": "GeneralContractor",
+      "services": [
+        "Excavation",
+        "Grading",
+        "Drainage"
+      ]
+    },
+    {
+      "id": "land-clearing",
+      "name": "Land clearing and forestry mulching",
+      "schemaOrg": "GeneralContractor",
+      "services": [
+        "Clearing",
+        "Mulching",
+        "Stump removal"
+      ]
+    },
+    {
+      "id": "equipment-rental",
+      "name": "Equipment rental",
+      "schemaOrg": "LocalBusiness",
+      "services": [
+        "Rental",
+        "Delivery",
+        "Operators"
+      ]
+    },
+    {
+      "id": "equipment-sales",
+      "name": "Equipment dealer",
+      "schemaOrg": "Store",
+      "services": [
+        "Sales",
+        "Parts",
+        "Service"
+      ]
+    }
+  ],
+  "modules": {
+    "recommended": [
+      "services",
+      "projects",
+      "equipment",
+      "testimonials",
+      "team",
+      "certifications",
+      "faq",
+      "service-areas",
+      "leads",
+      "quote-requests",
+      "seo",
+      "local-seo",
+      "redirects",
+      "media-optimization",
+      "security"
+    ],
+    "optional": [
+      "careers",
+      "documents",
+      "multilingual",
+      "analytics",
+      "external-api",
+      "job-applications"
+    ]
+  },
+  "fields": {
+    "equipment": [
+      {
+        "key": "operating_weight",
+        "label": "Operating weight",
+        "type": "text"
+      },
+      {
+        "key": "horsepower",
+        "label": "Horsepower",
+        "type": "number"
+      },
+      {
+        "key": "dig_depth",
+        "label": "Digging depth",
+        "type": "text"
+      },
+      {
+        "key": "rate_month",
+        "label": "Month rate ($)",
+        "type": "number"
+      },
+      {
+        "key": "hours",
+        "label": "Hours on the machine",
+        "type": "number"
+      },
+      {
+        "key": "with_operator",
+        "label": "Available with an operator",
+        "type": "checkbox"
+      }
+    ],
+    "project": [
+      {
+        "key": "acres",
+        "label": "Area (acres)",
+        "type": "number"
+      },
+      {
+        "key": "volume_moved",
+        "label": "Volume moved (cu yd)",
+        "type": "number"
+      },
+      {
+        "key": "soil",
+        "label": "Ground",
+        "type": "text"
+      }
+    ],
+    "service": [
+      {
+        "key": "priced_by",
+        "label": "Priced by",
+        "type": "select",
+        "options": {
+          "job": "Job",
+          "acre": "Acre",
+          "hour": "Hour",
+          "day": "Day"
+        }
+      }
+    ]
+  },
+  "designs": [
+    "equipment-earthmover",
+    "equipment-timberline",
+    "equipment-bedrock",
+    "equipment-gradeline"
+  ],
+  "navigation": [
+    {
+      "label": "Services",
+      "page": "services"
+    },
+    {
+      "label": "Projects",
+      "page": "projects"
+    },
+    {
+      "label": "Equipment",
+      "page": "equipment"
+    },
+    {
+      "label": "About",
+      "page": "about",
+      "children": [
+        {
+          "label": "Service areas",
+          "page": "service-areas"
+        },
+        {
+          "label": "FAQ",
+          "page": "faq"
+        },
+        {
+          "label": "News",
+          "page": "news"
+        }
+      ]
+    },
+    {
+      "label": "Contact",
+      "page": "contact"
+    }
+  ],
+  "menus": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "description": "Main pages in one row, the rest under About.",
+      "items": [
+        {
+          "label": "Services",
+          "page": "services"
+        },
+        {
+          "label": "Projects",
+          "page": "projects"
+        },
+        {
+          "label": "Equipment",
+          "page": "equipment"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "Service areas",
+              "page": "service-areas"
+            },
+            {
+              "label": "FAQ",
+              "page": "faq"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "mega",
+      "name": "Wide menu with services",
+      "description": "Services and areas open as a wide panel with live links to your content.",
+      "header": "mega",
+      "items": [
+        {
+          "label": "Services",
+          "page": "services",
+          "source": "services"
+        },
+        {
+          "label": "Projects",
+          "page": "projects"
+        },
+        {
+          "label": "Equipment",
+          "page": "equipment"
+        },
+        {
+          "label": "Service areas",
+          "page": "service-areas",
+          "source": "service-areas"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "FAQ",
+              "page": "faq"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "short",
+      "name": "Short menu",
+      "description": "Four links for one-page and campaign sites.",
+      "items": [
+        {
+          "label": "Services",
+          "page": "services"
+        },
+        {
+          "label": "Projects",
+          "page": "projects"
+        },
+        {
+          "label": "About",
+          "page": "about"
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    }
+  ],
+  "chrome": {
+    "topText": "Excavation, clearing and equipment rental",
+    "ctaLabel": "Get a quote",
+    "ctaPage": "quote",
+    "secondaryLabel": "Contact",
+    "secondaryPage": "contact",
+    "footerHeading": "Send a pin and a few photos",
+    "footerText": "Clearing, digging and grading with our own machines and operators."
+  },
+  "pages": [
+    {
+      "slug": "",
+      "title": "Home",
+      "layouts": [
+        {
+          "id": "earthmover",
+          "name": "Earthmover",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Excavation and site work",
+                "heading": "We move the earth",
+                "text": "Digging, grading and hauling with our own iron and our own operators.",
+                "primary": {
+                  "label": "Get a quote",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "See the machines",
+                  "url": "/equipment/"
+                },
+                "actions": [
+                  {
+                    "label": "Excavation",
+                    "text": "Basements, ponds, footings",
+                    "icon": "excavator",
+                    "url": "/services/"
+                  },
+                  {
+                    "label": "Land clearing",
+                    "text": "Trees, brush, stumps",
+                    "icon": "tree",
+                    "url": "/services/"
+                  },
+                  {
+                    "label": "Rent a machine",
+                    "text": "Day, week or month",
+                    "icon": "calendar",
+                    "url": "/equipment/"
+                  }
+                ]
+              },
+              "media": {
+                "image": "equipment-excavation"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Services",
+                "heading": "Dirt work done right",
+                "intro": "Clearing, digging and grading with our own machines and operators.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "stats",
+              "props": {
+                "heading": "The yard in numbers",
+                "text": "Replace these sample figures with ones you can back up.",
+                "background": "dark",
+                "items": [
+                  {
+                    "value": "22",
+                    "label": "machines in the yard"
+                  },
+                  {
+                    "value": "1,400",
+                    "label": "acres cleared"
+                  },
+                  {
+                    "value": "30",
+                    "label": "years of dirt work"
+                  },
+                  {
+                    "value": "60 mi",
+                    "label": "service radius"
+                  }
+                ],
+                "sample": true
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "eyebrow": "Projects",
+                "heading": "Ground we have moved",
+                "count": 5,
+                "link": {
+                  "label": "All projects",
+                  "url": "/projects/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "eyebrow": "Why us",
+                "heading": "What you get besides horsepower",
+                "background": "surface",
+                "items": [
+                  {
+                    "icon": "excavator",
+                    "title": "Our own machines",
+                    "text": "No waiting for a rental yard to call back."
+                  },
+                  {
+                    "icon": "target",
+                    "title": "GPS grade control",
+                    "text": "Say it here only if you use it. Buyers ask about it."
+                  },
+                  {
+                    "icon": "phone",
+                    "title": "One number to call",
+                    "text": "The person who quoted the job runs the job."
+                  },
+                  {
+                    "icon": "leaf",
+                    "title": "Land left in order",
+                    "text": "Topsoil back, ruts closed, wood stacked or gone."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "eyebrow": "Rental",
+                "heading": "Machines ready to go",
+                "contentType": "equipment",
+                "perPage": 3,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "All machines",
+                  "url": "/equipment/"
+                }
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "About us",
+                "heading": "We grew up on these machines",
+                "text": "Tell people how the company started and who sits in the cab today.\n\nList the machines you own and the work you like best. Landowners want to know who drives onto their property.",
+                "background": "surface",
+                "points": [
+                  "Own machines and operators",
+                  "Straight answers about soil and drainage",
+                  "Prices by the job when we can"
+                ],
+                "link": {
+                  "label": "Our story",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "equipment-lowangle"
+              }
+            },
+            {
+              "component": "service-areas",
+              "props": {
+                "eyebrow": "Service area",
+                "heading": "Counties we work in",
+                "intro": "We go further for larger jobs.",
+                "count": 12,
+                "link": {
+                  "label": "All service areas",
+                  "url": "/service-areas/"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "timberline",
+          "name": "Timberline",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Land clearing and forestry mulching",
+                "heading": "Open the land without scarring it",
+                "text": "We clear what has to go, keep the trees you love and leave ground you can use.",
+                "primary": {
+                  "label": "Ask for a site visit",
+                  "url": "/quote/"
+                },
+                "actions": [
+                  {
+                    "label": "Clear a building site",
+                    "icon": "home",
+                    "url": "/services/"
+                  },
+                  {
+                    "label": "Open pasture or trails",
+                    "icon": "tree",
+                    "url": "/services/"
+                  },
+                  {
+                    "label": "Remove storm damage",
+                    "icon": "leaf",
+                    "url": "/quote/"
+                  }
+                ]
+              },
+              "media": {
+                "image": "equipment-clearing"
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "About us",
+                "heading": "We grew up on these machines",
+                "text": "Tell people how the company started and who sits in the cab today.\n\nList the machines you own and the work you like best. Landowners want to know who drives onto their property.",
+                "points": [
+                  "Own machines and operators",
+                  "Straight answers about soil and drainage",
+                  "Prices by the job when we can"
+                ],
+                "link": {
+                  "label": "Our story",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "equipment-sunset"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Services",
+                "heading": "Dirt work done right",
+                "intro": "Clearing, digging and grading with our own machines and operators.",
+                "background": "surface",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "variant": "split-list",
+              "props": {
+                "eyebrow": "On site",
+                "heading": "How we work the ground",
+                "items": [
+                  {
+                    "title": "Walk the land",
+                    "text": "We look at access, slope, soil and what has to stay."
+                  },
+                  {
+                    "title": "Mark and call",
+                    "text": "Lines are located before the first bucket goes in."
+                  },
+                  {
+                    "title": "Move the dirt",
+                    "text": "The right machine for the ground, not just the one that is free."
+                  },
+                  {
+                    "title": "Finish the grade",
+                    "text": "Drainage works and the site is ready for the next crew."
+                  }
+                ]
+              },
+              "media": {
+                "image": "equipment-aerial"
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Customers",
+                "heading": "What landowners say",
+                "background": "dark",
+                "count": 1
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "eyebrow": "Projects",
+                "heading": "Ground we have moved",
+                "count": 3,
+                "link": {
+                  "label": "All projects",
+                  "url": "/projects/"
+                }
+              }
+            },
+            {
+              "component": "service-areas",
+              "props": {
+                "eyebrow": "Service area",
+                "heading": "Counties we work in",
+                "intro": "We go further for larger jobs.",
+                "background": "surface",
+                "count": 12,
+                "link": {
+                  "label": "All service areas",
+                  "url": "/service-areas/"
+                }
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "Asked on almost every site",
+                "count": 5
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Ready to move dirt?",
+                "heading": "Send a pin and a few photos",
+                "text": "That is enough for a first price range.",
+                "primary": {
+                  "label": "Get a quote",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              },
+              "media": {
+                "image": "equipment-dozer"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bedrock",
+          "name": "Bedrock",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Quarry, rock and heavy haul",
+                "heading": "Hard ground is our kind of ground",
+                "text": "Breaking, loading and moving stone for quarries, roads and foundations.",
+                "primary": {
+                  "label": "Request a bid",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "Our fleet",
+                  "url": "/equipment/"
+                },
+                "highlights": [
+                  "Own fleet",
+                  "Operators on every machine"
+                ],
+                "stats": [
+                  {
+                    "value": "22",
+                    "label": "machines in the yard"
+                  },
+                  {
+                    "value": "1,400",
+                    "label": "acres cleared"
+                  },
+                  {
+                    "value": "30",
+                    "label": "years of dirt work"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "equipment-quarry"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Services",
+                "heading": "Dirt work done right",
+                "intro": "Clearing, digging and grading with our own machines and operators.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "eyebrow": "Rental",
+                "heading": "Machines ready to go",
+                "background": "surface",
+                "contentType": "equipment",
+                "perPage": 4,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "All machines",
+                  "url": "/equipment/"
+                }
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "About us",
+                "heading": "We grew up on these machines",
+                "text": "Tell people how the company started and who sits in the cab today.\n\nList the machines you own and the work you like best. Landowners want to know who drives onto their property.",
+                "points": [
+                  "Own machines and operators",
+                  "Straight answers about soil and drainage",
+                  "Prices by the job when we can"
+                ],
+                "link": {
+                  "label": "Our story",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "equipment-bucket"
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "eyebrow": "Projects",
+                "heading": "Ground we have moved",
+                "background": "surface",
+                "count": 4,
+                "link": {
+                  "label": "All projects",
+                  "url": "/projects/"
+                }
+              }
+            },
+            {
+              "component": "stats",
+              "props": {
+                "heading": "The yard in numbers",
+                "text": "Replace these sample figures with ones you can back up.",
+                "items": [
+                  {
+                    "value": "22",
+                    "label": "machines in the yard"
+                  },
+                  {
+                    "value": "1,400",
+                    "label": "acres cleared"
+                  },
+                  {
+                    "value": "30",
+                    "label": "years of dirt work"
+                  },
+                  {
+                    "value": "60 mi",
+                    "label": "service radius"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "equipment-aerial"
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "eyebrow": "Getting started",
+                "heading": "From a pin on the map to a finished pad",
+                "items": [
+                  {
+                    "title": "Send the location",
+                    "text": "An address or a pin on the map and a few photos."
+                  },
+                  {
+                    "title": "We visit the site",
+                    "text": "Free of charge if you offer that. Say so here."
+                  },
+                  {
+                    "title": "Written price",
+                    "text": "By the job, the acre or the hour."
+                  },
+                  {
+                    "title": "Machines arrive",
+                    "text": "On the day we agreed."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Customers",
+                "heading": "What landowners say",
+                "background": "surface",
+                "count": 3
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Ready to move dirt?",
+                "heading": "Send a pin and a few photos",
+                "text": "That is enough for a first price range.",
+                "primary": {
+                  "label": "Get a quote",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              },
+              "media": {
+                "image": "equipment-excavation"
+              }
+            }
+          ]
+        },
+        {
+          "id": "gradeline",
+          "name": "Grade Line",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Equipment rental and sales",
+                "heading": "The machine you need, on site tomorrow",
+                "text": "Dozers, excavators and loaders by the day, week or month. Delivery included when you say so.",
+                "primary": {
+                  "label": "Check availability",
+                  "url": "/quote/"
+                },
+                "actions": [
+                  {
+                    "label": "Rent",
+                    "text": "Day, week and month rates",
+                    "icon": "calendar",
+                    "url": "/equipment/"
+                  },
+                  {
+                    "label": "Buy used",
+                    "text": "Checked in our shop",
+                    "icon": "excavator",
+                    "url": "/equipment/"
+                  },
+                  {
+                    "label": "Service and parts",
+                    "text": "In the yard or on site",
+                    "icon": "wrench",
+                    "url": "/services/"
+                  }
+                ]
+              },
+              "media": {
+                "image": "equipment-dozer"
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "eyebrow": "Rental",
+                "heading": "Machines ready to go",
+                "contentType": "equipment",
+                "perPage": 6,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "All machines",
+                  "url": "/equipment/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "props": {
+                "eyebrow": "Who we work for",
+                "heading": "Your land, your site, your schedule",
+                "background": "surface",
+                "items": [
+                  {
+                    "title": "Landowners",
+                    "text": "Clearing, ponds, driveways and pads.",
+                    "link": {
+                      "label": "Plan your land",
+                      "url": "/services/"
+                    }
+                  },
+                  {
+                    "title": "Builders",
+                    "text": "Site prep that keeps your start date.",
+                    "link": {
+                      "label": "Request a bid",
+                      "url": "/quote/"
+                    }
+                  },
+                  {
+                    "title": "Contractors",
+                    "text": "Machines for rent with or without an operator.",
+                    "link": {
+                      "label": "See machines",
+                      "url": "/equipment/"
+                    }
+                  }
+                ]
+              },
+              "media": {
+                "items": [
+                  "equipment-clearing",
+                  "equipment-dozer",
+                  "equipment-excavation"
+                ]
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "eyebrow": "Why us",
+                "heading": "What you get besides horsepower",
+                "background": "dark",
+                "items": [
+                  {
+                    "icon": "excavator",
+                    "title": "Our own machines",
+                    "text": "No waiting for a rental yard to call back."
+                  },
+                  {
+                    "icon": "target",
+                    "title": "GPS grade control",
+                    "text": "Say it here only if you use it. Buyers ask about it."
+                  },
+                  {
+                    "icon": "phone",
+                    "title": "One number to call",
+                    "text": "The person who quoted the job runs the job."
+                  },
+                  {
+                    "icon": "leaf",
+                    "title": "Land left in order",
+                    "text": "Topsoil back, ruts closed, wood stacked or gone."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Services",
+                "heading": "Dirt work done right",
+                "intro": "Clearing, digging and grading with our own machines and operators.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "About us",
+                "heading": "We grew up on these machines",
+                "text": "Tell people how the company started and who sits in the cab today.\n\nList the machines you own and the work you like best. Landowners want to know who drives onto their property.",
+                "points": [
+                  "Own machines and operators",
+                  "Straight answers about soil and drainage",
+                  "Prices by the job when we can"
+                ],
+                "link": {
+                  "label": "Our story",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "equipment-sunset"
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "Asked on almost every site",
+                "background": "surface",
+                "count": 5
+              }
+            },
+            {
+              "component": "service-areas",
+              "props": {
+                "eyebrow": "Service area",
+                "heading": "Counties we work in",
+                "intro": "We go further for larger jobs.",
+                "count": 12,
+                "link": {
+                  "label": "All service areas",
+                  "url": "/service-areas/"
+                }
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Ready to move dirt?",
+                "heading": "Send a pin and a few photos",
+                "text": "That is enough for a first price range.",
+                "primary": {
+                  "label": "Get a quote",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Dirt work done right",
+        "description": "Clearing, digging and grading with our own machines and operators."
+      }
+    },
+    {
+      "slug": "services",
+      "title": "Services",
+      "layouts": [
+        {
+          "id": "grid",
+          "name": "Services and process",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Dirt work done right",
+                "intro": "Clearing, digging and grading with our own machines and operators.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "count": 24,
+                "showLink": true
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "heading": "From a pin on the map to a finished pad",
+                "items": [
+                  {
+                    "title": "Send the location",
+                    "text": "An address or a pin on the map and a few photos."
+                  },
+                  {
+                    "title": "We visit the site",
+                    "text": "Free of charge if you offer that. Say so here."
+                  },
+                  {
+                    "title": "Written price",
+                    "text": "By the job, the acre or the hour."
+                  },
+                  {
+                    "title": "Machines arrive",
+                    "text": "On the day we agreed."
+                  }
+                ],
+                "background": "surface"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Send a pin and a few photos",
+                "primary": {
+                  "label": "Get a quote",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Heavy Equipment, Excavation & Land Clearing services",
+        "description": "Clearing, digging and grading with our own machines and operators."
+      }
+    },
+    {
+      "slug": "projects",
+      "title": "Projects",
+      "layouts": [
+        {
+          "id": "portfolio",
+          "name": "Portfolio",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Ground we have moved",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "count": 24
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Send a pin and a few photos",
+                "primary": {
+                  "label": "Get a quote",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Ground we have moved",
+        "description": "Finished work with photos and details."
+      }
+    },
+    {
+      "slug": "equipment",
+      "title": "Equipment",
+      "layouts": [
+        {
+          "id": "catalogue",
+          "name": "Catalogue with search",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Machines ready to go",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "contentType": "equipment",
+                "perPage": 12,
+                "showSearch": true,
+                "showFilter": true
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Send a pin and a few photos",
+                "primary": {
+                  "label": "Get a quote",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Machines ready to go",
+        "description": "Equipment with details, search and filters."
+      }
+    },
+    {
+      "slug": "about",
+      "title": "About",
+      "layouts": [
+        {
+          "id": "story",
+          "name": "Story and team",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "We grew up on these machines",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "content-section",
+              "variant": "image-right",
+              "props": {
+                "heading": "Our story",
+                "text": "Tell people how the company started and who sits in the cab today.\n\nList the machines you own and the work you like best. Landowners want to know who drives onto their property.",
+                "points": [
+                  "Own machines and operators",
+                  "Straight answers about soil and drainage",
+                  "Prices by the job when we can"
+                ]
+              },
+              "media": {
+                "image": "equipment-clearing"
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "heading": "What you get besides horsepower",
+                "items": [
+                  {
+                    "icon": "excavator",
+                    "title": "Our own machines",
+                    "text": "No waiting for a rental yard to call back."
+                  },
+                  {
+                    "icon": "target",
+                    "title": "GPS grade control",
+                    "text": "Say it here only if you use it. Buyers ask about it."
+                  },
+                  {
+                    "icon": "phone",
+                    "title": "One number to call",
+                    "text": "The person who quoted the job runs the job."
+                  },
+                  {
+                    "icon": "leaf",
+                    "title": "Land left in order",
+                    "text": "Topsoil back, ruts closed, wood stacked or gone."
+                  }
+                ],
+                "background": "surface"
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "heading": "From a pin on the map to a finished pad",
+                "items": [
+                  {
+                    "title": "Send the location",
+                    "text": "An address or a pin on the map and a few photos."
+                  },
+                  {
+                    "title": "We visit the site",
+                    "text": "Free of charge if you offer that. Say so here."
+                  },
+                  {
+                    "title": "Written price",
+                    "text": "By the job, the acre or the hour."
+                  },
+                  {
+                    "title": "Machines arrive",
+                    "text": "On the day we agreed."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "team",
+              "props": {
+                "heading": "The team",
+                "background": "surface"
+              }
+            },
+            {
+              "component": "certifications",
+              "variant": "list",
+              "props": {
+                "heading": "Insurance and training"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Send a pin and a few photos",
+                "primary": {
+                  "label": "Get a quote",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "About us",
+        "description": "Who we are and how we work."
+      }
+    },
+    {
+      "slug": "service-areas",
+      "title": "Service areas",
+      "layouts": [
+        {
+          "id": "list",
+          "name": "List and map",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Counties we work in",
+                "intro": "We go further for larger jobs.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "service-areas",
+              "variant": "columns",
+              "props": {
+                "count": 60
+              }
+            },
+            {
+              "component": "map",
+              "variant": "card"
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Service areas",
+        "description": "Cities and counties we serve."
+      }
+    },
+    {
+      "slug": "faq",
+      "title": "FAQ",
+      "layouts": [
+        {
+          "id": "accordion",
+          "name": "Accordion",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Asked on almost every site",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "faq",
+              "variant": "accordion",
+              "props": {
+                "count": 30
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Still have a question?",
+                "primary": {
+                  "label": "Contact us",
+                  "url": "/contact/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Questions and answers",
+        "description": "Answers to common questions."
+      }
+    },
+    {
+      "slug": "news",
+      "title": "News",
+      "layouts": [
+        {
+          "id": "cards",
+          "name": "Cards",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Notes on land and machines",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "posts-list",
+              "variant": "cards",
+              "props": {
+                "count": 12
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "News and tips",
+        "description": "Articles and company news."
+      }
+    },
+    {
+      "slug": "contact",
+      "title": "Contact",
+      "layouts": [
+        {
+          "id": "split",
+          "name": "Form and details",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "split-with-info"
+            },
+            {
+              "component": "map",
+              "variant": "card"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "name": "Form, details and map",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "stacked"
+            },
+            {
+              "component": "business-info",
+              "variant": "card"
+            },
+            {
+              "component": "map",
+              "variant": "embed"
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Contact",
+        "description": "Phone, email, address and a contact form."
+      }
+    },
+    {
+      "slug": "quote",
+      "title": "Get a quote",
+      "layouts": [
+        {
+          "id": "form",
+          "name": "Form",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Get a quote",
+                "intro": "That is enough for a first price range.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "quote-form"
+            },
+            {
+              "component": "testimonials",
+              "variant": "cards",
+              "props": {
+                "count": 3,
+                "background": "surface"
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Get a quote",
+        "description": "That is enough for a first price range."
+      }
+    }
+  ],
+  "conversionGoals": [
+    {
+      "id": "quote",
+      "label": "Get a quote",
+      "primary": true,
+      "component": "quote-form"
+    },
+    {
+      "id": "call",
+      "label": "Phone call",
+      "component": "cta"
+    },
+    {
+      "id": "contact",
+      "label": "Contact form",
+      "component": "contact-form"
+    }
+  ],
+  "seo": {
+    "titlePattern": "{title} | {site} – {city} excavation",
+    "keywords": [
+      "excavation contractor {city}",
+      "land clearing",
+      "site preparation",
+      "equipment rental {city}"
+    ],
+    "localLandingPages": true,
+    "urlStructure": {
+      "service": "/services/{slug}/",
+      "project": "/projects/{slug}/",
+      "service_area": "/service-areas/{slug}/",
+      "equipment": "/equipment/{slug}/"
+    }
+  },
+  "structuredData": {
+    "organization": "GeneralContractor",
+    "contentTypes": {
+      "service": "Service",
+      "project": "CreativeWork",
+      "testimonial": "Review",
+      "faq": "FAQPage"
+    }
+  },
+  "integrations": [
+    {
+      "id": "search-console",
+      "name": "Google Search Console",
+      "purpose": "Site verification meta tag",
+      "status": "available"
+    },
+    {
+      "id": "webhooks",
+      "name": "Signed webhooks (Zapier, Make, own systems)",
+      "purpose": "Send every new lead to another tool",
+      "status": "available"
+    },
+    {
+      "id": "analytics",
+      "name": "Google Analytics 4, Tag Manager, Plausible",
+      "purpose": "Visits and conversions, after consent",
+      "status": "available"
+    },
+    {
+      "id": "google-business-profile",
+      "name": "Google Business Profile",
+      "purpose": "Reviews and map listing",
+      "status": "planned"
+    },
+    {
+      "id": "point-of-rental",
+      "name": "Point of Rental, Texada",
+      "purpose": "Live availability from the rental system",
+      "status": "planned"
+    }
+  ],
+  "demo": "demo/heavy-equipment.json"
+}

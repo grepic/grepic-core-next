@@ -1,0 +1,121 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "equipment-earthmover",
+  "version": "1.0.0",
+  "name": "Earthmover",
+  "description": "Machine yellow and black: a large phone number, one machine at full width and three clear next steps under it.",
+  "scope": "industry",
+  "industry": "heavy-equipment",
+  "homeLayout": "earthmover",
+  "picture": "equipment-excavation",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#ffffff",
+        "surface": "#f4f3ef",
+        "text": "#15140f",
+        "muted": "#57544a",
+        "primary": "#6b5200",
+        "onPrimary": "#ffffff",
+        "accent": "#ffc400",
+        "onAccent": "#111111",
+        "border": "#d7d6d2",
+        "deep": "#17150f",
+        "onDeep": "#ffffff",
+        "accentLight": "#ffc400"
+      },
+      "dark": {
+        "background": "#0a0907",
+        "surface": "#1b1a18",
+        "text": "#f3f4f6",
+        "muted": "#a8a9aa",
+        "primary": "#97864c",
+        "onPrimary": "#111111",
+        "accent": "#ffc400",
+        "onAccent": "#111111",
+        "border": "#3b3a38",
+        "deep": "#060504",
+        "onDeep": "#ffffff",
+        "card": "#1b1a18",
+        "accentLight": "#ffc400"
+      }
+    },
+    "font": {
+      "heading": "archivo",
+      "body": "inter",
+      "baseSize": 17,
+      "scale": 1.3,
+      "headingWeight": 900,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "uppercase",
+      "letterSpacing": -0.01,
+      "display": 1.25,
+      "stretch": 118
+    },
+    "space": {
+      "unit": 4,
+      "section": "regular",
+      "container": 1320,
+      "gutter": 18
+    },
+    "radius": {
+      "small": 0,
+      "medium": 0,
+      "large": 0,
+      "button": "square"
+    },
+    "border": {
+      "width": 2,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "filled",
+    "headerSurface": "light",
+    "footerSurface": "dark",
+    "heroOverlay": "scrim",
+    "imageShape": "square",
+    "sectionDivider": "none",
+    "accentBar": true,
+    "colorScheme": "light",
+    "sectionHead": "left",
+    "eyebrow": "square",
+    "texture": "stripes",
+    "buttonStyle": "notched"
+  },
+  "components": {
+    "site-header": "stacked-call",
+    "hero": "full-bleed",
+    "service-grid": "picture-tiles",
+    "project-portfolio": "mosaic",
+    "stats": "band",
+    "testimonials": "cards",
+    "cta": "band",
+    "content-section": "overlap",
+    "features": "icons",
+    "timeline": "steps",
+    "faq": "split",
+    "listing": "spec-cards",
+    "posts-list": "cards",
+    "team": "compact",
+    "service-areas": "panel",
+    "quote-form": "compact",
+    "contact-form": "split-with-info",
+    "certifications": "logos",
+    "site-footer": "big-cta",
+    "entry-header": "photo"
+  }
+}

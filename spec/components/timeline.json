@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/component.schema.json",
   "id": "timeline",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Timeline",
   "description": "Milestones or process steps in order.",
   "category": "content",
@@ -13,6 +13,10 @@
     {
       "id": "horizontal",
       "name": "Horizontal steps"
+    },
+    {
+      "id": "steps",
+      "name": "Numbered step cards"
     }
   ],
   "props": {
@@ -64,6 +68,11 @@
             }
           }
         }
+      },
+      "eyebrow": {
+        "type": "string",
+        "maxLength": 80,
+        "description": "Short line above the heading"
       }
     }
   },

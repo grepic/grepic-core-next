@@ -1,0 +1,1775 @@
+{
+  "$schema": "../schemas/industry-profile.schema.json",
+  "id": "logistics",
+  "version": "1.0.0",
+  "name": "Transportation & Logistics",
+  "status": "ready",
+  "description": "Carriers, freight brokers, warehouses and drayage companies. Speaks to shippers and drivers at once, converts with rate requests and driver applications.",
+  "subIndustries": [
+    {
+      "id": "trucking",
+      "name": "Trucking company",
+      "schemaOrg": "LocalBusiness",
+      "services": [
+        "Full truckload",
+        "Partial loads",
+        "Dedicated fleet"
+      ]
+    },
+    {
+      "id": "warehousing",
+      "name": "Warehousing and distribution",
+      "schemaOrg": "LocalBusiness",
+      "services": [
+        "Storage",
+        "Picking",
+        "Cross-dock"
+      ]
+    },
+    {
+      "id": "freight-broker",
+      "name": "Freight broker",
+      "schemaOrg": "LocalBusiness",
+      "services": [
+        "Brokerage",
+        "Expedited",
+        "Intermodal"
+      ]
+    },
+    {
+      "id": "moving",
+      "name": "Moving company",
+      "schemaOrg": "MovingCompany",
+      "services": [
+        "Home moves",
+        "Office moves",
+        "Storage"
+      ]
+    }
+  ],
+  "modules": {
+    "recommended": [
+      "services",
+      "projects",
+      "fleet",
+      "careers",
+      "job-applications",
+      "testimonials",
+      "team",
+      "certifications",
+      "faq",
+      "service-areas",
+      "leads",
+      "quote-requests",
+      "seo",
+      "local-seo",
+      "redirects",
+      "media-optimization",
+      "security"
+    ],
+    "optional": [
+      "documents",
+      "multilingual",
+      "analytics",
+      "external-api"
+    ]
+  },
+  "fields": {
+    "vehicle": [
+      {
+        "key": "trailer_length",
+        "label": "Length",
+        "type": "text"
+      },
+      {
+        "key": "payload",
+        "label": "Payload (lb)",
+        "type": "number"
+      },
+      {
+        "key": "temperature",
+        "label": "Temperature range",
+        "type": "text"
+      }
+    ],
+    "service": [
+      {
+        "key": "coverage",
+        "label": "Coverage",
+        "type": "text"
+      },
+      {
+        "key": "transit",
+        "label": "Typical transit time",
+        "type": "text"
+      }
+    ],
+    "project": [
+      {
+        "key": "lane",
+        "label": "Lane",
+        "type": "text"
+      },
+      {
+        "key": "commodity",
+        "label": "Freight",
+        "type": "text"
+      }
+    ],
+    "job": [
+      {
+        "key": "home_time",
+        "label": "Home time",
+        "type": "text"
+      },
+      {
+        "key": "license_class",
+        "label": "Licence class",
+        "type": "select",
+        "options": {
+          "A": "CDL A",
+          "B": "CDL B",
+          "none": "None needed"
+        }
+      }
+    ]
+  },
+  "designs": [
+    "logistics-interstate",
+    "logistics-nightfreight",
+    "logistics-dockline",
+    "logistics-harbor"
+  ],
+  "navigation": [
+    {
+      "label": "Services",
+      "page": "services"
+    },
+    {
+      "label": "Case studies",
+      "page": "projects"
+    },
+    {
+      "label": "Fleet",
+      "page": "fleet"
+    },
+    {
+      "label": "About",
+      "page": "about",
+      "children": [
+        {
+          "label": "Service areas",
+          "page": "service-areas"
+        },
+        {
+          "label": "FAQ",
+          "page": "faq"
+        },
+        {
+          "label": "News",
+          "page": "news"
+        },
+        {
+          "label": "Careers",
+          "page": "careers"
+        }
+      ]
+    },
+    {
+      "label": "Contact",
+      "page": "contact"
+    }
+  ],
+  "menus": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "description": "Main pages in one row, the rest under About.",
+      "items": [
+        {
+          "label": "Services",
+          "page": "services"
+        },
+        {
+          "label": "Case studies",
+          "page": "projects"
+        },
+        {
+          "label": "Fleet",
+          "page": "fleet"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "Service areas",
+              "page": "service-areas"
+            },
+            {
+              "label": "FAQ",
+              "page": "faq"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            },
+            {
+              "label": "Careers",
+              "page": "careers"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "mega",
+      "name": "Wide menu with services",
+      "description": "Services and areas open as a wide panel with live links to your content.",
+      "header": "mega",
+      "items": [
+        {
+          "label": "Services",
+          "page": "services",
+          "source": "services"
+        },
+        {
+          "label": "Case studies",
+          "page": "projects"
+        },
+        {
+          "label": "Fleet",
+          "page": "fleet"
+        },
+        {
+          "label": "Service areas",
+          "page": "service-areas",
+          "source": "service-areas"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "FAQ",
+              "page": "faq"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            },
+            {
+              "label": "Careers",
+              "page": "careers"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "short",
+      "name": "Short menu",
+      "description": "Four links for one-page and campaign sites.",
+      "items": [
+        {
+          "label": "Services",
+          "page": "services"
+        },
+        {
+          "label": "Case studies",
+          "page": "projects"
+        },
+        {
+          "label": "About",
+          "page": "about"
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    }
+  ],
+  "chrome": {
+    "topText": "Road, port and warehouse",
+    "ctaLabel": "Get a rate",
+    "ctaPage": "quote",
+    "secondaryLabel": "Careers",
+    "secondaryPage": "careers",
+    "footerHeading": "Where does it need to go?",
+    "footerText": "Trucks, trailers and warehouse space planned by one team."
+  },
+  "pages": [
+    {
+      "slug": "",
+      "title": "Home",
+      "layouts": [
+        {
+          "id": "interstate",
+          "name": "Interstate",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "National freight carrier",
+                "heading": "Your freight, coast to coast",
+                "text": "Truckload, partial loads and dedicated fleets with dispatchers who pick up the phone.",
+                "primary": {
+                  "label": "Get a rate",
+                  "url": "/quote/"
+                },
+                "actions": [
+                  {
+                    "label": "Ship with us",
+                    "text": "Request a rate",
+                    "icon": "box",
+                    "url": "/quote/"
+                  },
+                  {
+                    "label": "Drive for us",
+                    "text": "See open jobs",
+                    "icon": "truck",
+                    "url": "/careers/"
+                  },
+                  {
+                    "label": "Our services",
+                    "text": "Road, rail and storage",
+                    "icon": "route",
+                    "url": "/services/"
+                  }
+                ],
+                "stats": [
+                  {
+                    "value": "180",
+                    "label": "trucks"
+                  },
+                  {
+                    "value": "420",
+                    "label": "trailers"
+                  },
+                  {
+                    "value": "98%",
+                    "label": "on-time pick-ups"
+                  },
+                  {
+                    "value": "250,000 sq ft",
+                    "label": "of warehouse space"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "logistics-highway"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Services",
+                "heading": "One partner from dock to door",
+                "intro": "Trucks, trailers and warehouse space planned by one team.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "props": {
+                "eyebrow": "Choose your way",
+                "heading": "Are you shipping or driving?",
+                "background": "dark",
+                "items": [
+                  {
+                    "title": "Shippers",
+                    "text": "Rates, tracking and one contact.",
+                    "link": {
+                      "label": "Get a rate",
+                      "url": "/quote/"
+                    }
+                  },
+                  {
+                    "title": "Drivers",
+                    "text": "Steady lanes and home time.",
+                    "link": {
+                      "label": "See open jobs",
+                      "url": "/careers/"
+                    }
+                  },
+                  {
+                    "title": "Carriers",
+                    "text": "Join our partner network.",
+                    "link": {
+                      "label": "Work with us",
+                      "url": "/contact/"
+                    }
+                  }
+                ]
+              },
+              "media": {
+                "items": [
+                  "logistics-docks",
+                  "logistics-sunset",
+                  "logistics-aerial"
+                ]
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "About us",
+                "heading": "People who like a plan",
+                "text": "Tell shippers who runs dispatch, how old the trucks are and which lanes you know best.\n\nAdd a photo from your own yard. It says more than a stock truck.",
+                "points": [
+                  "Lanes you run every week",
+                  "Trailer types you own",
+                  "Hours when dispatch answers"
+                ],
+                "link": {
+                  "label": "About the company",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "logistics-warehouse"
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "eyebrow": "Fleet",
+                "heading": "Trailers for the load",
+                "background": "surface",
+                "contentType": "vehicle",
+                "perPage": 4,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "Full fleet",
+                  "url": "/fleet/"
+                }
+              }
+            },
+            {
+              "component": "stats",
+              "props": {
+                "heading": "The fleet in numbers",
+                "text": "Replace these sample figures with ones you can back up.",
+                "items": [
+                  {
+                    "value": "180",
+                    "label": "trucks"
+                  },
+                  {
+                    "value": "420",
+                    "label": "trailers"
+                  },
+                  {
+                    "value": "98%",
+                    "label": "on-time pick-ups"
+                  },
+                  {
+                    "value": "250,000 sq ft",
+                    "label": "of warehouse space"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "logistics-sunset"
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "eyebrow": "Shipping with us",
+                "heading": "From rate to signature",
+                "items": [
+                  {
+                    "title": "Send the lane",
+                    "text": "Pick-up, drop-off, weight and date."
+                  },
+                  {
+                    "title": "Get a rate",
+                    "text": "With the transit time and what is included."
+                  },
+                  {
+                    "title": "We pick up",
+                    "text": "You know the driver and the truck number."
+                  },
+                  {
+                    "title": "Proof of delivery",
+                    "text": "In your inbox the same day."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "service-areas",
+              "props": {
+                "eyebrow": "Coverage",
+                "heading": "Lanes and terminals",
+                "intro": "Ask about lanes that are not listed.",
+                "background": "surface",
+                "count": 12,
+                "link": {
+                  "label": "All service areas",
+                  "url": "/service-areas/"
+                }
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Next load",
+                "heading": "Where does it need to go?",
+                "text": "Send the lane and get a rate from a person who knows it.",
+                "primary": {
+                  "label": "Get a rate",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              },
+              "media": {
+                "image": "logistics-aerial"
+              }
+            }
+          ]
+        },
+        {
+          "id": "nightfreight",
+          "name": "Nightfreight",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Overnight and expedited freight",
+                "heading": "We drive while you sleep",
+                "text": "Loads picked up in the evening and at your dock by morning.",
+                "primary": {
+                  "label": "Book a load",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "How it works",
+                  "url": "/services/"
+                },
+                "stats": [
+                  {
+                    "value": "180",
+                    "label": "trucks"
+                  },
+                  {
+                    "value": "420",
+                    "label": "trailers"
+                  },
+                  {
+                    "value": "98%",
+                    "label": "on-time pick-ups"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "logistics-sunset"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Services",
+                "heading": "One partner from dock to door",
+                "intro": "Trucks, trailers and warehouse space planned by one team.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "About us",
+                "heading": "People who like a plan",
+                "text": "Tell shippers who runs dispatch, how old the trucks are and which lanes you know best.\n\nAdd a photo from your own yard. It says more than a stock truck.",
+                "background": "surface",
+                "points": [
+                  "Lanes you run every week",
+                  "Trailer types you own",
+                  "Hours when dispatch answers"
+                ],
+                "link": {
+                  "label": "About the company",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "logistics-docks-aerial"
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "eyebrow": "Fleet",
+                "heading": "Trailers for the load",
+                "contentType": "vehicle",
+                "perPage": 3,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "Full fleet",
+                  "url": "/fleet/"
+                }
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Shippers",
+                "heading": "What customers say",
+                "background": "surface",
+                "count": 1
+              }
+            },
+            {
+              "component": "features",
+              "props": {
+                "eyebrow": "Choose your way",
+                "heading": "Are you shipping or driving?",
+                "items": [
+                  {
+                    "title": "Shippers",
+                    "text": "Rates, tracking and one contact.",
+                    "link": {
+                      "label": "Get a rate",
+                      "url": "/quote/"
+                    }
+                  },
+                  {
+                    "title": "Drivers",
+                    "text": "Steady lanes and home time.",
+                    "link": {
+                      "label": "See open jobs",
+                      "url": "/careers/"
+                    }
+                  },
+                  {
+                    "title": "Carriers",
+                    "text": "Join our partner network.",
+                    "link": {
+                      "label": "Work with us",
+                      "url": "/contact/"
+                    }
+                  }
+                ]
+              },
+              "media": {
+                "items": [
+                  "logistics-docks",
+                  "logistics-sunset",
+                  "logistics-aerial"
+                ]
+              }
+            },
+            {
+              "component": "stats",
+              "props": {
+                "heading": "The fleet in numbers",
+                "text": "Replace these sample figures with ones you can back up.",
+                "background": "dark",
+                "items": [
+                  {
+                    "value": "180",
+                    "label": "trucks"
+                  },
+                  {
+                    "value": "420",
+                    "label": "trailers"
+                  },
+                  {
+                    "value": "98%",
+                    "label": "on-time pick-ups"
+                  },
+                  {
+                    "value": "250,000 sq ft",
+                    "label": "of warehouse space"
+                  }
+                ],
+                "sample": true
+              }
+            },
+            {
+              "component": "posts-list",
+              "props": {
+                "eyebrow": "News",
+                "heading": "From the road",
+                "count": 4,
+                "link": {
+                  "label": "All articles",
+                  "url": "/news/"
+                }
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Next load",
+                "heading": "Where does it need to go?",
+                "text": "Send the lane and get a rate from a person who knows it.",
+                "primary": {
+                  "label": "Get a rate",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              },
+              "media": {
+                "image": "logistics-highway"
+              }
+            }
+          ]
+        },
+        {
+          "id": "dockline",
+          "name": "Dockline",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Warehousing and distribution",
+                "heading": "In one door, out the other",
+                "text": "Storage, picking and cross-dock with trucks waiting outside.",
+                "primary": {
+                  "label": "Get a rate",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "See the warehouse",
+                  "url": "/services/"
+                },
+                "actions": [
+                  {
+                    "label": "Store pallets",
+                    "icon": "warehouse",
+                    "url": "/services/"
+                  },
+                  {
+                    "label": "Ship today",
+                    "icon": "truck",
+                    "url": "/quote/"
+                  },
+                  {
+                    "label": "Work with us",
+                    "icon": "users",
+                    "url": "/careers/"
+                  }
+                ],
+                "stats": [
+                  {
+                    "value": "180",
+                    "label": "trucks"
+                  },
+                  {
+                    "value": "420",
+                    "label": "trailers"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "logistics-docks",
+                "images": [
+                  "logistics-parcels"
+                ]
+              }
+            },
+            {
+              "component": "features",
+              "props": {
+                "eyebrow": "Choose your way",
+                "heading": "Are you shipping or driving?",
+                "items": [
+                  {
+                    "title": "Shippers",
+                    "text": "Rates, tracking and one contact.",
+                    "link": {
+                      "label": "Get a rate",
+                      "url": "/quote/"
+                    }
+                  },
+                  {
+                    "title": "Drivers",
+                    "text": "Steady lanes and home time.",
+                    "link": {
+                      "label": "See open jobs",
+                      "url": "/careers/"
+                    }
+                  },
+                  {
+                    "title": "Carriers",
+                    "text": "Join our partner network.",
+                    "link": {
+                      "label": "Work with us",
+                      "url": "/contact/"
+                    }
+                  }
+                ]
+              },
+              "media": {
+                "items": [
+                  "logistics-docks",
+                  "logistics-sunset",
+                  "logistics-aerial"
+                ]
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Services",
+                "heading": "One partner from dock to door",
+                "intro": "Trucks, trailers and warehouse space planned by one team.",
+                "background": "surface",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "variant": "split-list",
+              "props": {
+                "eyebrow": "Every load",
+                "heading": "The same four checks",
+                "items": [
+                  {
+                    "title": "Plan",
+                    "text": "We match the lane, the trailer and the appointment."
+                  },
+                  {
+                    "title": "Load",
+                    "text": "The driver checks count, seal and paperwork."
+                  },
+                  {
+                    "title": "Move",
+                    "text": "You get updates at the points you choose."
+                  },
+                  {
+                    "title": "Deliver",
+                    "text": "Signed proof of delivery the same day."
+                  }
+                ]
+              },
+              "media": {
+                "image": "logistics-warehouse"
+              }
+            },
+            {
+              "component": "stats",
+              "props": {
+                "heading": "The fleet in numbers",
+                "text": "Replace these sample figures with ones you can back up.",
+                "background": "primary",
+                "items": [
+                  {
+                    "value": "180",
+                    "label": "trucks"
+                  },
+                  {
+                    "value": "420",
+                    "label": "trailers"
+                  },
+                  {
+                    "value": "98%",
+                    "label": "on-time pick-ups"
+                  },
+                  {
+                    "value": "250,000 sq ft",
+                    "label": "of warehouse space"
+                  }
+                ],
+                "sample": true
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "eyebrow": "How we help",
+                "heading": "Lanes and programmes",
+                "count": 5,
+                "link": {
+                  "label": "All cases",
+                  "url": "/projects/"
+                }
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Shippers",
+                "heading": "What customers say",
+                "background": "surface",
+                "count": 3
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "Before your first load",
+                "count": 5
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Next load",
+                "heading": "Where does it need to go?",
+                "text": "Send the lane and get a rate from a person who knows it.",
+                "primary": {
+                  "label": "Get a rate",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "harbor",
+          "name": "Harbor",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Port and intermodal",
+                "heading": "From the crane to your dock, quietly",
+                "text": "Drayage, rail and storage planned around the ship, not around our day.",
+                "primary": {
+                  "label": "Plan a shipment",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "Our services",
+                  "url": "/services/"
+                },
+                "highlights": [
+                  "Drayage",
+                  "Transloading",
+                  "Storage",
+                  "Customs partners"
+                ]
+              },
+              "media": {
+                "image": "logistics-port"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Services",
+                "heading": "One partner from dock to door",
+                "intro": "Trucks, trailers and warehouse space planned by one team.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "stats",
+              "props": {
+                "heading": "The fleet in numbers",
+                "text": "Replace these sample figures with ones you can back up.",
+                "background": "dark",
+                "items": [
+                  {
+                    "value": "180",
+                    "label": "trucks"
+                  },
+                  {
+                    "value": "420",
+                    "label": "trailers"
+                  },
+                  {
+                    "value": "98%",
+                    "label": "on-time pick-ups"
+                  },
+                  {
+                    "value": "250,000 sq ft",
+                    "label": "of warehouse space"
+                  }
+                ],
+                "sample": true
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "About us",
+                "heading": "People who like a plan",
+                "text": "Tell shippers who runs dispatch, how old the trucks are and which lanes you know best.\n\nAdd a photo from your own yard. It says more than a stock truck.",
+                "points": [
+                  "Lanes you run every week",
+                  "Trailer types you own",
+                  "Hours when dispatch answers"
+                ],
+                "link": {
+                  "label": "About the company",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "logistics-docks-aerial"
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "eyebrow": "How we help",
+                "heading": "Lanes and programmes",
+                "background": "surface",
+                "count": 3,
+                "link": {
+                  "label": "All cases",
+                  "url": "/projects/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "variant": "split-list",
+              "props": {
+                "eyebrow": "Every load",
+                "heading": "The same four checks",
+                "items": [
+                  {
+                    "title": "Plan",
+                    "text": "We match the lane, the trailer and the appointment."
+                  },
+                  {
+                    "title": "Load",
+                    "text": "The driver checks count, seal and paperwork."
+                  },
+                  {
+                    "title": "Move",
+                    "text": "You get updates at the points you choose."
+                  },
+                  {
+                    "title": "Deliver",
+                    "text": "Signed proof of delivery the same day."
+                  }
+                ]
+              },
+              "media": {
+                "image": "logistics-aerial"
+              }
+            },
+            {
+              "component": "service-areas",
+              "props": {
+                "eyebrow": "Coverage",
+                "heading": "Lanes and terminals",
+                "intro": "Ask about lanes that are not listed.",
+                "background": "surface",
+                "count": 12,
+                "link": {
+                  "label": "All service areas",
+                  "url": "/service-areas/"
+                }
+              }
+            },
+            {
+              "component": "posts-list",
+              "props": {
+                "eyebrow": "News",
+                "heading": "From the road",
+                "count": 4,
+                "link": {
+                  "label": "All articles",
+                  "url": "/news/"
+                }
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Next load",
+                "heading": "Where does it need to go?",
+                "text": "Send the lane and get a rate from a person who knows it.",
+                "primary": {
+                  "label": "Get a rate",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "One partner from dock to door",
+        "description": "Trucks, trailers and warehouse space planned by one team."
+      }
+    },
+    {
+      "slug": "services",
+      "title": "Services",
+      "layouts": [
+        {
+          "id": "grid",
+          "name": "Services and process",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "One partner from dock to door",
+                "intro": "Trucks, trailers and warehouse space planned by one team.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "count": 24,
+                "showLink": true
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "heading": "From rate to signature",
+                "items": [
+                  {
+                    "title": "Send the lane",
+                    "text": "Pick-up, drop-off, weight and date."
+                  },
+                  {
+                    "title": "Get a rate",
+                    "text": "With the transit time and what is included."
+                  },
+                  {
+                    "title": "We pick up",
+                    "text": "You know the driver and the truck number."
+                  },
+                  {
+                    "title": "Proof of delivery",
+                    "text": "In your inbox the same day."
+                  }
+                ],
+                "background": "surface"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Where does it need to go?",
+                "primary": {
+                  "label": "Get a rate",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Transportation & Logistics services",
+        "description": "Trucks, trailers and warehouse space planned by one team."
+      }
+    },
+    {
+      "slug": "projects",
+      "title": "Case studies",
+      "layouts": [
+        {
+          "id": "portfolio",
+          "name": "Portfolio",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Lanes and programmes",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "count": 24
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Where does it need to go?",
+                "primary": {
+                  "label": "Get a rate",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Lanes and programmes",
+        "description": "Finished work with photos and details."
+      }
+    },
+    {
+      "slug": "fleet",
+      "title": "Fleet",
+      "layouts": [
+        {
+          "id": "catalogue",
+          "name": "Catalogue with search",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Trailers for the load",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "contentType": "vehicle",
+                "perPage": 12,
+                "showSearch": true,
+                "showFilter": true
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Where does it need to go?",
+                "primary": {
+                  "label": "Get a rate",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Trailers for the load",
+        "description": "Fleet with details, search and filters."
+      }
+    },
+    {
+      "slug": "about",
+      "title": "About",
+      "layouts": [
+        {
+          "id": "story",
+          "name": "Story and team",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "People who like a plan",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "content-section",
+              "variant": "image-right",
+              "props": {
+                "heading": "Our story",
+                "text": "Tell shippers who runs dispatch, how old the trucks are and which lanes you know best.\n\nAdd a photo from your own yard. It says more than a stock truck.",
+                "points": [
+                  "Lanes you run every week",
+                  "Trailer types you own",
+                  "Hours when dispatch answers"
+                ]
+              },
+              "media": {
+                "image": "logistics-parcels"
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "heading": "Freight without the phone tag",
+                "items": [
+                  {
+                    "icon": "route",
+                    "title": "Updates before you ask",
+                    "text": "You hear from us when something changes, not after."
+                  },
+                  {
+                    "icon": "phone",
+                    "title": "A dispatcher with a name",
+                    "text": "The same person plans your lanes every week."
+                  },
+                  {
+                    "icon": "shield",
+                    "title": "Cargo looked after",
+                    "text": "Say what cover you carry and show the certificate."
+                  },
+                  {
+                    "icon": "doc",
+                    "title": "Clean paperwork",
+                    "text": "Proof of delivery on the same day."
+                  }
+                ],
+                "background": "surface"
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "heading": "From rate to signature",
+                "items": [
+                  {
+                    "title": "Send the lane",
+                    "text": "Pick-up, drop-off, weight and date."
+                  },
+                  {
+                    "title": "Get a rate",
+                    "text": "With the transit time and what is included."
+                  },
+                  {
+                    "title": "We pick up",
+                    "text": "You know the driver and the truck number."
+                  },
+                  {
+                    "title": "Proof of delivery",
+                    "text": "In your inbox the same day."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "team",
+              "props": {
+                "heading": "The team",
+                "background": "surface"
+              }
+            },
+            {
+              "component": "certifications",
+              "variant": "list",
+              "props": {
+                "heading": "Authority and insurance"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Where does it need to go?",
+                "primary": {
+                  "label": "Get a rate",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "About us",
+        "description": "Who we are and how we work."
+      }
+    },
+    {
+      "slug": "service-areas",
+      "title": "Service areas",
+      "layouts": [
+        {
+          "id": "list",
+          "name": "List and map",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Lanes and terminals",
+                "intro": "Ask about lanes that are not listed.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "service-areas",
+              "variant": "columns",
+              "props": {
+                "count": 60
+              }
+            },
+            {
+              "component": "map",
+              "variant": "card"
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Service areas",
+        "description": "Cities and counties we serve."
+      }
+    },
+    {
+      "slug": "faq",
+      "title": "FAQ",
+      "layouts": [
+        {
+          "id": "accordion",
+          "name": "Accordion",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Before your first load",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "faq",
+              "variant": "accordion",
+              "props": {
+                "count": 30
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Still have a question?",
+                "primary": {
+                  "label": "Contact us",
+                  "url": "/contact/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Questions and answers",
+        "description": "Answers to common questions."
+      }
+    },
+    {
+      "slug": "news",
+      "title": "News",
+      "layouts": [
+        {
+          "id": "cards",
+          "name": "Cards",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "From the road",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "posts-list",
+              "variant": "cards",
+              "props": {
+                "count": 12
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "News and tips",
+        "description": "Articles and company news."
+      }
+    },
+    {
+      "slug": "careers",
+      "title": "Careers",
+      "layouts": [
+        {
+          "id": "jobs",
+          "name": "Open jobs",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Drive or work with us",
+                "intro": "Steady lanes, planned home time and people who answer.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "listing",
+              "variant": "rows",
+              "props": {
+                "contentType": "job",
+                "perPage": 20,
+                "showSearch": false,
+                "showFilter": false
+              }
+            },
+            {
+              "component": "features",
+              "variant": "split-list",
+              "props": {
+                "heading": "What a week looks like",
+                "items": [
+                  {
+                    "title": "Plan",
+                    "text": "We match the lane, the trailer and the appointment."
+                  },
+                  {
+                    "title": "Load",
+                    "text": "The driver checks count, seal and paperwork."
+                  },
+                  {
+                    "title": "Move",
+                    "text": "You get updates at the points you choose."
+                  },
+                  {
+                    "title": "Deliver",
+                    "text": "Signed proof of delivery the same day."
+                  }
+                ],
+                "background": "surface"
+              },
+              "media": {
+                "image": "logistics-sunset"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Nothing that fits today?",
+                "primary": {
+                  "label": "Write to us",
+                  "url": "/contact/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Jobs",
+        "description": "Open jobs for drivers and warehouse staff."
+      }
+    },
+    {
+      "slug": "contact",
+      "title": "Contact",
+      "layouts": [
+        {
+          "id": "split",
+          "name": "Form and details",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "split-with-info"
+            },
+            {
+              "component": "map",
+              "variant": "card"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "name": "Form, details and map",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "stacked"
+            },
+            {
+              "component": "business-info",
+              "variant": "card"
+            },
+            {
+              "component": "map",
+              "variant": "embed"
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Contact",
+        "description": "Phone, email, address and a contact form."
+      }
+    },
+    {
+      "slug": "quote",
+      "title": "Get a rate",
+      "layouts": [
+        {
+          "id": "form",
+          "name": "Form",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Get a rate",
+                "intro": "Send the lane and get a rate from a person who knows it.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "quote-form"
+            },
+            {
+              "component": "testimonials",
+              "variant": "cards",
+              "props": {
+                "count": 3,
+                "background": "surface"
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Get a rate",
+        "description": "Send the lane and get a rate from a person who knows it."
+      }
+    }
+  ],
+  "conversionGoals": [
+    {
+      "id": "quote",
+      "label": "Get a rate",
+      "primary": true,
+      "component": "quote-form"
+    },
+    {
+      "id": "call",
+      "label": "Phone call",
+      "component": "cta"
+    },
+    {
+      "id": "contact",
+      "label": "Contact form",
+      "component": "contact-form"
+    },
+    {
+      "id": "application",
+      "label": "Job application",
+      "component": "listing"
+    }
+  ],
+  "seo": {
+    "titlePattern": "{title} | {site}",
+    "keywords": [
+      "freight carrier",
+      "warehousing {city}",
+      "truckload shipping",
+      "truck driver jobs {city}"
+    ],
+    "localLandingPages": true,
+    "urlStructure": {
+      "service": "/services/{slug}/",
+      "project": "/projects/{slug}/",
+      "service_area": "/service-areas/{slug}/",
+      "vehicle": "/fleet/{slug}/"
+    }
+  },
+  "structuredData": {
+    "organization": "LocalBusiness",
+    "contentTypes": {
+      "service": "Service",
+      "project": "CreativeWork",
+      "testimonial": "Review",
+      "faq": "FAQPage",
+      "job": "JobPosting"
+    }
+  },
+  "integrations": [
+    {
+      "id": "search-console",
+      "name": "Google Search Console",
+      "purpose": "Site verification meta tag",
+      "status": "available"
+    },
+    {
+      "id": "webhooks",
+      "name": "Signed webhooks (Zapier, Make, own systems)",
+      "purpose": "Send every new lead to another tool",
+      "status": "available"
+    },
+    {
+      "id": "analytics",
+      "name": "Google Analytics 4, Tag Manager, Plausible",
+      "purpose": "Visits and conversions, after consent",
+      "status": "available"
+    },
+    {
+      "id": "google-business-profile",
+      "name": "Google Business Profile",
+      "purpose": "Reviews and map listing",
+      "status": "planned"
+    },
+    {
+      "id": "tms",
+      "name": "TMS hand-off (McLeod, Turvo)",
+      "purpose": "Send rate requests to the transport system",
+      "status": "planned"
+    },
+    {
+      "id": "load-tracking",
+      "name": "Load tracking (project44, FourKites)",
+      "purpose": "Track a load by number",
+      "status": "planned"
+    }
+  ],
+  "demo": "demo/logistics.json"
+}
