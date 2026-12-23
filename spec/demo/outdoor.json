@@ -399,6 +399,36 @@
       "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
       "excerpt": "A sample article that shows the layout. Replace it with your own.",
       "media": "outdoor-camp"
+    },
+    {
+      "type": "booking_type",
+      "title": "Morning paddle with a guide",
+      "excerpt": "Three hours on calm water. Boats, vests and a snack are ready for you.",
+      "fields": {
+        "duration": "180",
+        "counts": "people",
+        "capacity": "12",
+        "max_people": "8",
+        "hours": "We-Su 08:00-11:00",
+        "calendar": "Lake",
+        "instructions": "Wear shoes that can get wet and bring a hat."
+      },
+      "order": 1
+    },
+    {
+      "type": "booking_type",
+      "title": "Sunset hike",
+      "excerpt": "Four easy miles to the ridge and back by headlamp.",
+      "fields": {
+        "duration": "150",
+        "counts": "people",
+        "capacity": "14",
+        "max_people": "8",
+        "hours": "Th-Sa 17:00-19:30",
+        "calendar": "Trail",
+        "instructions": "Bring water, a jacket and closed shoes."
+      },
+      "order": 2
     }
   ]
 }

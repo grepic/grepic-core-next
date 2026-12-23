@@ -73,7 +73,8 @@
       "certifications",
       "multilingual",
       "analytics",
-      "external-api"
+      "external-api",
+      "booking"
     ]
   },
   "fields": {
@@ -1574,6 +1575,44 @@
         "title": "Report an issue",
         "description": "For danger to life call 911. For everything else, use the form or the phone."
       }
+    },
+    {
+      "slug": "book",
+      "title": "Book a desk appointment",
+      "module": "booking",
+      "instead": "quote",
+      "seo": {
+        "title": "Book a desk appointment",
+        "description": "Pick the office and a free time. You get a confirmation by email."
+      },
+      "layouts": [
+        {
+          "id": "booking",
+          "name": "Booking",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Skip the line",
+                "intro": "Pick the office and a free time. You get a confirmation by email.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "booking-form"
+            },
+            {
+              "component": "faq",
+              "props": {
+                "heading": "Good to know before you come",
+                "count": 4,
+                "background": "surface"
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "conversionGoals": [
@@ -1662,5 +1701,8 @@
       "status": "planned"
     }
   ],
-  "demo": "demo/municipal.json"
+  "demo": "demo/municipal.json",
+  "booking": {
+    "messageLabel": "What is it about?"
+  }
 }

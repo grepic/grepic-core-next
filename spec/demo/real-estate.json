@@ -539,6 +539,38 @@
       "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
       "excerpt": "A sample article that shows the layout. Replace it with your own.",
       "media": "realestate-keys"
+    },
+    {
+      "type": "booking_type",
+      "title": "Home viewing",
+      "excerpt": "An agent meets you at the home and answers your questions.",
+      "fields": {
+        "duration": "45",
+        "place": "agreed",
+        "buffer": "30",
+        "instructions": "We send the exact meeting point before the viewing."
+      },
+      "order": 1
+    },
+    {
+      "type": "booking_type",
+      "title": "Meeting about selling",
+      "excerpt": "What your home could sell for and what to do first.",
+      "fields": {
+        "duration": "60"
+      },
+      "order": 2
+    },
+    {
+      "type": "booking_type",
+      "title": "Call with an agent",
+      "excerpt": "Fifteen minutes to see if we are a good match.",
+      "fields": {
+        "duration": "15",
+        "step": "30",
+        "place": "phone"
+      },
+      "order": 3
     }
   ]
 }

@@ -64,7 +64,8 @@
       "media-optimization",
       "security",
       "search",
-      "accessibility-tools"
+      "accessibility-tools",
+      "booking"
     ],
     "optional": [
       "documents",
@@ -250,8 +251,8 @@
   ],
   "chrome": {
     "topText": "Trips, rental and places to sleep",
-    "ctaLabel": "Plan a trip",
-    "ctaPage": "quote",
+    "ctaLabel": "Book a trip",
+    "ctaPage": "book",
     "secondaryLabel": "Contact",
     "secondaryPage": "contact",
     "footerHeading": "Leave the phone, take a paddle",
@@ -298,7 +299,7 @@
                 "text": "Tent sites, cabins and guides at the edge of the mountains.",
                 "primary": {
                   "label": "Plan a trip",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "secondary": {
                   "label": "Where to stay",
@@ -435,7 +436,7 @@
                 "text": "Send a date and the number of people. We answer with a plan.",
                 "primary": {
                   "label": "Plan a trip",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "showPhone": true
               },
@@ -604,7 +605,7 @@
                 "text": "Send a date and the number of people. We answer with a plan.",
                 "primary": {
                   "label": "Plan a trip",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "showPhone": true
               }
@@ -793,7 +794,7 @@
                 "text": "Send a date and the number of people. We answer with a plan.",
                 "primary": {
                   "label": "Plan a trip",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "showPhone": true
               },
@@ -972,7 +973,7 @@
                 "text": "Send a date and the number of people. We answer with a plan.",
                 "primary": {
                   "label": "Plan a trip",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "showPhone": true
               }
@@ -1041,7 +1042,7 @@
                 "heading": "Leave the phone, take a paddle",
                 "primary": {
                   "label": "Plan a trip",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "showPhone": true
               }
@@ -1086,7 +1087,7 @@
                 "heading": "Leave the phone, take a paddle",
                 "primary": {
                   "label": "Plan a trip",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "showPhone": true
               }
@@ -1128,7 +1129,7 @@
                 "heading": "Leave the phone, take a paddle",
                 "primary": {
                   "label": "Plan a trip",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "showPhone": true
               }
@@ -1247,7 +1248,7 @@
                 "heading": "Leave the phone, take a paddle",
                 "primary": {
                   "label": "Plan a trip",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "showPhone": true
               }
@@ -1428,13 +1429,56 @@
         "title": "Plan a trip",
         "description": "Send a date and the number of people. We answer with a plan."
       }
+    },
+    {
+      "slug": "book",
+      "title": "Book a trip",
+      "module": "booking",
+      "instead": "quote",
+      "seo": {
+        "title": "Book a trip",
+        "description": "Choose the trip, the number of people and a date with free places."
+      },
+      "layouts": [
+        {
+          "id": "booking",
+          "name": "Booking",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Save your place",
+                "intro": "Choose the trip, the number of people and a date with free places.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "booking-form"
+            },
+            {
+              "component": "faq",
+              "props": {
+                "heading": "Good to know before you come",
+                "count": 4,
+                "background": "surface"
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "conversionGoals": [
     {
+      "id": "booking",
+      "label": "Book a trip",
+      "primary": true,
+      "component": "booking-form"
+    },
+    {
       "id": "quote",
       "label": "Plan a trip",
-      "primary": true,
       "component": "quote-form"
     },
     {
@@ -1510,5 +1554,9 @@
       "status": "planned"
     }
   ],
-  "demo": "demo/outdoor.json"
+  "demo": "demo/outdoor.json",
+  "booking": {
+    "submitLabel": "Save my place",
+    "messageLabel": "Children in the group? Anything we should prepare?"
+  }
 }

@@ -73,7 +73,8 @@
       "multilingual",
       "analytics",
       "external-api",
-      "job-applications"
+      "job-applications",
+      "booking"
     ]
   },
   "fields": {
@@ -1415,6 +1416,44 @@
         "title": "Get a quote",
         "description": "Two minutes for the form, a price the same day if you promise that."
       }
+    },
+    {
+      "slug": "book",
+      "title": "Book a visit",
+      "module": "booking",
+      "instead": "quote",
+      "seo": {
+        "title": "Book a visit",
+        "description": "Pick a free time and tell us where to come."
+      },
+      "layouts": [
+        {
+          "id": "booking",
+          "name": "Booking",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "We come and take a look",
+                "intro": "Pick a free time and tell us where to come.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "booking-form"
+            },
+            {
+              "component": "faq",
+              "props": {
+                "heading": "Good to know before you come",
+                "count": 4,
+                "background": "surface"
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "conversionGoals": [
@@ -1497,5 +1536,8 @@
       "status": "planned"
     }
   ],
-  "demo": "demo/cleaning.json"
+  "demo": "demo/cleaning.json",
+  "booking": {
+    "messageLabel": "Rooms, pets, how to get in"
+  }
 }

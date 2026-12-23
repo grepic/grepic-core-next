@@ -506,6 +506,32 @@
       "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
       "excerpt": "A sample article that shows the layout. Replace it with your own.",
       "media": "nonprofit-supplies"
+    },
+    {
+      "type": "booking_type",
+      "title": "Evening for new volunteers",
+      "excerpt": "An hour to meet the team and pick your first shift.",
+      "fields": {
+        "duration": "60",
+        "counts": "people",
+        "capacity": "15",
+        "max_people": "4",
+        "hours": "Tu 18:00-19:00",
+        "calendar": "Volunteers"
+      },
+      "order": 1
+    },
+    {
+      "type": "booking_type",
+      "title": "Bring food or supplies",
+      "excerpt": "We meet you at the back door and help you unload.",
+      "fields": {
+        "duration": "15",
+        "capacity": "2",
+        "hours": "Mo-Fr 09:00-12:00",
+        "calendar": "Warehouse"
+      },
+      "order": 2
     }
   ]
 }

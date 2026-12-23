@@ -73,7 +73,8 @@
       "media-optimization",
       "security",
       "search",
-      "accessibility-tools"
+      "accessibility-tools",
+      "booking"
     ],
     "optional": [
       "certifications",
@@ -245,7 +246,7 @@
   "chrome": {
     "topText": "Open for lunch and dinner",
     "ctaLabel": "Book a table",
-    "ctaPage": "quote",
+    "ctaPage": "book",
     "secondaryLabel": "Contact",
     "secondaryPage": "contact",
     "footerHeading": "There is a table waiting",
@@ -273,7 +274,7 @@
       "Day and guests",
       "About you"
     ],
-    "heading": "Book a table"
+    "heading": "Groups and events"
   },
   "pages": [
     {
@@ -292,7 +293,7 @@
                 "text": "Pasta rolled this morning and a wine list you can actually read.",
                 "primary": {
                   "label": "Book a table",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "secondary": {
                   "label": "See the menu",
@@ -445,7 +446,7 @@
                 "text": "Send us the day and the number of guests. We confirm every booking ourselves.",
                 "primary": {
                   "label": "Book a table",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "showPhone": true
               },
@@ -467,7 +468,7 @@
                 "text": "An open oven, a short menu and a long bar.",
                 "primary": {
                   "label": "Book a table",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "secondary": {
                   "label": "Menu",
@@ -591,7 +592,7 @@
                 "text": "Send us the day and the number of guests. We confirm every booking ourselves.",
                 "primary": {
                   "label": "Book a table",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "showPhone": true
               },
@@ -770,7 +771,7 @@
                 "text": "Send us the day and the number of guests. We confirm every booking ourselves.",
                 "primary": {
                   "label": "Book a table",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "showPhone": true
               }
@@ -927,7 +928,7 @@
                 "text": "Send us the day and the number of guests. We confirm every booking ourselves.",
                 "primary": {
                   "label": "Book a table",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "showPhone": true
               }
@@ -982,7 +983,7 @@
                 "heading": "There is a table waiting",
                 "primary": {
                   "label": "Book a table",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "showPhone": true
               }
@@ -1050,7 +1051,7 @@
                 "heading": "There is a table waiting",
                 "primary": {
                   "label": "Book a table",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "showPhone": true
               }
@@ -1093,7 +1094,7 @@
                 "heading": "There is a table waiting",
                 "primary": {
                   "label": "Book a table",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "showPhone": true
               }
@@ -1205,7 +1206,7 @@
                 "heading": "There is a table waiting",
                 "primary": {
                   "label": "Book a table",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "showPhone": true
               }
@@ -1352,7 +1353,7 @@
     },
     {
       "slug": "quote",
-      "title": "Book a table",
+      "title": "Groups and events",
       "layouts": [
         {
           "id": "form",
@@ -1362,7 +1363,7 @@
               "component": "hero",
               "variant": "minimal",
               "props": {
-                "heading": "Ask for a table",
+                "heading": "Ask for a table or the whole evening",
                 "intro": "Send us the day and the number of guests. We confirm every booking ourselves.",
                 "background": "dark"
               }
@@ -1383,16 +1384,51 @@
       ],
       "required": true,
       "seo": {
-        "title": "Book a table",
+        "title": "Groups and events",
         "description": "Send us the day and the number of guests. We confirm every booking ourselves."
       }
+    },
+    {
+      "slug": "book",
+      "title": "Book a table",
+      "module": "booking",
+      "instead": "quote",
+      "seo": {
+        "title": "Book a table",
+        "description": "Choose how many you are and when you would like to come."
+      },
+      "layouts": [
+        {
+          "id": "booking",
+          "name": "Booking",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "A table for you",
+                "intro": "Choose how many you are and when you would like to come.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "booking-form"
+            }
+          ]
+        }
+      ]
     }
   ],
   "conversionGoals": [
     {
-      "id": "quote",
+      "id": "booking",
       "label": "Book a table",
       "primary": true,
+      "component": "booking-form"
+    },
+    {
+      "id": "quote",
+      "label": "Book a table",
       "component": "quote-form"
     },
     {
@@ -1468,5 +1504,9 @@
       "status": "planned"
     }
   ],
-  "demo": "demo/restaurants.json"
+  "demo": "demo/restaurants.json",
+  "booking": {
+    "submitLabel": "Book the table",
+    "messageLabel": "Allergies, a high chair or a special day?"
+  }
 }

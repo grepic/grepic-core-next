@@ -455,6 +455,43 @@
       "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
       "excerpt": "A sample article that shows the layout. Replace it with your own.",
       "media": "trades-copper"
+    },
+    {
+      "type": "booking_type",
+      "title": "Repair visit",
+      "excerpt": "A technician finds the fault and tells you the price before starting.",
+      "fields": {
+        "duration": "90",
+        "place": "customer",
+        "buffer": "30",
+        "capacity": "2",
+        "instructions": "Please make sure we can reach the equipment and that an adult is at home."
+      },
+      "order": 1
+    },
+    {
+      "type": "booking_type",
+      "title": "Yearly tune-up",
+      "excerpt": "Cleaning, measuring and a written report.",
+      "fields": {
+        "duration": "60",
+        "place": "customer",
+        "buffer": "30",
+        "capacity": "2"
+      },
+      "order": 2
+    },
+    {
+      "type": "booking_type",
+      "title": "Visit before an estimate",
+      "excerpt": "We measure, listen and send the numbers in writing.",
+      "fields": {
+        "duration": "60",
+        "place": "customer",
+        "buffer": "30",
+        "capacity": "2"
+      },
+      "order": 3
     }
   ]
 }

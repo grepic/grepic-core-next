@@ -455,6 +455,38 @@
       "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
       "excerpt": "A sample article that shows the layout. Replace it with your own.",
       "media": "automotive-detail"
+    },
+    {
+      "type": "booking_type",
+      "title": "Oil change and quick check",
+      "excerpt": "Oil, filter, fluids and tire pressure.",
+      "fields": {
+        "duration": "45",
+        "capacity": "2",
+        "instructions": "Please remove the car seat and valuables. You can wait here or leave the key at the desk."
+      },
+      "order": 1
+    },
+    {
+      "type": "booking_type",
+      "title": "Brake inspection",
+      "excerpt": "We measure pads and discs and show you the result.",
+      "fields": {
+        "duration": "30",
+        "capacity": "2"
+      },
+      "order": 2
+    },
+    {
+      "type": "booking_type",
+      "title": "Collision estimate",
+      "excerpt": "We look at the damage together and write the estimate.",
+      "fields": {
+        "duration": "30",
+        "capacity": "2",
+        "instructions": "Bring the insurance claim number if you have one."
+      },
+      "order": 3
     }
   ]
 }

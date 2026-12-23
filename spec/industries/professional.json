@@ -64,7 +64,8 @@
       "media-optimization",
       "security",
       "search",
-      "accessibility-tools"
+      "accessibility-tools",
+      "booking"
     ],
     "optional": [
       "careers",
@@ -252,7 +253,7 @@
   "chrome": {
     "topText": "Law, tax and consulting",
     "ctaLabel": "Book a consultation",
-    "ctaPage": "quote",
+    "ctaPage": "book",
     "secondaryLabel": "Contact",
     "secondaryPage": "contact",
     "footerHeading": "Fifteen minutes can save a year",
@@ -283,7 +284,7 @@
       "Timing",
       "About you"
     ],
-    "heading": "Book a consultation"
+    "heading": "Write to us"
   },
   "pages": [
     {
@@ -302,7 +303,7 @@
                 "text": "A firm for companies and families who want straight answers.",
                 "primary": {
                   "label": "Book a consultation",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "secondary": {
                   "label": "Practice areas",
@@ -407,7 +408,7 @@
                 "text": "The first call is there to find out if we can help. Say here if it is free.",
                 "primary": {
                   "label": "Book a consultation",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "showPhone": true
               },
@@ -429,7 +430,7 @@
                 "text": "Monthly numbers you understand and returns filed on time.",
                 "primary": {
                   "label": "Talk to an accountant",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "secondary": {
                   "label": "Services",
@@ -582,7 +583,7 @@
                 "text": "The first call is there to find out if we can help. Say here if it is free.",
                 "primary": {
                   "label": "Book a consultation",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "showPhone": true
               }
@@ -735,7 +736,7 @@
                 "text": "The first call is there to find out if we can help. Say here if it is free.",
                 "primary": {
                   "label": "Book a consultation",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "showPhone": true
               }
@@ -941,7 +942,7 @@
                 "text": "The first call is there to find out if we can help. Say here if it is free.",
                 "primary": {
                   "label": "Book a consultation",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "showPhone": true
               }
@@ -1010,7 +1011,7 @@
                 "heading": "Fifteen minutes can save a year",
                 "primary": {
                   "label": "Book a consultation",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "showPhone": true
               }
@@ -1052,7 +1053,7 @@
                 "heading": "Fifteen minutes can save a year",
                 "primary": {
                   "label": "Book a consultation",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "showPhone": true
               }
@@ -1205,7 +1206,7 @@
                 "heading": "Fifteen minutes can save a year",
                 "primary": {
                   "label": "Book a consultation",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "showPhone": true
               }
@@ -1352,7 +1353,7 @@
     },
     {
       "slug": "quote",
-      "title": "Book a consultation",
+      "title": "Write to us",
       "layouts": [
         {
           "id": "form",
@@ -1383,16 +1384,59 @@
       ],
       "required": true,
       "seo": {
-        "title": "Book a consultation",
+        "title": "Write to us",
         "description": "The first call is there to find out if we can help. Say here if it is free."
       }
+    },
+    {
+      "slug": "book",
+      "title": "Book a consultation",
+      "module": "booking",
+      "instead": "quote",
+      "seo": {
+        "title": "Book a consultation",
+        "description": "Choose how you would like to meet and pick a free time."
+      },
+      "layouts": [
+        {
+          "id": "booking",
+          "name": "Booking",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Find a time to talk",
+                "intro": "Choose how you would like to meet and pick a free time.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "booking-form"
+            },
+            {
+              "component": "faq",
+              "props": {
+                "heading": "Good to know before you come",
+                "count": 4,
+                "background": "surface"
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "conversionGoals": [
     {
-      "id": "quote",
+      "id": "booking",
       "label": "Book a consultation",
       "primary": true,
+      "component": "booking-form"
+    },
+    {
+      "id": "quote",
+      "label": "Book a consultation",
       "component": "quote-form"
     },
     {
@@ -1467,5 +1511,9 @@
       "status": "planned"
     }
   ],
-  "demo": "demo/professional.json"
+  "demo": "demo/professional.json",
+  "booking": {
+    "messageLabel": "The topic in one line, without confidential details",
+    "note": "Please leave out confidential details until we have spoken. Writing to us does not make you a client yet."
+  }
 }

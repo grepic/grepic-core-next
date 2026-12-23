@@ -74,7 +74,8 @@
       "service-areas",
       "multilingual",
       "analytics",
-      "external-api"
+      "external-api",
+      "booking"
     ]
   },
   "fields": {
@@ -1585,6 +1586,44 @@
         "title": "Request information",
         "description": "Tell us what interests you. An adviser will write back."
       }
+    },
+    {
+      "slug": "book",
+      "title": "Book a campus visit",
+      "module": "booking",
+      "instead": "quote",
+      "seo": {
+        "title": "Book a campus visit",
+        "description": "Choose a tour or a talk with an adviser and pick a free time."
+      },
+      "layouts": [
+        {
+          "id": "booking",
+          "name": "Booking",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Come and see for yourself",
+                "intro": "Choose a tour or a talk with an adviser and pick a free time.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "booking-form"
+            },
+            {
+              "component": "faq",
+              "props": {
+                "heading": "Good to know before you come",
+                "count": 4,
+                "background": "surface"
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "conversionGoals": [
@@ -1673,5 +1712,9 @@
       "status": "planned"
     }
   ],
-  "demo": "demo/education.json"
+  "demo": "demo/education.json",
+  "booking": {
+    "messageLabel": "Which program interests you?",
+    "note": "Under 18? Please ask a parent or guardian to send this form."
+  }
 }

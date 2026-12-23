@@ -115,6 +115,7 @@
     "contact-form": "split-with-info",
     "certifications": "list",
     "site-footer": "directory",
-    "entry-header": "plain"
+    "entry-header": "plain",
+    "booking-form": "days"
   }
 }

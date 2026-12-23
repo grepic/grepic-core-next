@@ -74,7 +74,8 @@
       "analytics",
       "external-api",
       "job-applications",
-      "projects"
+      "projects",
+      "booking"
     ]
   },
   "fields": {
@@ -1415,6 +1416,44 @@
         "title": "Ask about a product",
         "description": "Tell us what you need. We answer the same day the store is open."
       }
+    },
+    {
+      "slug": "book",
+      "title": "Book a visit",
+      "module": "booking",
+      "instead": "quote",
+      "seo": {
+        "title": "Book a visit",
+        "description": "Pick a quiet time to look around, or when to collect your order."
+      },
+      "layouts": [
+        {
+          "id": "booking",
+          "name": "Booking",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "The store for you",
+                "intro": "Pick a quiet time to look around, or when to collect your order.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "booking-form"
+            },
+            {
+              "component": "faq",
+              "props": {
+                "heading": "Good to know before you come",
+                "count": 4,
+                "background": "surface"
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "conversionGoals": [
@@ -1497,5 +1536,8 @@
       "status": "planned"
     }
   ],
-  "demo": "demo/retail.json"
+  "demo": "demo/retail.json",
+  "booking": {
+    "messageLabel": "Order number or what you are looking for"
+  }
 }

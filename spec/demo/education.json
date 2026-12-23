@@ -447,6 +447,30 @@
       "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
       "excerpt": "A sample article that shows the layout. Replace it with your own.",
       "media": "municipal-library"
+    },
+    {
+      "type": "booking_type",
+      "title": "Campus tour",
+      "excerpt": "An hour with a student who knows every shortcut.",
+      "fields": {
+        "duration": "60",
+        "counts": "people",
+        "capacity": "20",
+        "max_people": "5",
+        "hours": "Mo-Fr 10:00-11:00, 14:00-15:00",
+        "calendar": "Tours"
+      },
+      "order": 1
+    },
+    {
+      "type": "booking_type",
+      "title": "Talk with an adviser",
+      "excerpt": "Programs, costs and dates by video.",
+      "fields": {
+        "duration": "30",
+        "place": "video"
+      },
+      "order": 2
     }
   ]
 }

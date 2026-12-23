@@ -455,6 +455,29 @@
       "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
       "excerpt": "A sample article that shows the layout. Replace it with your own.",
       "media": "cleaning-supplies"
+    },
+    {
+      "type": "booking_type",
+      "title": "Walk-through before a quote",
+      "excerpt": "We see the rooms and send a fixed price in writing.",
+      "fields": {
+        "duration": "30",
+        "place": "customer",
+        "buffer": "30"
+      },
+      "order": 1
+    },
+    {
+      "type": "booking_type",
+      "title": "Home cleaning",
+      "excerpt": "Two people for two hours.",
+      "fields": {
+        "duration": "120",
+        "place": "customer",
+        "buffer": "30",
+        "capacity": "2"
+      },
+      "order": 2
     }
   ]
 }

@@ -57,7 +57,8 @@
       "media-optimization",
       "security",
       "search",
-      "accessibility-tools"
+      "accessibility-tools",
+      "booking"
     ],
     "optional": [
       "careers",
@@ -234,8 +235,8 @@
     "topText": "Heating, cooling, plumbing and electrical",
     "ctaLabel": "Request service",
     "ctaPage": "quote",
-    "secondaryLabel": "Contact",
-    "secondaryPage": "contact",
+    "secondaryLabel": "Book a visit",
+    "secondaryPage": "book",
     "footerHeading": "Talk to a person, not a menu",
     "footerText": "Heating, cooling, plumbing and electrical work by one local team."
   },
@@ -1501,6 +1502,44 @@
         "title": "Request a visit",
         "description": "Call us or send a request and we will confirm a time."
       }
+    },
+    {
+      "slug": "book",
+      "title": "Book a visit",
+      "module": "booking",
+      "instead": "quote",
+      "seo": {
+        "title": "Book a visit",
+        "description": "Pick a free time and tell us where. For an emergency please call instead."
+      },
+      "layouts": [
+        {
+          "id": "booking",
+          "name": "Booking",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Choose when we come",
+                "intro": "Pick a free time and tell us where. For an emergency please call instead.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "booking-form"
+            },
+            {
+              "component": "faq",
+              "props": {
+                "heading": "Good to know before you come",
+                "count": 4,
+                "background": "surface"
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "conversionGoals": [
@@ -1577,5 +1616,8 @@
       "status": "planned"
     }
   ],
-  "demo": "demo/trades.json"
+  "demo": "demo/trades.json",
+  "booking": {
+    "messageLabel": "What is going on?"
+  }
 }

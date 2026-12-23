@@ -494,6 +494,27 @@
       "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
       "excerpt": "A sample article that shows the layout. Replace it with your own.",
       "media": "municipal-hall"
+    },
+    {
+      "type": "booking_type",
+      "title": "Permit desk",
+      "excerpt": "Questions about building, events and business permits.",
+      "fields": {
+        "duration": "20",
+        "capacity": "2",
+        "calendar": "Permits"
+      },
+      "order": 1
+    },
+    {
+      "type": "booking_type",
+      "title": "Planning office",
+      "excerpt": "Zoning, plans and what can be built where.",
+      "fields": {
+        "duration": "30",
+        "calendar": "Planning"
+      },
+      "order": 2
     }
   ]
 }

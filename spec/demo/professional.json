@@ -407,6 +407,37 @@
       "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
       "excerpt": "A sample article that shows the layout. Replace it with your own.",
       "media": "professional-meeting"
+    },
+    {
+      "type": "booking_type",
+      "title": "First consultation",
+      "excerpt": "You explain the matter, we tell you if and how we can help.",
+      "fields": {
+        "duration": "45",
+        "instructions": "Bring the letters and contracts the matter is about."
+      },
+      "order": 1
+    },
+    {
+      "type": "booking_type",
+      "title": "Video meeting",
+      "excerpt": "The same talk without the drive. You get the link by email.",
+      "fields": {
+        "duration": "45",
+        "place": "video"
+      },
+      "order": 2
+    },
+    {
+      "type": "booking_type",
+      "title": "Short call",
+      "excerpt": "Fifteen minutes for one clear question.",
+      "fields": {
+        "duration": "15",
+        "step": "30",
+        "place": "phone"
+      },
+      "order": 3
     }
   ]
 }

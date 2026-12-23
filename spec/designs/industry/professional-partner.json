@@ -116,6 +116,7 @@
     "contact-form": "split-with-info",
     "certifications": "logos",
     "site-footer": "split-panel",
-    "entry-header": "band"
+    "entry-header": "band",
+    "booking-form": "days"
   }
 }

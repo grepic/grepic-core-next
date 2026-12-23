@@ -455,6 +455,26 @@
       "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
       "excerpt": "A sample article that shows the layout. Replace it with your own.",
       "media": "construction-frame"
+    },
+    {
+      "type": "booking_type",
+      "title": "Site visit",
+      "excerpt": "We measure, look at access and talk about the plan.",
+      "fields": {
+        "duration": "60",
+        "place": "customer",
+        "buffer": "30"
+      },
+      "order": 1
+    },
+    {
+      "type": "booking_type",
+      "title": "Planning meeting",
+      "excerpt": "Drawings, budget and dates around one table.",
+      "fields": {
+        "duration": "60"
+      },
+      "order": 2
     }
   ]
 }

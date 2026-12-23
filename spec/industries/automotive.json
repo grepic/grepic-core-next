@@ -64,7 +64,8 @@
       "media-optimization",
       "security",
       "search",
-      "accessibility-tools"
+      "accessibility-tools",
+      "booking"
     ],
     "optional": [
       "careers",
@@ -250,7 +251,7 @@
   "chrome": {
     "topText": "Collision, paint, repair and tires",
     "ctaLabel": "Book an appointment",
-    "ctaPage": "quote",
+    "ctaPage": "book",
     "secondaryLabel": "Contact",
     "secondaryPage": "contact",
     "footerHeading": "Send a photo, get an estimate",
@@ -422,7 +423,7 @@
                 "text": "Take three pictures of the damage and tell us how to reach you.",
                 "primary": {
                   "label": "Book an appointment",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "showPhone": true
               },
@@ -733,7 +734,7 @@
                 "text": "Take three pictures of the damage and tell us how to reach you.",
                 "primary": {
                   "label": "Book an appointment",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "showPhone": true
               }
@@ -752,7 +753,7 @@
                 "text": "We fix what is broken, show you the old part and tell you what can wait.",
                 "primary": {
                   "label": "Book a visit",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "secondary": {
                   "label": "Call the shop",
@@ -875,7 +876,7 @@
                 "text": "Take three pictures of the damage and tell us how to reach you.",
                 "primary": {
                   "label": "Book an appointment",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "showPhone": true
               },
@@ -947,7 +948,7 @@
                 "heading": "Send a photo, get an estimate",
                 "primary": {
                   "label": "Book an appointment",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "showPhone": true
               }
@@ -989,7 +990,7 @@
                 "heading": "Send a photo, get an estimate",
                 "primary": {
                   "label": "Book an appointment",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "showPhone": true
               }
@@ -1108,7 +1109,7 @@
                 "heading": "Send a photo, get an estimate",
                 "primary": {
                   "label": "Book an appointment",
-                  "url": "/quote/"
+                  "url": "/book/"
                 },
                 "showPhone": true
               }
@@ -1290,7 +1291,7 @@
     },
     {
       "slug": "quote",
-      "title": "Book an appointment",
+      "title": "Get an estimate",
       "layouts": [
         {
           "id": "form",
@@ -1300,7 +1301,7 @@
               "component": "hero",
               "variant": "minimal",
               "props": {
-                "heading": "Book an appointment",
+                "heading": "Get an estimate",
                 "intro": "Take three pictures of the damage and tell us how to reach you.",
                 "background": "dark"
               }
@@ -1321,16 +1322,59 @@
       ],
       "required": true,
       "seo": {
-        "title": "Book an appointment",
+        "title": "Get an estimate",
         "description": "Take three pictures of the damage and tell us how to reach you."
       }
+    },
+    {
+      "slug": "book",
+      "title": "Book an appointment",
+      "module": "booking",
+      "instead": "quote",
+      "seo": {
+        "title": "Book an appointment",
+        "description": "See which times are free, choose one and get a confirmation by email."
+      },
+      "layouts": [
+        {
+          "id": "booking",
+          "name": "Booking",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Pick a time for your car",
+                "intro": "See which times are free, choose one and get a confirmation by email.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "booking-form"
+            },
+            {
+              "component": "faq",
+              "props": {
+                "heading": "Good to know before you come",
+                "count": 4,
+                "background": "surface"
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "conversionGoals": [
     {
-      "id": "quote",
+      "id": "booking",
       "label": "Book an appointment",
       "primary": true,
+      "component": "booking-form"
+    },
+    {
+      "id": "quote",
+      "label": "Book an appointment",
       "component": "quote-form"
     },
     {
@@ -1400,5 +1444,8 @@
       "status": "planned"
     }
   ],
-  "demo": "demo/automotive.json"
+  "demo": "demo/automotive.json",
+  "booking": {
+    "messageLabel": "Make, model and year of the car"
+  }
 }

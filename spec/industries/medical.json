@@ -72,7 +72,8 @@
       "analytics",
       "external-api",
       "job-applications",
-      "projects"
+      "projects",
+      "booking"
     ]
   },
   "fields": {
@@ -1283,6 +1284,44 @@
         "title": "Request an appointment",
         "description": "Send a day and a phone number. We call back to confirm."
       }
+    },
+    {
+      "slug": "book",
+      "title": "Book an appointment",
+      "module": "booking",
+      "instead": "quote",
+      "seo": {
+        "title": "Book an appointment",
+        "description": "Pick the kind of visit and a free time. In an emergency call 911."
+      },
+      "layouts": [
+        {
+          "id": "booking",
+          "name": "Booking",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Choose a time that suits you",
+                "intro": "Pick the kind of visit and a free time. In an emergency call 911.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "booking-form"
+            },
+            {
+              "component": "faq",
+              "props": {
+                "heading": "Good to know before you come",
+                "count": 4,
+                "background": "surface"
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "conversionGoals": [
@@ -1362,5 +1401,9 @@
       "status": "planned"
     }
   ],
-  "demo": "demo/medical.json"
+  "demo": "demo/medical.json",
+  "booking": {
+    "message": false,
+    "note": "Please do not send health details through this form. In an emergency call 911."
+  }
 }

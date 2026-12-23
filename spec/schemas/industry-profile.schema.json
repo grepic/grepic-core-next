@@ -253,6 +253,14 @@
                 }
               }
             }
+          },
+          "module": {
+            "type": "string",
+            "description": "The page belongs to this module and is made only when it is on."
+          },
+          "instead": {
+            "type": "string",
+            "description": "Page that buttons lead to when this one is not made."
           }
         }
       }
@@ -574,6 +582,30 @@
           "type": "string",
           "maxLength": 80,
           "description": "Heading of the short form in the hero."
+        }
+      }
+    },
+    "booking": {
+      "type": "object",
+      "description": "Online booking for this trade: how the form is worded.",
+      "additionalProperties": false,
+      "properties": {
+        "submitLabel": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "messageLabel": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "note": {
+          "type": "string",
+          "maxLength": 300,
+          "description": "Shown above the fields."
+        },
+        "message": {
+          "type": "boolean",
+          "description": "false: the form has no free text, for trades where people would write what should not be sent."
         }
       }
     }

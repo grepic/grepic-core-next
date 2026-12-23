@@ -287,6 +287,36 @@
       "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
       "excerpt": "A sample article that shows the layout. Replace it with your own.",
       "media": "medical-vet"
+    },
+    {
+      "type": "booking_type",
+      "title": "First visit",
+      "excerpt": "We get to know each other and plan the next steps.",
+      "fields": {
+        "duration": "40",
+        "instructions": "Come ten minutes early and bring your insurance card."
+      },
+      "order": 1
+    },
+    {
+      "type": "booking_type",
+      "title": "Regular visit",
+      "excerpt": "For people who already come to us.",
+      "fields": {
+        "duration": "20"
+      },
+      "order": 2
+    },
+    {
+      "type": "booking_type",
+      "title": "Call from the team",
+      "excerpt": "We call you at the time you choose.",
+      "fields": {
+        "duration": "15",
+        "step": "30",
+        "place": "phone"
+      },
+      "order": 3
     }
   ]
 }

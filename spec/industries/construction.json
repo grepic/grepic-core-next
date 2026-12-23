@@ -76,7 +76,8 @@
       "multilingual",
       "analytics",
       "external-api",
-      "job-applications"
+      "job-applications",
+      "booking"
     ]
   },
   "fields": {
@@ -1495,6 +1496,44 @@
         "title": "Request a free quote",
         "description": "Send the drawings or just an idea. You get a written answer, not a sales call."
       }
+    },
+    {
+      "slug": "book",
+      "title": "Book a visit",
+      "module": "booking",
+      "instead": "quote",
+      "seo": {
+        "title": "Book a visit",
+        "description": "Pick a time and we come with a tape measure and good questions."
+      },
+      "layouts": [
+        {
+          "id": "booking",
+          "name": "Booking",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Meet us at the site",
+                "intro": "Pick a time and we come with a tape measure and good questions.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "booking-form"
+            },
+            {
+              "component": "faq",
+              "props": {
+                "heading": "Good to know before you come",
+                "count": 4,
+                "background": "surface"
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "conversionGoals": [
@@ -1571,5 +1610,8 @@
       "status": "planned"
     }
   ],
-  "demo": "demo/construction.json"
+  "demo": "demo/construction.json",
+  "booking": {
+    "messageLabel": "What would you like to build?"
+  }
 }

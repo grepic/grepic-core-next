@@ -3,13 +3,337 @@
   "id": "booking",
   "version": "1.0.0",
   "name": "Booking",
-  "description": "Appointment and service booking with availability and confirmations.",
+  "description": "Visitors pick a free time for an appointment, a visit or a table, get a confirmation with a calendar file, and can move or cancel it themselves. No double bookings, no payments.",
   "category": "engagement",
-  "status": "planned",
+  "status": "stable",
   "phase": 3,
   "platforms": {
-    "wordpress": "planned",
+    "wordpress": "implemented",
     "drupal": "planned",
     "next": "planned"
-  }
+  },
+  "requires": [
+    "leads"
+  ],
+  "contentTypes": [
+    {
+      "id": "booking_type",
+      "label": "Appointment types",
+      "singular": "Appointment type",
+      "slug": "appointment-types",
+      "public": false,
+      "archive": false,
+      "supports": [
+        "title",
+        "excerpt",
+        "page-attributes"
+      ],
+      "icon": "calendar-alt",
+      "fields": [
+        {
+          "key": "duration",
+          "label": "Length in minutes",
+          "type": "number",
+          "public": false,
+          "required": true
+        },
+        {
+          "key": "step",
+          "label": "New start every … minutes",
+          "type": "number",
+          "public": false,
+          "help": "Empty: one starts when the one before ends."
+        },
+        {
+          "key": "buffer",
+          "label": "Pause after it in minutes",
+          "type": "number",
+          "public": false,
+          "help": "Time to clean up or drive to the next customer."
+        },
+        {
+          "key": "counts",
+          "label": "What fills a time",
+          "type": "select",
+          "public": false,
+          "options": {
+            "bookings": "Each booking",
+            "people": "Each person"
+          },
+          "help": "Tables and tours fill up by people, appointments by bookings."
+        },
+        {
+          "key": "capacity",
+          "label": "How many fit at the same time",
+          "type": "number",
+          "public": false,
+          "help": "People at work, rooms or seats. Empty: one."
+        },
+        {
+          "key": "max_people",
+          "label": "Largest group in one booking",
+          "type": "number",
+          "public": false
+        },
+        {
+          "key": "place",
+          "label": "Where it happens",
+          "type": "select",
+          "public": false,
+          "options": {
+            "here": "At our address",
+            "customer": "At the customer's address",
+            "phone": "By phone",
+            "video": "By video call",
+            "agreed": "At a place you agree on"
+          }
+        },
+        {
+          "key": "hours",
+          "label": "Hours for this type",
+          "type": "textarea",
+          "public": false,
+          "help": "Empty: the opening hours of the business. Otherwise one line per day or range, for example Mo-Fr 09:00-12:00, 13:00-17:00"
+        },
+        {
+          "key": "calendar",
+          "label": "Shared calendar",
+          "type": "text",
+          "public": false,
+          "help": "Types with the same name here use the same people or rooms, so they never overlap. Empty: the main calendar."
+        },
+        {
+          "key": "approve",
+          "label": "Approve each booking by hand",
+          "type": "checkbox",
+          "public": false,
+          "help": "The time is held, the customer hears that you will confirm it."
+        },
+        {
+          "key": "price",
+          "label": "Price note",
+          "type": "text",
+          "public": false,
+          "help": "Only information. Nothing is charged online."
+        },
+        {
+          "key": "instructions",
+          "label": "What to bring or know",
+          "type": "textarea",
+          "public": false,
+          "help": "Goes into the confirmation."
+        }
+      ]
+    },
+    {
+      "id": "booking",
+      "label": "Bookings",
+      "singular": "Booking",
+      "slug": "bookings",
+      "public": false,
+      "archive": false,
+      "supports": [
+        "title"
+      ],
+      "icon": "calendar-alt",
+      "fields": [
+        {
+          "key": "type_id",
+          "label": "Appointment type",
+          "type": "number",
+          "public": false
+        },
+        {
+          "key": "type_name",
+          "label": "Appointment type name",
+          "type": "text",
+          "public": false
+        },
+        {
+          "key": "start",
+          "label": "Starts",
+          "type": "datetime",
+          "public": false
+        },
+        {
+          "key": "start_ts",
+          "label": "Start (seconds)",
+          "type": "number",
+          "public": false
+        },
+        {
+          "key": "end_ts",
+          "label": "End (seconds)",
+          "type": "number",
+          "public": false
+        },
+        {
+          "key": "busy_ts",
+          "label": "Free again (seconds)",
+          "type": "number",
+          "public": false
+        },
+        {
+          "key": "calendar",
+          "label": "Calendar",
+          "type": "text",
+          "public": false
+        },
+        {
+          "key": "units",
+          "label": "Places taken",
+          "type": "number",
+          "public": false
+        },
+        {
+          "key": "people",
+          "label": "People",
+          "type": "number",
+          "public": false
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "type": "select",
+          "public": false,
+          "options": {
+            "pending": "Waiting for approval",
+            "confirmed": "Confirmed",
+            "cancelled": "Cancelled",
+            "no_show": "Did not come",
+            "blocked": "Time blocked"
+          }
+        },
+        {
+          "key": "name",
+          "label": "Name",
+          "type": "text",
+          "public": false
+        },
+        {
+          "key": "email",
+          "label": "Email",
+          "type": "email",
+          "public": false
+        },
+        {
+          "key": "phone",
+          "label": "Phone",
+          "type": "tel",
+          "public": false
+        },
+        {
+          "key": "address",
+          "label": "Address",
+          "type": "text",
+          "public": false
+        },
+        {
+          "key": "message",
+          "label": "Message",
+          "type": "textarea",
+          "public": false
+        },
+        {
+          "key": "notes",
+          "label": "Own notes",
+          "type": "textarea",
+          "public": false
+        },
+        {
+          "key": "language",
+          "label": "Language",
+          "type": "text",
+          "public": false
+        },
+        {
+          "key": "page_url",
+          "label": "Booked on page",
+          "type": "url",
+          "public": false
+        },
+        {
+          "key": "by",
+          "label": "Booked by",
+          "type": "text",
+          "public": false
+        },
+        {
+          "key": "mail",
+          "label": "Last email",
+          "type": "text",
+          "public": false
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "type": "object",
+    "properties": {
+      "minNoticeHours": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 720,
+        "default": 12,
+        "title": "Shortest notice in hours"
+      },
+      "maxDays": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 365,
+        "default": 60,
+        "title": "How many days ahead people can book"
+      },
+      "changeHours": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 720,
+        "default": 24,
+        "title": "Customers can move or cancel until … hours before"
+      },
+      "perPerson": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 50,
+        "default": 3,
+        "title": "Most upcoming bookings for one email address"
+      },
+      "closedDays": {
+        "type": "array",
+        "maxItems": 200,
+        "default": [],
+        "title": "Closed days",
+        "description": "A day (2027-07-05), a range (2027-07-05 to 2027-07-09) or a day every year (12-25).",
+        "items": {
+          "type": "string",
+          "pattern": "^(\\d{4}-)?\\d{2}-\\d{2}( to (\\d{4}-)?\\d{2}-\\d{2})?$"
+        }
+      },
+      "reminder": {
+        "type": "boolean",
+        "default": true,
+        "title": "Send a reminder email"
+      },
+      "reminderHours": {
+        "type": "integer",
+        "minimum": 2,
+        "maximum": 168,
+        "default": 24,
+        "title": "Reminder … hours before"
+      },
+      "retentionDays": {
+        "type": "integer",
+        "minimum": 30,
+        "maximum": 3650,
+        "default": 365,
+        "title": "Delete bookings … days after they took place"
+      }
+    }
+  },
+  "components": [
+    "booking-form"
+  ],
+  "capabilities": [
+    "gc_manage_leads"
+  ]
 }

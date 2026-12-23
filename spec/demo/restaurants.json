@@ -440,6 +440,21 @@
       "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
       "excerpt": "A sample article that shows the layout. Replace it with your own.",
       "media": "restaurant-bar"
+    },
+    {
+      "type": "booking_type",
+      "title": "Table in the dining room",
+      "excerpt": "Lunch and dinner. The table is yours for an hour and a half.",
+      "fields": {
+        "duration": "90",
+        "step": "30",
+        "counts": "people",
+        "capacity": "40",
+        "max_people": "8",
+        "hours": "Tu-Su 11:30-14:30, 17:00-22:00",
+        "instructions": "We keep the table for fifteen minutes. Call us if you are running late."
+      },
+      "order": 1
     }
   ]
 }

@@ -83,7 +83,8 @@
       "multilingual",
       "analytics",
       "external-api",
-      "job-applications"
+      "job-applications",
+      "booking"
     ]
   },
   "fields": {
@@ -1543,6 +1544,44 @@
         "title": "Get involved",
         "description": "We find a job that suits you, from carrying crates to calling people."
       }
+    },
+    {
+      "slug": "book",
+      "title": "Book a time",
+      "module": "booking",
+      "instead": "quote",
+      "seo": {
+        "title": "Book a time",
+        "description": "Pick a volunteer evening or a time to bring what you can give."
+      },
+      "layouts": [
+        {
+          "id": "booking",
+          "name": "Booking",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Come and lend a hand",
+                "intro": "Pick a volunteer evening or a time to bring what you can give.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "booking-form"
+            },
+            {
+              "component": "faq",
+              "props": {
+                "heading": "Good to know before you come",
+                "count": 4,
+                "background": "surface"
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "conversionGoals": [
@@ -1626,5 +1665,8 @@
       "status": "planned"
     }
   ],
-  "demo": "demo/nonprofit.json"
+  "demo": "demo/nonprofit.json",
+  "booking": {
+    "messageLabel": "Anything we should know?"
+  }
 }

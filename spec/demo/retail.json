@@ -416,6 +416,26 @@
       "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
       "excerpt": "A sample article that shows the layout. Replace it with your own.",
       "media": "retail-bags"
+    },
+    {
+      "type": "booking_type",
+      "title": "Shopping with advice",
+      "excerpt": "Someone from the store takes the time just for you.",
+      "fields": {
+        "duration": "45"
+      },
+      "order": 1
+    },
+    {
+      "type": "booking_type",
+      "title": "Pick up an order",
+      "excerpt": "Your bag is ready at the counter.",
+      "fields": {
+        "duration": "15",
+        "capacity": "3",
+        "calendar": "Counter"
+      },
+      "order": 2
     }
   ]
 }
