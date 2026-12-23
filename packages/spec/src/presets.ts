@@ -8,6 +8,16 @@ export type JsonObject = { [key: string]: Json };
 
 export const COLOR_ROLES = ['background', 'surface', 'text', 'muted', 'primary', 'onPrimary', 'accent', 'onAccent', 'border'] as const;
 
+/** Tokens a site may set for itself on top of a preset, besides colors and fonts. */
+export const ADJUSTABLE: Record<string, readonly string[]> = {
+  font: ['baseSize', 'scale'],
+  space: ['section', 'container'],
+  radius: ['small', 'medium', 'large', 'button'],
+  border: ['width'],
+  shadow: ['level'],
+  motion: ['duration', 'hoverLift'],
+};
+
 const IDENTITY = ['id', 'name', 'description', 'scope', 'industry', 'version', 'extends'];
 
 export function isObject(value: unknown): value is JsonObject {
@@ -52,13 +62,17 @@ export function resolvePreset(designs: Record<string, JsonObject>, id: string, s
 
 export interface Overrides {
   color?: Record<string, string>;
-  font?: { heading?: string; body?: string };
-  radius?: { button?: string };
+  font?: { heading?: string; body?: string; baseSize?: number; scale?: number };
+  space?: { section?: string; container?: number };
+  radius?: { small?: number; medium?: number; large?: number; button?: string };
+  border?: { width?: number };
+  shadow?: { level?: string };
+  motion?: { duration?: number; hoverLift?: boolean };
   style?: JsonObject;
   components?: Record<string, string>;
 }
 
-/** Colours that depend on the owner's own ones: text on them, and the dark version. */
+/** Colors that depend on the owner's own ones: text on them, and the dark version. */
 function follow(color: Record<string, Record<string, string>>, own: Record<string, string>): void {
   const { light, dark } = color;
   for (const [role, text] of [['primary', 'onPrimary'], ['accent', 'onAccent']] as const) {
@@ -87,7 +101,12 @@ export function applyOverrides(preset: JsonObject, overrides: Overrides, scheme 
     const v = overrides.font?.[f];
     if (v) (tokens.font as JsonObject)[f] = v;
   }
-  if (overrides.radius?.button) (tokens.radius as JsonObject).button = overrides.radius.button;
+  for (const [group, keys] of Object.entries(ADJUSTABLE)) {
+    for (const key of keys) {
+      const value = overrides[group]?.[key];
+      if (value !== undefined && value !== null) (tokens[group] as JsonObject)[key] = value;
+    }
+  }
   if (overrides.style && Object.keys(overrides.style).length) p.style = { ...((p.style as JsonObject) ?? {}), ...overrides.style };
   if (overrides.components && Object.keys(overrides.components).length) p.components = { ...((p.components as JsonObject) ?? {}), ...overrides.components };
   if (['light', 'dark', 'auto'].includes(scheme)) p.style = { ...((p.style as JsonObject) ?? {}), colorScheme: scheme };

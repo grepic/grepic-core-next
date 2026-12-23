@@ -267,7 +267,7 @@
     },
     "style": {
       "type": "object",
-      "description": "Structural style knobs beyond colours and fonts.",
+      "description": "Structural style knobs beyond colors and fonts.",
       "additionalProperties": false,
       "properties": {
         "card": {

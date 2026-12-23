@@ -3,7 +3,7 @@
   "id": "equipment-gradeline",
   "version": "1.0.0",
   "name": "Grade Line",
-  "description": "Survey lines on navy: made for rental yards, with the machine catalogue near the top and day rates in view.",
+  "description": "Survey lines on navy: made for rental yards, with the machine catalog near the top and day rates in view.",
   "scope": "industry",
   "industry": "heavy-equipment",
   "homeLayout": "gradeline",

@@ -65,7 +65,9 @@
       "local-seo",
       "redirects",
       "media-optimization",
-      "security"
+      "security",
+      "search",
+      "accessibility-tools"
     ],
     "optional": [
       "documents",
@@ -124,7 +126,7 @@
       },
       {
         "key": "license_class",
-        "label": "Licence class",
+        "label": "License class",
         "type": "select",
         "options": {
           "A": "CDL A",
@@ -910,7 +912,7 @@
               "component": "project-portfolio",
               "props": {
                 "eyebrow": "How we help",
-                "heading": "Lanes and programmes",
+                "heading": "Lanes and programs",
                 "count": 5,
                 "link": {
                   "label": "All cases",
@@ -1044,7 +1046,7 @@
               "component": "project-portfolio",
               "props": {
                 "eyebrow": "How we help",
-                "heading": "Lanes and programmes",
+                "heading": "Lanes and programs",
                 "background": "surface",
                 "count": 3,
                 "link": {
@@ -1126,7 +1128,7 @@
       ],
       "required": true,
       "seo": {
-        "title": "One partner from dock to door",
+        "title": "Trucking, freight and warehousing",
         "description": "Trucks, trailers and warehouse space planned by one team."
       }
     },
@@ -1211,7 +1213,7 @@
               "component": "hero",
               "variant": "minimal",
               "props": {
-                "heading": "Lanes and programmes",
+                "heading": "Lanes and programs",
                 "background": "dark"
               }
             },
@@ -1236,7 +1238,7 @@
         }
       ],
       "seo": {
-        "title": "Lanes and programmes",
+        "title": "Lanes and programs",
         "description": "Finished work with photos and details."
       }
     },
@@ -1245,8 +1247,8 @@
       "title": "Fleet",
       "layouts": [
         {
-          "id": "catalogue",
-          "name": "Catalogue with search",
+          "id": "catalog",
+          "name": "Catalog with search",
           "sections": [
             {
               "component": "hero",

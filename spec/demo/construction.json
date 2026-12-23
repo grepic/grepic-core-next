@@ -41,10 +41,10 @@
       "type": "service",
       "title": "Additions",
       "order": 3,
-      "content": "A second storey, a new wing or a garage that looks as if it was always there.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
-      "excerpt": "A second storey, a new wing or a garage that looks as if it was always there.",
+      "content": "A second story, a new wing or a garage that looks as if it was always there.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "A second story, a new wing or a garage that looks as if it was always there.",
       "fields": {
-        "summary": "A second storey, a new wing or a garage that looks as if it was always there.",
+        "summary": "A second story, a new wing or a garage that looks as if it was always there.",
         "icon": "layers"
       },
       "terms": {
@@ -56,7 +56,7 @@
     },
     {
       "type": "service",
-      "title": "Kitchen remodelling",
+      "title": "Kitchen remodeling",
       "order": 4,
       "content": "Layout, cabinets, plumbing and power handled by one crew with one schedule.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
       "excerpt": "Layout, cabinets, plumbing and power handled by one crew with one schedule.",
@@ -127,7 +127,7 @@
       "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
       "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
       "fields": {
-        "location": "Four-storey office building",
+        "location": "Four-story office building",
         "duration": "16 months"
       },
       "terms": {
@@ -159,7 +159,7 @@
       "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
       "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
       "fields": {
-        "location": "Two-storey addition",
+        "location": "Two-story addition",
         "duration": "5 months"
       },
       "terms": {
@@ -235,7 +235,7 @@
     },
     {
       "type": "certification",
-      "title": "Sample: state contractor licence",
+      "title": "Sample: state contractor license",
       "content": "Replace with your real document.",
       "fields": {
         "issuer": "Replace with the issuer",
@@ -253,7 +253,7 @@
     },
     {
       "type": "certification",
-      "title": "Sample: safety programme",
+      "title": "Sample: safety program",
       "content": "Replace with your real document.",
       "fields": {
         "issuer": "Replace with the issuer",

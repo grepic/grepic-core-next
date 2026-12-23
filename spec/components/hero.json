@@ -39,11 +39,11 @@
     {
       "id": "angled",
       "name": "Diagonal split",
-      "description": "Colour block and picture meet at an angle"
+      "description": "Color block and picture meet at an angle"
     },
     {
       "id": "panel",
-      "name": "Picture with a colour panel and quick links"
+      "name": "Picture with a color panel and quick links"
     },
     {
       "id": "actions",

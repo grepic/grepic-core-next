@@ -3,7 +3,7 @@
   "id": "agents",
   "version": "1.0.0",
   "name": "Agents",
-  "description": "Real estate agents with title, licence, phone and email.",
+  "description": "Real estate agents with title, license, phone and email.",
   "category": "content",
   "status": "stable",
   "phase": 1,
@@ -35,7 +35,7 @@
         },
         {
           "key": "license",
-          "label": "Licence number",
+          "label": "License number",
           "type": "text"
         },
         {

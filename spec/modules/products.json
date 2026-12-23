@@ -3,7 +3,7 @@
   "id": "products",
   "version": "1.0.0",
   "name": "Products",
-  "description": "Product catalogue with SKU, price, brand and availability. Catalogue only: no cart or payment.",
+  "description": "Product catalog with SKU, price, brand and availability. Catalog only: no cart or payment.",
   "category": "commerce",
   "status": "stable",
   "phase": 1,

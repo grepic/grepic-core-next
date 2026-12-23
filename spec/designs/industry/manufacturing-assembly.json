@@ -3,7 +3,7 @@
   "id": "manufacturing-assembly",
   "version": "1.0.0",
   "name": "Assembly",
-  "description": "A bright, modern factory: light grey, robot orange and a mosaic start page with figures and quick links.",
+  "description": "A bright, modern factory: light gray, robot orange and a mosaic start page with figures and quick links.",
   "scope": "industry",
   "industry": "manufacturing",
   "homeLayout": "assembly",

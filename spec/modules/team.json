@@ -3,7 +3,7 @@
   "id": "team",
   "version": "1.0.0",
   "name": "Team",
-  "description": "Team members with role, licence number and contact details for team and about pages.",
+  "description": "Team members with role, license number and contact details for team and about pages.",
   "category": "content",
   "status": "stable",
   "phase": 1,
@@ -35,7 +35,7 @@
         },
         {
           "key": "license",
-          "label": "Licence or certification number",
+          "label": "License or certification number",
           "type": "text",
           "help": "Only real numbers issued to this person."
         },

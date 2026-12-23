@@ -217,6 +217,16 @@
                 },
                 "body": {
                   "type": "string"
+                },
+                "baseSize": {
+                  "type": "number",
+                  "minimum": 14,
+                  "maximum": 22
+                },
+                "scale": {
+                  "type": "number",
+                  "minimum": 1.1,
+                  "maximum": 1.6
                 }
               }
             },
@@ -231,6 +241,21 @@
                     "rounded",
                     "pill"
                   ]
+                },
+                "small": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 40
+                },
+                "medium": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 40
+                },
+                "large": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 60
                 }
               }
             },
@@ -241,6 +266,65 @@
               "type": "object",
               "additionalProperties": {
                 "type": "string"
+              }
+            },
+            "space": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "section": {
+                  "type": "string",
+                  "enum": [
+                    "compact",
+                    "regular",
+                    "airy"
+                  ]
+                },
+                "container": {
+                  "type": "integer",
+                  "minimum": 960,
+                  "maximum": 1600
+                }
+              }
+            },
+            "border": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "width": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 4
+                }
+              }
+            },
+            "shadow": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "level": {
+                  "type": "string",
+                  "enum": [
+                    "none",
+                    "soft",
+                    "strong",
+                    "hard"
+                  ]
+                }
+              }
+            },
+            "motion": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "duration": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 400
+                },
+                "hoverLift": {
+                  "type": "boolean"
+                }
               }
             }
           }

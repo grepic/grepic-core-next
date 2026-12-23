@@ -43,7 +43,7 @@ function n(v: unknown): number {
   return typeof v === 'number' ? v : Number(v ?? 0);
 }
 
-/** Optional colour roles, worked out from the required ones when a preset leaves them out. */
+/** Optional color roles, worked out from the required ones when a preset leaves them out. */
 function derived(c: Record<string, string>, dark: boolean): Record<string, string> {
   return {
     '--gc-color-deep': (c.deep ?? (dark ? c.surface : c.text)).toLowerCase(),

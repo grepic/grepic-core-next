@@ -2,8 +2,8 @@
   "$schema": "../schemas/component.schema.json",
   "id": "listing",
   "version": "1.1.0",
-  "name": "Catalogue with search and filters",
-  "description": "Searchable, filterable catalogue for any listing module: equipment, fleet, products, properties, documents, careers.",
+  "name": "Catalog with search and filters",
+  "description": "Searchable, filterable catalog for any listing module: equipment, fleet, products, properties, documents, careers.",
   "category": "listing",
   "variants": [
     {

@@ -175,7 +175,7 @@
       "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
       "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
       "fields": {
-        "location": "Retail centre",
+        "location": "Retail center",
         "duration": "2 weeks"
       },
       "terms": {
@@ -235,7 +235,7 @@
     },
     {
       "type": "certification",
-      "title": "Sample: HVAC licence",
+      "title": "Sample: HVAC license",
       "content": "Replace with your real document.",
       "fields": {
         "issuer": "Replace with the issuer",
@@ -244,7 +244,7 @@
     },
     {
       "type": "certification",
-      "title": "Sample: master plumber licence",
+      "title": "Sample: master plumber license",
       "content": "Replace with your real document.",
       "fields": {
         "issuer": "Replace with the issuer",
@@ -253,7 +253,7 @@
     },
     {
       "type": "certification",
-      "title": "Sample: electrical contractor licence",
+      "title": "Sample: electrical contractor license",
       "content": "Replace with your real document.",
       "fields": {
         "issuer": "Replace with the issuer",

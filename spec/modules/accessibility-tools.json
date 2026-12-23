@@ -3,12 +3,12 @@
   "id": "accessibility-tools",
   "version": "1.0.0",
   "name": "Accessibility tools",
-  "description": "Content accessibility checker and site-wide accessibility report.",
+  "description": "Checks the content of every page and the colors of the design, on one screen and next to each page you edit.",
   "category": "platform",
-  "status": "planned",
+  "status": "stable",
   "phase": 2,
   "platforms": {
-    "wordpress": "planned",
+    "wordpress": "implemented",
     "drupal": "planned",
     "next": "planned"
   }

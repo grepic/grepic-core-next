@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "name": "Automotive & Collision Repair",
   "status": "ready",
-  "description": "Collision centres, repair shops, tire shops and detailers. Reassures people after an accident, converts with estimate requests, appointments and calls.",
+  "description": "Collision centers, repair shops, tire shops and detailers. Reassures people after an accident, converts with estimate requests, appointments and calls.",
   "subIndustries": [
     {
       "id": "collision",
@@ -62,7 +62,9 @@
       "local-seo",
       "redirects",
       "media-optimization",
-      "security"
+      "security",
+      "search",
+      "accessibility-tools"
     ],
     "optional": [
       "careers",
@@ -488,7 +490,7 @@
                   },
                   {
                     "icon": "star",
-                    "title": "Colour that matches",
+                    "title": "Color that matches",
                     "text": "Test sprayed on a card before it touches your car."
                   }
                 ]
@@ -594,7 +596,7 @@
               "props": {
                 "eyebrow": "Collision and paint",
                 "heading": "Like it never happened",
-                "text": "We rebuild the panel, match the colour and bake the finish in our own booth.",
+                "text": "We rebuild the panel, match the color and bake the finish in our own booth.",
                 "primary": {
                   "label": "Start an estimate",
                   "url": "/quote/"
@@ -745,7 +747,7 @@
             {
               "component": "hero",
               "props": {
-                "eyebrow": "The neighbourhood garage",
+                "eyebrow": "The neighborhood garage",
                 "heading": "Honest work on honest cars",
                 "text": "We fix what is broken, show you the old part and tell you what can wait.",
                 "primary": {
@@ -886,7 +888,7 @@
       ],
       "required": true,
       "seo": {
-        "title": "What does your car need?",
+        "title": "Auto body shop and car repair",
         "description": "Body, paint, mechanics and tires in one shop."
       }
     },
@@ -1055,7 +1057,7 @@
                   },
                   {
                     "icon": "star",
-                    "title": "Colour that matches",
+                    "title": "Color that matches",
                     "text": "Test sprayed on a card before it touches your car."
                   }
                 ],

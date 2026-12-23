@@ -92,10 +92,10 @@
       "type": "service",
       "title": "Dedicated fleet",
       "order": 6,
-      "content": "Trucks and drivers in your colours, on your schedule.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
-      "excerpt": "Trucks and drivers in your colours, on your schedule.",
+      "content": "Trucks and drivers in your colors, on your schedule.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Trucks and drivers in your colors, on your schedule.",
       "fields": {
-        "summary": "Trucks and drivers in your colours, on your schedule.",
+        "summary": "Trucks and drivers in your colors, on your schedule.",
         "icon": "users"
       },
       "terms": {
@@ -139,7 +139,7 @@
     },
     {
       "type": "project",
-      "title": "Sample case: port programme",
+      "title": "Sample case: port program",
       "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
       "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
       "fields": {

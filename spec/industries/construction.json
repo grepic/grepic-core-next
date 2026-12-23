@@ -29,7 +29,7 @@
     },
     {
       "id": "remodeling",
-      "name": "Remodelling",
+      "name": "Remodeling",
       "schemaOrg": "HomeAndConstructionBusiness",
       "services": [
         "Kitchens",
@@ -64,7 +64,9 @@
       "local-seo",
       "redirects",
       "media-optimization",
-      "security"
+      "security",
+      "search",
+      "accessibility-tools"
     ],
     "optional": [
       "careers",
@@ -440,7 +442,7 @@
               "component": "hero",
               "props": {
                 "eyebrow": "Design and build",
-                "heading": "Drawn with care. Built to the millimetre.",
+                "heading": "Drawn with care. Built to the millimeter.",
                 "text": "We join the architect, the engineer and the crew in one team, so the building matches the drawing.",
                 "primary": {
                   "label": "Start a project",
@@ -1056,7 +1058,7 @@
       ],
       "required": true,
       "seo": {
-        "title": "From the ground to the ridge",
+        "title": "General contractor and home builder",
         "description": "One contractor for the whole job, with a clear scope from the start."
       }
     },
@@ -1267,7 +1269,7 @@
               "component": "certifications",
               "variant": "list",
               "props": {
-                "heading": "Licences and insurance"
+                "heading": "Licenses and insurance"
               }
             },
             {

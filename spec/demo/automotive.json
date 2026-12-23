@@ -24,10 +24,10 @@
       "type": "service",
       "title": "Paint and refinishing",
       "order": 2,
-      "content": "Colour matched by eye and by machine, baked in the booth.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
-      "excerpt": "Colour matched by eye and by machine, baked in the booth.",
+      "content": "Color matched by eye and by machine, baked in the booth.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Color matched by eye and by machine, baked in the booth.",
       "fields": {
-        "summary": "Colour matched by eye and by machine, baked in the booth.",
+        "summary": "Color matched by eye and by machine, baked in the booth.",
         "icon": "spray"
       },
       "terms": {

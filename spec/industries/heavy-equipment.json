@@ -63,7 +63,9 @@
       "local-seo",
       "redirects",
       "media-optimization",
-      "security"
+      "security",
+      "search",
+      "accessibility-tools"
     ],
     "optional": [
       "careers",
@@ -1029,7 +1031,7 @@
       ],
       "required": true,
       "seo": {
-        "title": "Dirt work done right",
+        "title": "Excavation, land clearing and equipment rental",
         "description": "Clearing, digging and grading with our own machines and operators."
       }
     },
@@ -1148,8 +1150,8 @@
       "title": "Equipment",
       "layouts": [
         {
-          "id": "catalogue",
-          "name": "Catalogue with search",
+          "id": "catalog",
+          "name": "Catalog with search",
           "sections": [
             {
               "component": "hero",

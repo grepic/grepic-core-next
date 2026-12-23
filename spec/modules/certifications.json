@@ -3,7 +3,7 @@
   "id": "certifications",
   "version": "1.0.0",
   "name": "Certifications",
-  "description": "Licences, insurance, memberships and awards with issuer, number, expiry and a verification link; expired items hide themselves.",
+  "description": "Licenses, insurance, memberships and awards with issuer, number, expiry and a verification link; expired items hide themselves.",
   "category": "engagement",
   "status": "stable",
   "phase": 1,

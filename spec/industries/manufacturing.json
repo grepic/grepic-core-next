@@ -63,7 +63,9 @@
       "local-seo",
       "redirects",
       "media-optimization",
-      "security"
+      "security",
+      "search",
+      "accessibility-tools"
     ],
     "optional": [
       "careers",
@@ -361,7 +363,7 @@
                 "showSearch": false,
                 "showFilter": false,
                 "link": {
-                  "label": "Full catalogue",
+                  "label": "Full catalog",
                   "url": "/products/"
                 }
               }
@@ -780,7 +782,7 @@
                 "showSearch": false,
                 "showFilter": false,
                 "link": {
-                  "label": "Full catalogue",
+                  "label": "Full catalog",
                   "url": "/products/"
                 }
               }
@@ -1018,7 +1020,7 @@
       ],
       "required": true,
       "seo": {
-        "title": "Everything under one roof",
+        "title": "Contract manufacturing, machining and welding",
         "description": "From raw stock to a finished assembly, without sending your part around the country."
       }
     },
@@ -1137,8 +1139,8 @@
       "title": "Products",
       "layouts": [
         {
-          "id": "catalogue",
-          "name": "Catalogue with search",
+          "id": "catalog",
+          "name": "Catalog with search",
           "sections": [
             {
               "component": "hero",

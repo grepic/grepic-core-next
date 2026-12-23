@@ -3,7 +3,7 @@
   "id": "certifications",
   "version": "1.0.0",
   "name": "Certifications",
-  "description": "Licences, insurance and memberships that have not expired.",
+  "description": "Licenses, insurance and memberships that have not expired.",
   "category": "social-proof",
   "variants": [
     {

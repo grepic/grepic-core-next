@@ -55,7 +55,9 @@
       "local-seo",
       "redirects",
       "media-optimization",
-      "security"
+      "security",
+      "search",
+      "accessibility-tools"
     ],
     "optional": [
       "careers",
@@ -367,7 +369,7 @@
               "component": "testimonials",
               "props": {
                 "eyebrow": "Reviews",
-                "heading": "What neighbours say",
+                "heading": "What neighbors say",
                 "count": 3
               }
             },
@@ -533,7 +535,7 @@
               "component": "content-section",
               "props": {
                 "eyebrow": "About us",
-                "heading": "Your neighbours with the toolbox",
+                "heading": "Your neighbors with the toolbox",
                 "text": "Tell people who you are: when you started, who drives the trucks and what you care about.\n\nMention your training and the brands you know best. Use a photo of your own team.",
                 "points": [
                   "Background-checked technicians, if you check them",
@@ -579,7 +581,7 @@
               "component": "testimonials",
               "props": {
                 "eyebrow": "Reviews",
-                "heading": "What neighbours say",
+                "heading": "What neighbors say",
                 "count": 3
               }
             },
@@ -658,7 +660,7 @@
               "component": "content-section",
               "props": {
                 "eyebrow": "About us",
-                "heading": "Your neighbours with the toolbox",
+                "heading": "Your neighbors with the toolbox",
                 "text": "Tell people who you are: when you started, who drives the trucks and what you care about.\n\nMention your training and the brands you know best. Use a photo of your own team.",
                 "points": [
                   "Background-checked technicians, if you check them",
@@ -678,7 +680,7 @@
               "component": "testimonials",
               "props": {
                 "eyebrow": "Reviews",
-                "heading": "What neighbours say",
+                "heading": "What neighbors say",
                 "background": "dark",
                 "count": 3
               }
@@ -870,7 +872,7 @@
               "component": "content-section",
               "props": {
                 "eyebrow": "About us",
-                "heading": "Your neighbours with the toolbox",
+                "heading": "Your neighbors with the toolbox",
                 "text": "Tell people who you are: when you started, who drives the trucks and what you care about.\n\nMention your training and the brands you know best. Use a photo of your own team.",
                 "background": "surface",
                 "points": [
@@ -915,7 +917,7 @@
             {
               "component": "certifications",
               "props": {
-                "heading": "Licences and training",
+                "heading": "Licenses and training",
                 "background": "surface"
               }
             },
@@ -985,7 +987,7 @@
             {
               "component": "testimonials",
               "props": {
-                "heading": "Reviews from neighbours",
+                "heading": "Reviews from neighbors",
                 "background": "surface"
               }
             },
@@ -1062,7 +1064,7 @@
       ],
       "required": true,
       "seo": {
-        "title": "What needs fixing?",
+        "title": "Heating, cooling, plumbing and electrical service",
         "description": "Heating, cooling, plumbing and electrical work by one local team."
       }
     },
@@ -1188,7 +1190,7 @@
               "component": "hero",
               "variant": "minimal",
               "props": {
-                "heading": "Your neighbours with the toolbox",
+                "heading": "Your neighbors with the toolbox",
                 "background": "dark"
               }
             },
@@ -1273,7 +1275,7 @@
               "component": "certifications",
               "variant": "list",
               "props": {
-                "heading": "Licences and training"
+                "heading": "Licenses and training"
               }
             },
             {

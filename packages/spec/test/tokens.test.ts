@@ -40,7 +40,7 @@ test('every preset passes contrast checks', () => {
   }
 });
 
-test('overrides change colours, fonts and scheme but keep the rest', () => {
+test('overrides change colors, fonts and scheme but keep the rest', () => {
   const p = applyOverrides(resolvePreset(designs, 'trades-comfort')!, { color: { primary: '#0B5CAD' }, font: { heading: 'inter' } }, 'dark');
   const vars = compiler.variables(p);
   assert.equal(vars['--gc-color-primary'], '#0b5cad');
@@ -49,7 +49,13 @@ test('overrides change colours, fonts and scheme but keep the rest', () => {
   assert.match(compiler.css(p, '/fonts/'), /:root\{--gc-color-background:[^}]*color-scheme:dark;\}/);
 });
 
-test('own brand colours keep their text readable in light and dark', () => {
+test('size, space and motion can be set on top of a preset', () => {
+  const vars = compiler.variables(applyOverrides(resolvePreset(designs, 'trades-comfort')!, { motion: { duration: 0 }, radius: { medium: 0 }, space: { section: 'airy' } }));
+  assert.equal(vars['--gc-duration'], '0ms');
+  assert.equal(vars['--gc-radius-m'], '0px');
+});
+
+test('own brand colors keep their text readable in light and dark', () => {
   for (const id of Object.keys(designs)) {
     const p = applyOverrides(resolvePreset(designs, id)!, { color: { primary: '#075985', accent: '#c2410c' } });
     const { light, dark } = (p.tokens as any).color;

@@ -18,7 +18,7 @@ export function ratio(a: string, b: string): number {
   return (Math.max(la, lb) + 0.05) / (Math.min(la, lb) + 0.05);
 }
 
-/** Black or white, whichever people can read on a colour. */
+/** Black or white, whichever people can read on a color. */
 export function on(background: string): string {
   return ratio('#ffffff', background) >= 4.5 ? '#ffffff' : '#111111';
 }
@@ -28,7 +28,7 @@ export function mix(a: string, b: string, t: number): string {
   return '#' + [0, 2, 4].map((i) => Math.round(part(a, i) + (part(b, i) - part(a, i)) * t).toString(16).padStart(2, '0')).join('');
 }
 
-/** Moves a colour toward black or white until it reads on every given background. */
+/** Moves a color toward black or white until it reads on every given background. */
 export function readable(color: string, backgrounds: string[], min = 4.6): string {
   const dark = backgrounds.reduce((s, b) => s + luminance(b), 0) / backgrounds.length < 0.3;
   let out = color;

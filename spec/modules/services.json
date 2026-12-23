@@ -3,7 +3,7 @@
   "id": "services",
   "version": "1.0.0",
   "name": "Services",
-  "description": "Service catalogue: each service has its own page, summary, starting price and icon, grouped by category.",
+  "description": "Service catalog: each service has its own page, summary, starting price and icon, grouped by category.",
   "category": "content",
   "status": "stable",
   "phase": 1,

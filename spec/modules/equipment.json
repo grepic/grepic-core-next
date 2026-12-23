@@ -3,7 +3,7 @@
   "id": "equipment",
   "version": "1.0.0",
   "name": "Equipment",
-  "description": "Equipment catalogue for rental or sale: make, model, year, capacity, day and week rates and spec sheets.",
+  "description": "Equipment catalog for rental or sale: make, model, year, capacity, day and week rates and spec sheets.",
   "category": "content",
   "status": "stable",
   "phase": 1,

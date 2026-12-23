@@ -3,13 +3,33 @@
   "id": "search",
   "version": "1.0.0",
   "name": "Advanced search",
-  "description": "Site search across all content types with filters, synonyms and search analytics.",
+  "description": "Site search that also looks into item details, understands synonyms and tells you what visitors looked for and did not find.",
   "category": "platform",
-  "status": "planned",
+  "status": "stable",
   "phase": 2,
   "platforms": {
-    "wordpress": "planned",
+    "wordpress": "implemented",
     "drupal": "planned",
     "next": "planned"
+  },
+  "settings": {
+    "type": "object",
+    "properties": {
+      "synonyms": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "maxItems": 100,
+        "default": [],
+        "title": "Words that mean the same, one group per line, separated by commas"
+      },
+      "log": {
+        "type": "boolean",
+        "default": true,
+        "title": "Keep a list of searched words (no visitor data)"
+      }
+    }
   }
 }

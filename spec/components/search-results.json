@@ -1,0 +1,42 @@
+{
+  "$schema": "../schemas/component.schema.json",
+  "id": "search-results",
+  "version": "1.0.0",
+  "name": "Search results",
+  "description": "Results of the site search with filters by kind of content, or the page a visitor sees when an address does not exist.",
+  "category": "listing",
+  "variants": [
+    {
+      "id": "list",
+      "name": "List"
+    },
+    {
+      "id": "cards",
+      "name": "Cards with pictures"
+    },
+    {
+      "id": "not-found",
+      "name": "Page not found"
+    }
+  ],
+  "props": {
+    "type": "object",
+    "properties": {
+      "perPage": {
+        "type": "integer",
+        "minimum": 3,
+        "maximum": 50,
+        "default": 12
+      },
+      "showFilter": {
+        "type": "boolean",
+        "default": true
+      }
+    }
+  },
+  "a11y": [
+    "The number of results is announced",
+    "Filters are links with the current one marked",
+    "The search field has a visible label"
+  ]
+}
