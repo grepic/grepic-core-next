@@ -1,9 +1,9 @@
 {
   "$schema": "../schemas/component.schema.json",
   "id": "listing",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "name": "Catalog with search and filters",
-  "description": "Searchable, filterable catalog for any listing module: equipment, fleet, products, properties, documents, careers.",
+  "description": "Searchable, filterable catalog for any listing module: equipment, fleet, products, properties, menus, documents, careers.",
   "category": "listing",
   "variants": [
     {
@@ -21,6 +21,11 @@
     {
       "id": "rows",
       "name": "Picture rows"
+    },
+    {
+      "id": "menu",
+      "name": "Restaurant menu",
+      "description": "Dishes under their section with price, diet and allergens; made for the menu, works for any catalog with categories"
     }
   ],
   "props": {
@@ -60,7 +65,8 @@
           "service",
           "project",
           "agent",
-          "event"
+          "event",
+          "menu_item"
         ]
       },
       "perPage": {
@@ -95,6 +101,11 @@
             "maxLength": 500
           }
         }
+      },
+      "category": {
+        "type": "string",
+        "maxLength": 80,
+        "description": "Show only this category (its slug)."
       }
     },
     "required": [

@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "outdoor-trailhead",
+  "version": "1.0.0",
+  "name": "Trailhead",
+  "description": "A national-park poster: ochre, spruce and thick outlines, with three trails to choose from.",
+  "scope": "industry",
+  "industry": "outdoor",
+  "homeLayout": "trailhead",
+  "picture": "outdoor-trail",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#fbf4e2",
+        "surface": "#f0e4c4",
+        "text": "#1f2a22",
+        "muted": "#56604f",
+        "primary": "#9a3f12",
+        "onPrimary": "#ffffff",
+        "accent": "#e9a93a",
+        "onAccent": "#111111",
+        "border": "#d5ccaf",
+        "deep": "#1f3d33",
+        "onDeep": "#ffffff",
+        "accentLight": "#e9a93a"
+      },
+      "dark": {
+        "background": "#0e1b17",
+        "surface": "#1f2b27",
+        "text": "#f3f4f6",
+        "muted": "#aaafaf",
+        "primary": "#be8467",
+        "onPrimary": "#111111",
+        "accent": "#e9a93a",
+        "onAccent": "#111111",
+        "border": "#3e4945",
+        "deep": "#08100e",
+        "onDeep": "#ffffff",
+        "card": "#1f2b27",
+        "accentLight": "#e9a93a"
+      }
+    },
+    "font": {
+      "heading": "barlow-condensed",
+      "body": "source-sans-3",
+      "baseSize": 18,
+      "scale": 1.33,
+      "headingWeight": 700,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "uppercase",
+      "letterSpacing": 0.01,
+      "display": 1.5
+    },
+    "space": {
+      "unit": 4,
+      "section": "regular",
+      "container": 1240,
+      "gutter": 22
+    },
+    "radius": {
+      "small": 4,
+      "medium": 8,
+      "large": 12,
+      "button": "rounded"
+    },
+    "border": {
+      "width": 2,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "hard"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "outlined",
+    "headerSurface": "brand",
+    "footerSurface": "dark",
+    "heroOverlay": "brand",
+    "imageShape": "square",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "center",
+    "eyebrow": "square",
+    "texture": "topo",
+    "buttonStyle": "solid"
+  },
+  "components": {
+    "site-header": "centered",
+    "hero": "actions",
+    "service-grid": "picture-tiles",
+    "project-portfolio": "grid",
+    "stats": "photo",
+    "testimonials": "cards",
+    "cta": "panel",
+    "content-section": "image-left",
+    "features": "panels",
+    "timeline": "steps",
+    "faq": "two-column",
+    "listing": "spec-cards",
+    "posts-list": "cards",
+    "team": "cards",
+    "service-areas": "panel",
+    "quote-form": "steps",
+    "contact-form": "split-with-info",
+    "certifications": "logos",
+    "site-footer": "directory",
+    "entry-header": "photo"
+  }
+}

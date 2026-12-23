@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "restaurant-terrace",
+  "version": "1.0.0",
+  "name": "Terrace",
+  "description": "A garden evening: olive, linen and string lights, with one wide picture under a calm headline.",
+  "scope": "industry",
+  "industry": "restaurants",
+  "homeLayout": "terrace",
+  "picture": "restaurant-terrace",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#fbfaf3",
+        "surface": "#eef0e2",
+        "text": "#232a1c",
+        "muted": "#5b6350",
+        "primary": "#4f5f2a",
+        "onPrimary": "#ffffff",
+        "accent": "#d99a4e",
+        "onAccent": "#111111",
+        "border": "#d4d6c8",
+        "deep": "#2b351d",
+        "onDeep": "#ffffff",
+        "accentLight": "#d99a4e"
+      },
+      "dark": {
+        "background": "#13180d",
+        "surface": "#24281e",
+        "text": "#f3f4f6",
+        "muted": "#abaeab",
+        "primary": "#8b9572",
+        "onPrimary": "#111111",
+        "accent": "#d99a4e",
+        "onAccent": "#111111",
+        "border": "#43463e",
+        "deep": "#0b0e08",
+        "onDeep": "#ffffff",
+        "card": "#24281e",
+        "accentLight": "#d99a4e"
+      }
+    },
+    "font": {
+      "heading": "newsreader",
+      "body": "jost",
+      "baseSize": 18,
+      "scale": 1.36,
+      "headingWeight": 450,
+      "bodyWeight": 400,
+      "lineHeight": 1.7,
+      "headingCase": "none",
+      "letterSpacing": -0.02,
+      "display": 1.22
+    },
+    "space": {
+      "unit": 4,
+      "section": "airy",
+      "container": 1280,
+      "gutter": 30
+    },
+    "radius": {
+      "small": 2,
+      "medium": 4,
+      "large": 8,
+      "button": "rounded"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "flat",
+    "headerSurface": "light",
+    "footerSurface": "dark",
+    "heroOverlay": "none",
+    "imageShape": "square",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "split",
+    "eyebrow": "plain",
+    "texture": "none",
+    "buttonStyle": "arrow"
+  },
+  "components": {
+    "site-header": "split-cta",
+    "hero": "showcase",
+    "service-grid": "cards",
+    "project-portfolio": "list",
+    "stats": "photo",
+    "testimonials": "feature",
+    "cta": "split",
+    "content-section": "wide",
+    "features": "split-list",
+    "timeline": "vertical",
+    "faq": "split",
+    "listing": "spec-cards",
+    "posts-list": "list",
+    "team": "cards",
+    "service-areas": "panel",
+    "quote-form": "steps",
+    "contact-form": "split-with-info",
+    "certifications": "list",
+    "site-footer": "split-panel",
+    "entry-header": "photo"
+  }
+}

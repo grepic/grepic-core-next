@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "cleaning-evenshift",
+  "version": "1.0.0",
+  "name": "Evening Shift",
+  "description": "Commercial crews at night: graphite and mint, an empty office at full width and figures in the picture.",
+  "scope": "industry",
+  "industry": "cleaning",
+  "homeLayout": "evenshift",
+  "picture": "cleaning-office",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#ffffff",
+        "surface": "#f1f4f3",
+        "text": "#121a19",
+        "muted": "#4f5b59",
+        "primary": "#0e6b57",
+        "onPrimary": "#ffffff",
+        "accent": "#6ef0c8",
+        "onAccent": "#111111",
+        "border": "#d4d8d7",
+        "deep": "#101b1a",
+        "onDeep": "#ffffff",
+        "accentLight": "#6ef0c8"
+      },
+      "dark": {
+        "background": "#101817",
+        "surface": "#1a2422",
+        "text": "#f3f4f6",
+        "muted": "#aaaeaf",
+        "primary": "#6ef0c8",
+        "onPrimary": "#111111",
+        "accent": "#6ef0c8",
+        "onAccent": "#111111",
+        "border": "#3a4341",
+        "deep": "#090f0e",
+        "onDeep": "#ffffff",
+        "card": "#1a2422",
+        "accentLight": "#6ef0c8"
+      }
+    },
+    "font": {
+      "heading": "space-grotesk",
+      "body": "inter",
+      "baseSize": 16,
+      "scale": 1.31,
+      "headingWeight": 600,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "none",
+      "letterSpacing": -0.035,
+      "display": 1.25
+    },
+    "space": {
+      "unit": 4,
+      "section": "airy",
+      "container": 1360,
+      "gutter": 16
+    },
+    "radius": {
+      "small": 0,
+      "medium": 0,
+      "large": 0,
+      "button": "square"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "outlined",
+    "headerSurface": "dark",
+    "footerSurface": "dark",
+    "heroOverlay": "scrim",
+    "imageShape": "square",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "dark",
+    "sectionHead": "ruled",
+    "eyebrow": "mono",
+    "texture": "none",
+    "buttonStyle": "arrow"
+  },
+  "components": {
+    "site-header": "mega",
+    "hero": "angled",
+    "service-grid": "rows",
+    "project-portfolio": "mosaic",
+    "stats": "photo",
+    "testimonials": "quote-large",
+    "cta": "split",
+    "content-section": "image-left",
+    "features": "split-list",
+    "timeline": "horizontal",
+    "faq": "split",
+    "listing": "table",
+    "posts-list": "feature",
+    "team": "compact",
+    "service-areas": "columns",
+    "quote-form": "compact",
+    "contact-form": "split-with-info",
+    "certifications": "list",
+    "site-footer": "statement",
+    "entry-header": "photo"
+  }
+}

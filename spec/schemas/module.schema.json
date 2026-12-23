@@ -215,6 +215,13 @@
                 "public": {
                   "type": "boolean",
                   "description": "false = staff only, never rendered or exposed publicly."
+                },
+                "format": {
+                  "type": "string",
+                  "enum": [
+                    "money"
+                  ],
+                  "description": "money = shown with the currency sign."
                 }
               }
             }

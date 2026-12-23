@@ -1,9 +1,9 @@
 {
   "$schema": "../schemas/module.schema.json",
   "id": "quote-requests",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Quote requests",
-  "description": "Quote request form with service, project address, budget and timeline, saved as leads.",
+  "description": "Request form saved as leads. The industry decides what it asks for: service, address, budget and timeline, or a date and number of people.",
   "category": "leads",
   "status": "stable",
   "phase": 1,

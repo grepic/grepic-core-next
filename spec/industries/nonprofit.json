@@ -1,0 +1,1630 @@
+{
+  "$schema": "../schemas/industry-profile.schema.json",
+  "id": "nonprofit",
+  "version": "1.0.0",
+  "name": "Nonprofit Organizations",
+  "status": "ready",
+  "description": "Charities, food banks, community groups and foundations. Shows the work and where the money goes, converts with volunteers and contacts. Online donations are not part of it yet.",
+  "subIndustries": [
+    {
+      "id": "community",
+      "name": "Community organization",
+      "schemaOrg": "NGO",
+      "services": [
+        "Meals",
+        "Gardens",
+        "Classes"
+      ]
+    },
+    {
+      "id": "food-bank",
+      "name": "Food bank",
+      "schemaOrg": "NGO",
+      "services": [
+        "Pantry",
+        "Deliveries",
+        "School lunches"
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "Environment",
+      "schemaOrg": "NGO",
+      "services": [
+        "Tree planting",
+        "Clean-ups",
+        "Education"
+      ]
+    },
+    {
+      "id": "animal-rescue",
+      "name": "Animal rescue",
+      "schemaOrg": "AnimalShelter",
+      "services": [
+        "Adoption",
+        "Foster homes",
+        "Clinic"
+      ]
+    },
+    {
+      "id": "foundation",
+      "name": "Foundation",
+      "schemaOrg": "NGO",
+      "services": [
+        "Grants",
+        "Scholarships",
+        "Partnerships"
+      ]
+    }
+  ],
+  "modules": {
+    "recommended": [
+      "services",
+      "events",
+      "documents",
+      "projects",
+      "testimonials",
+      "team",
+      "certifications",
+      "faq",
+      "service-areas",
+      "leads",
+      "quote-requests",
+      "seo",
+      "local-seo",
+      "redirects",
+      "media-optimization",
+      "security",
+      "search",
+      "accessibility-tools"
+    ],
+    "optional": [
+      "careers",
+      "multilingual",
+      "analytics",
+      "external-api",
+      "job-applications"
+    ]
+  },
+  "fields": {
+    "service": [
+      {
+        "key": "who_can_come",
+        "label": "Who can come",
+        "type": "text"
+      },
+      {
+        "key": "hours",
+        "label": "Hours",
+        "type": "text"
+      }
+    ],
+    "project": [
+      {
+        "key": "people_helped",
+        "label": "People helped",
+        "type": "text"
+      }
+    ]
+  },
+  "designs": [
+    "nonprofit-gather",
+    "nonprofit-roots",
+    "nonprofit-beacon",
+    "nonprofit-kindred"
+  ],
+  "navigation": [
+    {
+      "label": "Programs",
+      "page": "services"
+    },
+    {
+      "label": "Stories",
+      "page": "projects"
+    },
+    {
+      "label": "Events",
+      "page": "events"
+    },
+    {
+      "label": "About",
+      "page": "about",
+      "children": [
+        {
+          "label": "Yearly reports",
+          "page": "documents"
+        },
+        {
+          "label": "Neighborhoods",
+          "page": "service-areas"
+        },
+        {
+          "label": "News",
+          "page": "news"
+        },
+        {
+          "label": "FAQ",
+          "page": "faq"
+        }
+      ]
+    },
+    {
+      "label": "Contact",
+      "page": "contact"
+    }
+  ],
+  "menus": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "description": "Main pages in one row, the rest under About.",
+      "items": [
+        {
+          "label": "Programs",
+          "page": "services"
+        },
+        {
+          "label": "Stories",
+          "page": "projects"
+        },
+        {
+          "label": "Events",
+          "page": "events"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "Yearly reports",
+              "page": "documents"
+            },
+            {
+              "label": "Neighborhoods",
+              "page": "service-areas"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            },
+            {
+              "label": "FAQ",
+              "page": "faq"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "mega",
+      "name": "Wide menu with services",
+      "description": "Services and other content open as a wide panel with live links to your content.",
+      "header": "mega",
+      "items": [
+        {
+          "label": "Programs",
+          "page": "services",
+          "source": "services"
+        },
+        {
+          "label": "Stories",
+          "page": "projects",
+          "source": "projects"
+        },
+        {
+          "label": "Events",
+          "page": "events"
+        },
+        {
+          "label": "Neighborhoods",
+          "page": "service-areas",
+          "source": "service-areas"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "Yearly reports",
+              "page": "documents"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            },
+            {
+              "label": "FAQ",
+              "page": "faq"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "short",
+      "name": "Short menu",
+      "description": "Four links for one-page and campaign sites.",
+      "items": [
+        {
+          "label": "Programs",
+          "page": "services"
+        },
+        {
+          "label": "Stories",
+          "page": "projects"
+        },
+        {
+          "label": "About",
+          "page": "about"
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    }
+  ],
+  "chrome": {
+    "topText": "Volunteers welcome every Saturday",
+    "ctaLabel": "Get involved",
+    "ctaPage": "quote",
+    "secondaryLabel": "Contact",
+    "secondaryPage": "contact",
+    "footerHeading": "Come once and see",
+    "footerText": "Food, trees, gardens and school supplies for our neighborhoods."
+  },
+  "labels": {
+    "services": "Programs",
+    "moreServices": "More programs",
+    "moreProjects": "More stories",
+    "serviceAreas": "Neighborhoods"
+  },
+  "quoteForm": {
+    "fields": [
+      "service",
+      "timeline"
+    ],
+    "labels": {
+      "service": "Where would you like to help?",
+      "timeline": "When do you have time?",
+      "message": "Tell us about yourself"
+    },
+    "timelines": [
+      "Weekdays",
+      "Weekends",
+      "Now and then",
+      "I need help myself"
+    ],
+    "submitLabel": "Count me in",
+    "heading": "Get involved",
+    "steps": [
+      "Where",
+      "When",
+      "About you"
+    ]
+  },
+  "pages": [
+    {
+      "slug": "",
+      "title": "Home",
+      "layouts": [
+        {
+          "id": "gather",
+          "name": "Gather",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Neighbors helping neighbors",
+                "heading": "There is room at the table",
+                "text": "We cook, plant and teach with people from seven neighborhoods.",
+                "primary": {
+                  "label": "Get involved",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "What we do",
+                  "url": "/services/"
+                },
+                "stats": [
+                  {
+                    "value": "38,000",
+                    "label": "meals shared"
+                  },
+                  {
+                    "value": "2,600",
+                    "label": "trees planted"
+                  },
+                  {
+                    "value": "410",
+                    "label": "volunteers"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "nonprofit-supper"
+              }
+            },
+            {
+              "component": "features",
+              "props": {
+                "eyebrow": "Get involved",
+                "heading": "Three ways to be part of it",
+                "items": [
+                  {
+                    "title": "Give time",
+                    "text": "Two hours on a Saturday make a difference.",
+                    "link": {
+                      "label": "Volunteer",
+                      "url": "/quote/"
+                    }
+                  },
+                  {
+                    "title": "Give things",
+                    "text": "Food, tools and school supplies we need now.",
+                    "link": {
+                      "label": "What we need",
+                      "url": "/faq/"
+                    }
+                  },
+                  {
+                    "title": "Get help",
+                    "text": "Hours, places and what to expect.",
+                    "link": {
+                      "label": "Find help",
+                      "url": "/services/"
+                    }
+                  }
+                ]
+              },
+              "media": {
+                "items": [
+                  "nonprofit-planting",
+                  "nonprofit-supplies",
+                  "nonprofit-pantry"
+                ]
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "About us",
+                "heading": "It began with a pot of soup",
+                "text": "Tell people how the organization began and who it serves.\n\nAdd your legal status and registration number so that donors can check it.",
+                "background": "surface",
+                "points": [
+                  "Led by volunteers",
+                  "Yearly report online",
+                  "English and Spanish"
+                ],
+                "link": {
+                  "label": "Our story",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "nonprofit-pantry"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "What we do",
+                "heading": "Small things, done every week",
+                "intro": "Food, trees, gardens and school supplies for our neighborhoods.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All programs",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "events-list",
+              "variant": "cards",
+              "props": {
+                "eyebrow": "Coming up",
+                "heading": "Join us",
+                "background": "surface",
+                "count": 3,
+                "link": {
+                  "label": "All events",
+                  "url": "/events/"
+                }
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "eyebrow": "Stories",
+                "heading": "What came of it",
+                "count": 5,
+                "link": {
+                  "label": "All stories",
+                  "url": "/projects/"
+                }
+              }
+            },
+            {
+              "component": "testimonials",
+              "variant": "quote-large",
+              "props": {
+                "eyebrow": "Voices",
+                "heading": "From people around the table",
+                "background": "dark",
+                "count": 1
+              }
+            },
+            {
+              "component": "posts-list",
+              "props": {
+                "eyebrow": "News",
+                "heading": "What we have been up to",
+                "count": 3,
+                "link": {
+                  "label": "All news",
+                  "url": "/news/"
+                }
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Two hours a month?",
+                "heading": "Come once and see",
+                "text": "We find a job that suits you, from carrying crates to calling people.",
+                "primary": {
+                  "label": "Get involved",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              },
+              "media": {
+                "image": "nonprofit-supper"
+              }
+            }
+          ]
+        },
+        {
+          "id": "roots",
+          "name": "Roots",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Trees and gardens",
+                "heading": "Plant something that outlives you",
+                "text": "Volunteers, shovels and a list of streets that need shade.",
+                "primary": {
+                  "label": "Join a planting day",
+                  "url": "/events/"
+                },
+                "secondary": {
+                  "label": "Our stories",
+                  "url": "/projects/"
+                },
+                "highlights": [
+                  "No experience needed",
+                  "Tools provided",
+                  "Children welcome"
+                ]
+              },
+              "media": {
+                "image": "nonprofit-planting"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "What we do",
+                "heading": "Small things, done every week",
+                "intro": "Food, trees, gardens and school supplies for our neighborhoods.",
+                "background": "surface",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All programs",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "variant": "split-list",
+              "props": {
+                "eyebrow": "Our way",
+                "heading": "How a project begins",
+                "items": [
+                  {
+                    "title": "We ask",
+                    "text": "People in the neighborhood know what is missing."
+                  },
+                  {
+                    "title": "We start small",
+                    "text": "One street, one school, one table."
+                  },
+                  {
+                    "title": "We stay",
+                    "text": "Trees need water and people need time."
+                  },
+                  {
+                    "title": "We report",
+                    "text": "You see what came of it."
+                  }
+                ]
+              },
+              "media": {
+                "image": "nonprofit-garden"
+              }
+            },
+            {
+              "component": "stats",
+              "props": {
+                "heading": "What we did together",
+                "items": [
+                  {
+                    "value": "38,000",
+                    "label": "meals shared"
+                  },
+                  {
+                    "value": "2,600",
+                    "label": "trees planted"
+                  },
+                  {
+                    "value": "410",
+                    "label": "volunteers"
+                  },
+                  {
+                    "value": "7",
+                    "label": "neighborhoods"
+                  }
+                ],
+                "sample": true,
+                "text": "Replace these sample figures with ones you can back up."
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "eyebrow": "Stories",
+                "heading": "What came of it",
+                "background": "surface",
+                "count": 3,
+                "link": {
+                  "label": "All stories",
+                  "url": "/projects/"
+                }
+              }
+            },
+            {
+              "component": "events-list",
+              "variant": "cards",
+              "props": {
+                "eyebrow": "Coming up",
+                "heading": "Join us",
+                "count": 3,
+                "link": {
+                  "label": "All events",
+                  "url": "/events/"
+                }
+              }
+            },
+            {
+              "component": "service-areas",
+              "props": {
+                "eyebrow": "Where we work",
+                "heading": "Neighborhoods we work in",
+                "intro": "Need us somewhere else? Tell us.",
+                "background": "surface",
+                "count": 12,
+                "link": {
+                  "label": "All neighborhoods",
+                  "url": "/service-areas/"
+                }
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Voices",
+                "heading": "From people around the table",
+                "count": 3
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Two hours a month?",
+                "heading": "Come once and see",
+                "text": "We find a job that suits you, from carrying crates to calling people.",
+                "primary": {
+                  "label": "Get involved",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "beacon",
+          "name": "Beacon",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Food for everyone",
+                "heading": "Nobody here goes to bed hungry",
+                "text": "That is the goal. Here is how you can help us get there.",
+                "primary": {
+                  "label": "Volunteer",
+                  "url": "/quote/"
+                },
+                "actions": [
+                  {
+                    "label": "I need food",
+                    "icon": "bag",
+                    "url": "/services/",
+                    "text": "Hours and places"
+                  },
+                  {
+                    "label": "I can help",
+                    "icon": "hand",
+                    "url": "/quote/",
+                    "text": "Shifts this week"
+                  },
+                  {
+                    "label": "I have food to give",
+                    "icon": "box",
+                    "url": "/faq/",
+                    "text": "What we take"
+                  }
+                ]
+              },
+              "media": {
+                "image": "nonprofit-pantry"
+              }
+            },
+            {
+              "component": "stats",
+              "props": {
+                "heading": "What we did together",
+                "background": "primary",
+                "items": [
+                  {
+                    "value": "38,000",
+                    "label": "meals shared"
+                  },
+                  {
+                    "value": "2,600",
+                    "label": "trees planted"
+                  },
+                  {
+                    "value": "410",
+                    "label": "volunteers"
+                  },
+                  {
+                    "value": "7",
+                    "label": "neighborhoods"
+                  }
+                ],
+                "sample": true,
+                "text": "Replace these sample figures with ones you can back up."
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "What we do",
+                "heading": "Small things, done every week",
+                "intro": "Food, trees, gardens and school supplies for our neighborhoods.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All programs",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "About us",
+                "heading": "It began with a pot of soup",
+                "text": "Tell people how the organization began and who it serves.\n\nAdd your legal status and registration number so that donors can check it.",
+                "background": "surface",
+                "points": [
+                  "Led by volunteers",
+                  "Yearly report online",
+                  "English and Spanish"
+                ],
+                "link": {
+                  "label": "Our story",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "nonprofit-supplies"
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "eyebrow": "Volunteering",
+                "heading": "From hello to your first shift",
+                "items": [
+                  {
+                    "title": "Write to us",
+                    "text": "Tell us what you like doing."
+                  },
+                  {
+                    "title": "Come to a short talk",
+                    "text": "Every second Tuesday, with coffee."
+                  },
+                  {
+                    "title": "Try one shift",
+                    "text": "No strings attached."
+                  },
+                  {
+                    "title": "Join the team",
+                    "text": "As often as your life allows."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "eyebrow": "Stories",
+                "heading": "What came of it",
+                "count": 3,
+                "link": {
+                  "label": "All stories",
+                  "url": "/projects/"
+                }
+              }
+            },
+            {
+              "component": "listing",
+              "variant": "rows",
+              "props": {
+                "eyebrow": "Yearly reports",
+                "heading": "Where the money goes",
+                "background": "surface",
+                "contentType": "document",
+                "perPage": 3,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "All reports",
+                  "url": "/documents/"
+                }
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "Before you join",
+                "count": 5
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Two hours a month?",
+                "heading": "Come once and see",
+                "text": "We find a job that suits you, from carrying crates to calling people.",
+                "primary": {
+                  "label": "Get involved",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "kindred",
+          "name": "Kindred",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Children and schools",
+                "heading": "A full backpack is a good start",
+                "text": "School supplies, homework help and someone who asks how the day was.",
+                "primary": {
+                  "label": "Get involved",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "Our programs",
+                  "url": "/services/"
+                },
+                "actions": [
+                  {
+                    "label": "Volunteer",
+                    "icon": "hand",
+                    "url": "/quote/"
+                  },
+                  {
+                    "label": "What we need",
+                    "icon": "box",
+                    "url": "/faq/"
+                  },
+                  {
+                    "label": "Come by",
+                    "icon": "calendar",
+                    "url": "/events/"
+                  }
+                ],
+                "stats": [
+                  {
+                    "value": "38,000",
+                    "label": "meals shared"
+                  },
+                  {
+                    "value": "2,600",
+                    "label": "trees planted"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "nonprofit-supplies",
+                "images": [
+                  "nonprofit-garden"
+                ]
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "What we do",
+                "heading": "Small things, done every week",
+                "intro": "Food, trees, gardens and school supplies for our neighborhoods.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All programs",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "eyebrow": "How we work",
+                "heading": "Why people trust us",
+                "background": "dark",
+                "items": [
+                  {
+                    "icon": "chart",
+                    "title": "Open books",
+                    "text": "Publish your yearly report and say where the money goes."
+                  },
+                  {
+                    "icon": "users",
+                    "title": "Run by neighbors",
+                    "text": "Most of us started as volunteers."
+                  },
+                  {
+                    "icon": "pin",
+                    "title": "Work you can visit",
+                    "text": "Come and see it on any open day."
+                  },
+                  {
+                    "icon": "heart",
+                    "title": "Everyone is welcome",
+                    "text": "Whether you need help or want to give it."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "features",
+              "props": {
+                "eyebrow": "Get involved",
+                "heading": "Three ways to be part of it",
+                "items": [
+                  {
+                    "title": "Give time",
+                    "text": "Two hours on a Saturday make a difference.",
+                    "link": {
+                      "label": "Volunteer",
+                      "url": "/quote/"
+                    }
+                  },
+                  {
+                    "title": "Give things",
+                    "text": "Food, tools and school supplies we need now.",
+                    "link": {
+                      "label": "What we need",
+                      "url": "/faq/"
+                    }
+                  },
+                  {
+                    "title": "Get help",
+                    "text": "Hours, places and what to expect.",
+                    "link": {
+                      "label": "Find help",
+                      "url": "/services/"
+                    }
+                  }
+                ]
+              },
+              "media": {
+                "items": [
+                  "nonprofit-planting",
+                  "nonprofit-supplies",
+                  "nonprofit-pantry"
+                ]
+              }
+            },
+            {
+              "component": "events-list",
+              "variant": "cards",
+              "props": {
+                "eyebrow": "Coming up",
+                "heading": "Join us",
+                "background": "surface",
+                "count": 3,
+                "link": {
+                  "label": "All events",
+                  "url": "/events/"
+                }
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Voices",
+                "heading": "From people around the table",
+                "count": 3
+              }
+            },
+            {
+              "component": "team",
+              "props": {
+                "eyebrow": "People",
+                "heading": "Who keeps it going",
+                "background": "surface",
+                "count": 4
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "Before you join",
+                "count": 5
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Two hours a month?",
+                "heading": "Come once and see",
+                "text": "We find a job that suits you, from carrying crates to calling people.",
+                "primary": {
+                  "label": "Get involved",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Small things, done every week",
+        "description": "Food, trees, gardens and school supplies for our neighborhoods."
+      }
+    },
+    {
+      "slug": "services",
+      "title": "Programs",
+      "layouts": [
+        {
+          "id": "grid",
+          "name": "Services and process",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Small things, done every week",
+                "intro": "Food, trees, gardens and school supplies for our neighborhoods.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "count": 24,
+                "showLink": true
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "heading": "From hello to your first shift",
+                "items": [
+                  {
+                    "title": "Write to us",
+                    "text": "Tell us what you like doing."
+                  },
+                  {
+                    "title": "Come to a short talk",
+                    "text": "Every second Tuesday, with coffee."
+                  },
+                  {
+                    "title": "Try one shift",
+                    "text": "No strings attached."
+                  },
+                  {
+                    "title": "Join the team",
+                    "text": "As often as your life allows."
+                  }
+                ],
+                "background": "surface"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Come once and see",
+                "primary": {
+                  "label": "Get involved",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Small things, done every week",
+        "description": "Food, trees, gardens and school supplies for our neighborhoods."
+      }
+    },
+    {
+      "slug": "projects",
+      "title": "Stories",
+      "layouts": [
+        {
+          "id": "portfolio",
+          "name": "Portfolio",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "What came of it",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "count": 24
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Come once and see",
+                "primary": {
+                  "label": "Get involved",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "What came of it",
+        "description": "Finished and current work with pictures and details."
+      }
+    },
+    {
+      "slug": "events",
+      "title": "Events",
+      "layouts": [
+        {
+          "id": "list",
+          "name": "Events by date",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Join us",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "events-list",
+              "variant": "list",
+              "props": {
+                "count": 24
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Come once and see",
+                "primary": {
+                  "label": "Get involved",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Join us",
+        "description": "Dates, times and places."
+      }
+    },
+    {
+      "slug": "documents",
+      "title": "Yearly reports",
+      "layouts": [
+        {
+          "id": "list",
+          "name": "Documents with search",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Where the money goes",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "listing",
+              "variant": "rows",
+              "props": {
+                "contentType": "document",
+                "perPage": 24,
+                "showSearch": true,
+                "showFilter": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Where the money goes",
+        "description": "Files to read and download."
+      }
+    },
+    {
+      "slug": "about",
+      "title": "About",
+      "layouts": [
+        {
+          "id": "story",
+          "name": "Story and team",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "It began with a pot of soup",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "content-section",
+              "variant": "image-right",
+              "props": {
+                "heading": "Our story",
+                "text": "Tell people how the organization began and who it serves.\n\nAdd your legal status and registration number so that donors can check it.",
+                "points": [
+                  "Led by volunteers",
+                  "Yearly report online",
+                  "English and Spanish"
+                ]
+              },
+              "media": {
+                "image": "nonprofit-planting"
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "heading": "Why people trust us",
+                "items": [
+                  {
+                    "icon": "chart",
+                    "title": "Open books",
+                    "text": "Publish your yearly report and say where the money goes."
+                  },
+                  {
+                    "icon": "users",
+                    "title": "Run by neighbors",
+                    "text": "Most of us started as volunteers."
+                  },
+                  {
+                    "icon": "pin",
+                    "title": "Work you can visit",
+                    "text": "Come and see it on any open day."
+                  },
+                  {
+                    "icon": "heart",
+                    "title": "Everyone is welcome",
+                    "text": "Whether you need help or want to give it."
+                  }
+                ],
+                "background": "surface"
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "heading": "From hello to your first shift",
+                "items": [
+                  {
+                    "title": "Write to us",
+                    "text": "Tell us what you like doing."
+                  },
+                  {
+                    "title": "Come to a short talk",
+                    "text": "Every second Tuesday, with coffee."
+                  },
+                  {
+                    "title": "Try one shift",
+                    "text": "No strings attached."
+                  },
+                  {
+                    "title": "Join the team",
+                    "text": "As often as your life allows."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "team",
+              "props": {
+                "heading": "Who keeps it going",
+                "background": "surface"
+              }
+            },
+            {
+              "component": "certifications",
+              "variant": "list",
+              "props": {
+                "heading": "Registration and audits"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Come once and see",
+                "primary": {
+                  "label": "Get involved",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "It began with a pot of soup",
+        "description": "Who we are and how we work."
+      }
+    },
+    {
+      "slug": "service-areas",
+      "title": "Neighborhoods",
+      "layouts": [
+        {
+          "id": "list",
+          "name": "List and map",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Neighborhoods we work in",
+                "intro": "Need us somewhere else? Tell us.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "service-areas",
+              "variant": "columns",
+              "props": {
+                "count": 60
+              }
+            },
+            {
+              "component": "map",
+              "variant": "card"
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Neighborhoods",
+        "description": "Need us somewhere else? Tell us."
+      }
+    },
+    {
+      "slug": "faq",
+      "title": "FAQ",
+      "layouts": [
+        {
+          "id": "accordion",
+          "name": "Accordion",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Before you join",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "faq",
+              "variant": "accordion",
+              "props": {
+                "count": 30
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Still have a question?",
+                "primary": {
+                  "label": "Contact us",
+                  "url": "/contact/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Questions and answers",
+        "description": "Answers to common questions."
+      }
+    },
+    {
+      "slug": "news",
+      "title": "News",
+      "layouts": [
+        {
+          "id": "cards",
+          "name": "Cards",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "What we have been up to",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "posts-list",
+              "variant": "cards",
+              "props": {
+                "count": 12
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "News and tips",
+        "description": "Articles and company news."
+      }
+    },
+    {
+      "slug": "contact",
+      "title": "Contact",
+      "layouts": [
+        {
+          "id": "split",
+          "name": "Form and details",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "split-with-info"
+            },
+            {
+              "component": "map",
+              "variant": "card"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "name": "Form, details and map",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "stacked"
+            },
+            {
+              "component": "business-info",
+              "variant": "card"
+            },
+            {
+              "component": "map",
+              "variant": "embed"
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Contact",
+        "description": "Phone, email, address and a contact form."
+      }
+    },
+    {
+      "slug": "quote",
+      "title": "Get involved",
+      "layouts": [
+        {
+          "id": "form",
+          "name": "Form",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Tell us how you would like to help",
+                "intro": "We find a job that suits you, from carrying crates to calling people.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "quote-form"
+            },
+            {
+              "component": "testimonials",
+              "variant": "cards",
+              "props": {
+                "count": 3,
+                "background": "surface"
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Get involved",
+        "description": "We find a job that suits you, from carrying crates to calling people."
+      }
+    }
+  ],
+  "conversionGoals": [
+    {
+      "id": "quote",
+      "label": "Get involved",
+      "primary": true,
+      "component": "quote-form"
+    },
+    {
+      "id": "call",
+      "label": "Phone call",
+      "component": "cta"
+    },
+    {
+      "id": "contact",
+      "label": "Contact form",
+      "component": "contact-form"
+    }
+  ],
+  "seo": {
+    "titlePattern": "{title} | {site}",
+    "keywords": [
+      "volunteer {city}",
+      "food pantry {city}",
+      "nonprofit {city}",
+      "community garden {city}"
+    ],
+    "localLandingPages": true,
+    "urlStructure": {
+      "service": "/services/{slug}/",
+      "project": "/projects/{slug}/",
+      "service_area": "/service-areas/{slug}/"
+    }
+  },
+  "structuredData": {
+    "organization": "NGO",
+    "contentTypes": {
+      "service": "Service",
+      "faq": "FAQPage",
+      "project": "CreativeWork",
+      "testimonial": "Review",
+      "event": "Event"
+    }
+  },
+  "integrations": [
+    {
+      "id": "search-console",
+      "name": "Google Search Console",
+      "purpose": "Site verification meta tag",
+      "status": "available"
+    },
+    {
+      "id": "webhooks",
+      "name": "Signed webhooks (Zapier, Make, own systems)",
+      "purpose": "Send every new lead to another tool",
+      "status": "available"
+    },
+    {
+      "id": "analytics",
+      "name": "Google Analytics 4, Tag Manager, Plausible",
+      "purpose": "Visits and conversions, after consent",
+      "status": "available"
+    },
+    {
+      "id": "google-business-profile",
+      "name": "Google Business Profile",
+      "purpose": "Reviews and map listing",
+      "status": "planned"
+    },
+    {
+      "id": "donorbox",
+      "name": "Donorbox, Givebutter, Stripe",
+      "purpose": "Online donations",
+      "status": "planned"
+    },
+    {
+      "id": "volgistics",
+      "name": "VolunteerHub, Volgistics",
+      "purpose": "Shifts and sign-ups",
+      "status": "planned"
+    }
+  ],
+  "demo": "demo/nonprofit.json"
+}

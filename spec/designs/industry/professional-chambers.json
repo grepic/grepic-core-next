@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "professional-chambers",
+  "version": "1.0.0",
+  "name": "Chambers",
+  "description": "A law library: oxblood and brass on ivory, a classic serif and practice areas set like a table of contents.",
+  "scope": "industry",
+  "industry": "professional",
+  "homeLayout": "chambers",
+  "picture": "professional-law",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#fcfaf5",
+        "surface": "#f3eee3",
+        "text": "#1f1816",
+        "muted": "#61554f",
+        "primary": "#6d1a22",
+        "onPrimary": "#ffffff",
+        "accent": "#b98f45",
+        "onAccent": "#140d04",
+        "border": "#d7d2c8",
+        "deep": "#2a1114",
+        "onDeep": "#ffffff",
+        "accentLight": "#b98f45"
+      },
+      "dark": {
+        "background": "#130809",
+        "surface": "#24191a",
+        "text": "#f3f4f6",
+        "muted": "#aba8aa",
+        "primary": "#aa7a7f",
+        "onPrimary": "#111111",
+        "accent": "#b98f45",
+        "onAccent": "#111111",
+        "border": "#43393a",
+        "deep": "#0b0505",
+        "onDeep": "#ffffff",
+        "card": "#24191a",
+        "accentLight": "#b98f45"
+      }
+    },
+    "font": {
+      "heading": "source-serif-4",
+      "body": "source-sans-3",
+      "baseSize": 18,
+      "scale": 1.31,
+      "headingWeight": 600,
+      "bodyWeight": 400,
+      "lineHeight": 1.7,
+      "headingCase": "none",
+      "letterSpacing": -0.015,
+      "display": 1.1
+    },
+    "space": {
+      "unit": 4,
+      "section": "airy",
+      "container": 1200,
+      "gutter": 34
+    },
+    "radius": {
+      "small": 0,
+      "medium": 0,
+      "large": 0,
+      "button": "square"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "flat",
+    "headerSurface": "light",
+    "footerSurface": "dark",
+    "heroOverlay": "none",
+    "imageShape": "square",
+    "sectionDivider": "line",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "split",
+    "eyebrow": "plain",
+    "texture": "none",
+    "buttonStyle": "underline"
+  },
+  "components": {
+    "site-header": "centered",
+    "hero": "split",
+    "service-grid": "numbered",
+    "project-portfolio": "list",
+    "stats": "split",
+    "testimonials": "quote-large",
+    "cta": "photo",
+    "content-section": "image-left",
+    "features": "split-list",
+    "timeline": "vertical",
+    "faq": "two-column",
+    "listing": "table",
+    "posts-list": "list",
+    "team": "portraits",
+    "service-areas": "columns",
+    "quote-form": "single",
+    "contact-form": "split-with-info",
+    "certifications": "list",
+    "site-footer": "columns",
+    "entry-header": "plain"
+  }
+}

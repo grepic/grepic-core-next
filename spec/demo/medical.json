@@ -1,0 +1,292 @@
+{
+  "version": "1.0.0",
+  "industry": "medical",
+  "notice": "Demo content for previews. Every item is marked as demo and the site shows a notice until it is removed. Sample reviews, certificates and figures are placeholders, not real claims.",
+  "items": [
+    {
+      "type": "service",
+      "title": "Checkups",
+      "order": 1,
+      "content": "A yearly visit with enough time for your questions.\n\nThis is sample text. Say who it is for, what it includes and how to get it.",
+      "excerpt": "A yearly visit with enough time for your questions.",
+      "fields": {
+        "summary": "A yearly visit with enough time for your questions.",
+        "icon": "stethoscope"
+      },
+      "terms": {
+        "service_category": [
+          "Everyday care"
+        ]
+      },
+      "media": "medical-exam"
+    },
+    {
+      "type": "service",
+      "title": "Dental care",
+      "order": 2,
+      "content": "Cleanings, fillings and gentle care for nervous patients.\n\nThis is sample text. Say who it is for, what it includes and how to get it.",
+      "excerpt": "Cleanings, fillings and gentle care for nervous patients.",
+      "fields": {
+        "summary": "Cleanings, fillings and gentle care for nervous patients.",
+        "icon": "tooth"
+      },
+      "terms": {
+        "service_category": [
+          "Dental"
+        ]
+      },
+      "media": "medical-dental"
+    },
+    {
+      "type": "service",
+      "title": "Children",
+      "order": 3,
+      "content": "From the first visit to school forms.\n\nThis is sample text. Say who it is for, what it includes and how to get it.",
+      "excerpt": "From the first visit to school forms.",
+      "fields": {
+        "summary": "From the first visit to school forms.",
+        "icon": "heart"
+      },
+      "terms": {
+        "service_category": [
+          "Everyday care"
+        ]
+      },
+      "media": "medical-waiting"
+    },
+    {
+      "type": "service",
+      "title": "Animal care",
+      "order": 4,
+      "content": "Vaccines, checkups and surgery for dogs, cats and small pets.\n\nThis is sample text. Say who it is for, what it includes and how to get it.",
+      "excerpt": "Vaccines, checkups and surgery for dogs, cats and small pets.",
+      "fields": {
+        "summary": "Vaccines, checkups and surgery for dogs, cats and small pets.",
+        "icon": "paw"
+      },
+      "terms": {
+        "service_category": [
+          "Animals"
+        ]
+      },
+      "media": "medical-vet"
+    },
+    {
+      "type": "service",
+      "title": "Same-day visits",
+      "order": 5,
+      "content": "A few places are kept free every morning.\n\nThis is sample text. Say who it is for, what it includes and how to get it.",
+      "excerpt": "A few places are kept free every morning.",
+      "fields": {
+        "summary": "A few places are kept free every morning.",
+        "icon": "clock"
+      },
+      "terms": {
+        "service_category": [
+          "Everyday care"
+        ]
+      },
+      "media": "medical-reception"
+    },
+    {
+      "type": "service",
+      "title": "Tests and screening",
+      "order": 6,
+      "content": "What we do in the office and where we send you for the rest.\n\nThis is sample text. Say who it is for, what it includes and how to get it.",
+      "excerpt": "What we do in the office and where we send you for the rest.",
+      "fields": {
+        "summary": "What we do in the office and where we send you for the rest.",
+        "icon": "flask"
+      },
+      "terms": {
+        "service_category": [
+          "Everyday care"
+        ]
+      },
+      "media": "medical-clinic"
+    },
+    {
+      "type": "testimonial",
+      "title": "Sample review 1",
+      "content": "This is a sample review that shows the layout. Replace it with words from a real customer who agreed to be quoted.",
+      "fields": {
+        "author_name": "Sample customer 1",
+        "author_role": "Replace before launch",
+        "rating": "5",
+        "source": "direct",
+        "consent": "1"
+      }
+    },
+    {
+      "type": "testimonial",
+      "title": "Sample review 2",
+      "content": "A short sample. Real reviews work best when they name the job and the result.",
+      "fields": {
+        "author_name": "Sample customer 2",
+        "author_role": "Replace before launch",
+        "rating": "5",
+        "source": "direct",
+        "consent": "1"
+      }
+    },
+    {
+      "type": "testimonial",
+      "title": "Sample review 3",
+      "content": "Sample text in the length of a typical review, so you can see how the design handles two or three sentences. Replace it before launch.",
+      "fields": {
+        "author_name": "Sample customer 3",
+        "author_role": "Replace before launch",
+        "rating": "5",
+        "source": "direct",
+        "consent": "1"
+      }
+    },
+    {
+      "type": "testimonial",
+      "title": "Sample review 4",
+      "content": "One more sample review for the wall layout.",
+      "fields": {
+        "author_name": "Sample customer 4",
+        "author_role": "Replace before launch",
+        "rating": "5",
+        "source": "direct",
+        "consent": "1"
+      }
+    },
+    {
+      "type": "certification",
+      "title": "Sample: state license",
+      "content": "Replace with your real document.",
+      "fields": {
+        "issuer": "Replace with the issuer",
+        "number": "SAMPLE"
+      }
+    },
+    {
+      "type": "certification",
+      "title": "Sample: board certification",
+      "content": "Replace with your real document.",
+      "fields": {
+        "issuer": "Replace with the issuer",
+        "number": "SAMPLE"
+      }
+    },
+    {
+      "type": "certification",
+      "title": "Sample: professional association",
+      "content": "Replace with your real document.",
+      "fields": {
+        "issuer": "Replace with the issuer",
+        "number": "SAMPLE"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: family doctor",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Family doctor"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: dentist",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Dentist"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: veterinarian",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Veterinarian"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: front desk",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Front desk"
+      }
+    },
+    {
+      "type": "faq",
+      "title": "Are you taking new patients?",
+      "order": 1,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "What should I bring to my first visit?",
+      "order": 2,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "Which insurance do you accept?",
+      "order": 3,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "What if I need to cancel?",
+      "order": 4,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "What should I do in an emergency?",
+      "order": 5,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "post",
+      "title": "Questions worth asking at a checkup",
+      "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
+      "excerpt": "A sample article that shows the layout. Replace it with your own.",
+      "media": "medical-exam"
+    },
+    {
+      "type": "post",
+      "title": "Your first visit with a new dentist",
+      "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
+      "excerpt": "A sample article that shows the layout. Replace it with your own.",
+      "media": "medical-dental"
+    },
+    {
+      "type": "post",
+      "title": "Getting a cat into the carrier",
+      "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
+      "excerpt": "A sample article that shows the layout. Replace it with your own.",
+      "media": "medical-vet"
+    }
+  ]
+}

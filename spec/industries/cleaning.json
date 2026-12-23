@@ -1,0 +1,1501 @@
+{
+  "$schema": "../schemas/industry-profile.schema.json",
+  "id": "cleaning",
+  "version": "1.0.0",
+  "name": "Cleaning & Restoration",
+  "status": "ready",
+  "description": "Home and office cleaners, window washers and restoration crews. Builds trust before handing over the keys, converts with quotes and emergency calls.",
+  "subIndustries": [
+    {
+      "id": "house-cleaning",
+      "name": "House cleaning",
+      "schemaOrg": "LocalBusiness",
+      "services": [
+        "Weekly cleaning",
+        "Deep cleaning",
+        "Move-out cleaning"
+      ]
+    },
+    {
+      "id": "commercial-cleaning",
+      "name": "Commercial cleaning",
+      "schemaOrg": "LocalBusiness",
+      "services": [
+        "Offices",
+        "Shops",
+        "Floor care"
+      ]
+    },
+    {
+      "id": "restoration",
+      "name": "Water and fire restoration",
+      "schemaOrg": "LocalBusiness",
+      "services": [
+        "Water damage",
+        "Smoke",
+        "Mold"
+      ]
+    },
+    {
+      "id": "window-cleaning",
+      "name": "Window cleaning",
+      "schemaOrg": "LocalBusiness",
+      "services": [
+        "Homes",
+        "Shop fronts",
+        "Gutters"
+      ]
+    }
+  ],
+  "modules": {
+    "recommended": [
+      "services",
+      "projects",
+      "testimonials",
+      "team",
+      "certifications",
+      "faq",
+      "service-areas",
+      "leads",
+      "quote-requests",
+      "seo",
+      "local-seo",
+      "redirects",
+      "media-optimization",
+      "security",
+      "search",
+      "accessibility-tools"
+    ],
+    "optional": [
+      "careers",
+      "documents",
+      "equipment",
+      "multilingual",
+      "analytics",
+      "external-api",
+      "job-applications"
+    ]
+  },
+  "fields": {
+    "service": [
+      {
+        "key": "frequency",
+        "label": "How often",
+        "type": "text"
+      },
+      {
+        "key": "supplies_included",
+        "label": "Supplies included",
+        "type": "checkbox"
+      }
+    ],
+    "project": [
+      {
+        "key": "surface",
+        "label": "Surface",
+        "type": "text"
+      },
+      {
+        "key": "area_cleaned",
+        "label": "Area (sq ft)",
+        "type": "number"
+      }
+    ]
+  },
+  "designs": [
+    "cleaning-freshwater",
+    "cleaning-firstcall",
+    "cleaning-daylight",
+    "cleaning-evenshift"
+  ],
+  "navigation": [
+    {
+      "label": "Services",
+      "page": "services"
+    },
+    {
+      "label": "Our work",
+      "page": "projects"
+    },
+    {
+      "label": "About",
+      "page": "about",
+      "children": [
+        {
+          "label": "Service areas",
+          "page": "service-areas"
+        },
+        {
+          "label": "FAQ",
+          "page": "faq"
+        },
+        {
+          "label": "News",
+          "page": "news"
+        }
+      ]
+    },
+    {
+      "label": "Contact",
+      "page": "contact"
+    }
+  ],
+  "menus": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "description": "Main pages in one row, the rest under About.",
+      "items": [
+        {
+          "label": "Services",
+          "page": "services"
+        },
+        {
+          "label": "Our work",
+          "page": "projects"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "Service areas",
+              "page": "service-areas"
+            },
+            {
+              "label": "FAQ",
+              "page": "faq"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "mega",
+      "name": "Wide menu with services",
+      "description": "Services and other content open as a wide panel with live links to your content.",
+      "header": "mega",
+      "items": [
+        {
+          "label": "Services",
+          "page": "services",
+          "source": "services"
+        },
+        {
+          "label": "Our work",
+          "page": "projects"
+        },
+        {
+          "label": "Service areas",
+          "page": "service-areas",
+          "source": "service-areas"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "FAQ",
+              "page": "faq"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "short",
+      "name": "Short menu",
+      "description": "Four links for one-page and campaign sites.",
+      "items": [
+        {
+          "label": "Services",
+          "page": "services"
+        },
+        {
+          "label": "Our work",
+          "page": "projects"
+        },
+        {
+          "label": "About",
+          "page": "about"
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    }
+  ],
+  "chrome": {
+    "topText": "Homes, offices and water damage",
+    "ctaLabel": "Get a quote",
+    "ctaPage": "quote",
+    "secondaryLabel": "Contact",
+    "secondaryPage": "contact",
+    "footerHeading": "Come home to a clean house",
+    "footerText": "Homes, offices and the bad days when a pipe bursts."
+  },
+  "labels": {
+    "moreProjects": "More jobs"
+  },
+  "quoteForm": {
+    "fields": [
+      "service",
+      "address",
+      "timeline"
+    ],
+    "labels": {
+      "address": "Address or area",
+      "timeline": "When should we start?",
+      "message": "Rooms, pets and anything special"
+    },
+    "timelines": [
+      "It is an emergency",
+      "This week",
+      "Within a month",
+      "Just planning"
+    ],
+    "submitLabel": "Get my price",
+    "steps": [
+      "The job",
+      "Place and time",
+      "About you"
+    ],
+    "heading": "Get a quote"
+  },
+  "pages": [
+    {
+      "slug": "",
+      "title": "Home",
+      "layouts": [
+        {
+          "id": "freshwater",
+          "name": "Freshwater",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Home and office cleaning",
+                "heading": "Walk in and breathe out",
+                "text": "Regular cleaning by the same small crew, on the day you choose.",
+                "primary": {
+                  "label": "Get a quote",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "What is included",
+                  "url": "/services/"
+                },
+                "highlights": [
+                  "Same crew each time",
+                  "Supplies included"
+                ]
+              },
+              "media": {
+                "image": "cleaning-supplies"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Services",
+                "heading": "Clean, dry and back to normal",
+                "intro": "Homes, offices and the bad days when a pipe bursts.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "eyebrow": "Why us",
+                "heading": "Reasons people keep us",
+                "background": "surface",
+                "items": [
+                  {
+                    "icon": "users",
+                    "title": "The same crew",
+                    "text": "People you know, with a key you can trust them with."
+                  },
+                  {
+                    "icon": "check",
+                    "title": "A checklist you see",
+                    "text": "You get the list with every visit."
+                  },
+                  {
+                    "icon": "leaf",
+                    "title": "Products you can ask about",
+                    "text": "Tell us about pets, children and allergies."
+                  },
+                  {
+                    "icon": "clock",
+                    "title": "On time or we call",
+                    "text": "No waiting by the window."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "before-after",
+              "props": {
+                "eyebrow": "Before and after",
+                "heading": "Drag to see the difference"
+              },
+              "media": {
+                "before": "cleaning-before",
+                "after": "cleaning-after"
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "eyebrow": "How it works",
+                "heading": "Four steps to a clean place",
+                "background": "surface",
+                "items": [
+                  {
+                    "title": "Tell us about the place",
+                    "text": "Rooms, floors, pets and what bothers you most."
+                  },
+                  {
+                    "title": "Fixed price",
+                    "text": "By phone for homes, after a walk-through for offices."
+                  },
+                  {
+                    "title": "First clean",
+                    "text": "A longer visit to get everything to the same level."
+                  },
+                  {
+                    "title": "Keep it that way",
+                    "text": "Change the day or the list whenever you like."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Reviews",
+                "heading": "What customers say after we leave",
+                "count": 3
+              }
+            },
+            {
+              "component": "service-areas",
+              "props": {
+                "eyebrow": "Service area",
+                "heading": "Where our crews drive",
+                "intro": "Not on the list? Ask, we may already have a crew nearby.",
+                "background": "surface",
+                "count": 12,
+                "link": {
+                  "label": "All service areas",
+                  "url": "/service-areas/"
+                }
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "Before the first visit",
+                "count": 5
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Ready for a clean place?",
+                "heading": "Come home to a clean house",
+                "text": "Two minutes for the form, a price the same day if you promise that.",
+                "primary": {
+                  "label": "Get a quote",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "firstcall",
+          "name": "First Call",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Water, fire and storm damage",
+                "heading": "Water in the house? Call now.",
+                "text": "We stop the damage, dry the building and document everything for your insurer.",
+                "highlights": [
+                  "Pumps and dryers on the truck",
+                  "Photos for your claim"
+                ]
+              },
+              "media": {
+                "image": "cleaning-water"
+              }
+            },
+            {
+              "component": "features",
+              "props": {
+                "eyebrow": "Start here",
+                "heading": "What needs cleaning?",
+                "background": "surface",
+                "items": [
+                  {
+                    "title": "My home",
+                    "text": "Regular cleaning or one good scrub.",
+                    "link": {
+                      "label": "Home cleaning",
+                      "url": "/services/"
+                    }
+                  },
+                  {
+                    "title": "My business",
+                    "text": "Offices, shops and clinics after closing time.",
+                    "link": {
+                      "label": "Ask for a walk-through",
+                      "url": "/quote/"
+                    }
+                  },
+                  {
+                    "title": "Water, smoke or mold",
+                    "text": "Turn off the water, then call us.",
+                    "link": {
+                      "label": "What to do now",
+                      "url": "/contact/"
+                    }
+                  }
+                ]
+              },
+              "media": {
+                "items": [
+                  "cleaning-supplies",
+                  "cleaning-office",
+                  "cleaning-water"
+                ]
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Services",
+                "heading": "Clean, dry and back to normal",
+                "intro": "Homes, offices and the bad days when a pipe bursts.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "eyebrow": "How it works",
+                "heading": "Four steps to a clean place",
+                "background": "dark",
+                "items": [
+                  {
+                    "title": "Tell us about the place",
+                    "text": "Rooms, floors, pets and what bothers you most."
+                  },
+                  {
+                    "title": "Fixed price",
+                    "text": "By phone for homes, after a walk-through for offices."
+                  },
+                  {
+                    "title": "First clean",
+                    "text": "A longer visit to get everything to the same level."
+                  },
+                  {
+                    "title": "Keep it that way",
+                    "text": "Change the day or the list whenever you like."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "stats",
+              "props": {
+                "heading": "Our work in numbers",
+                "items": [
+                  {
+                    "value": "1,900",
+                    "label": "homes cleaned"
+                  },
+                  {
+                    "value": "45",
+                    "label": "offices every week"
+                  },
+                  {
+                    "value": "60 min",
+                    "label": "average arrival for water damage"
+                  },
+                  {
+                    "value": "11",
+                    "label": "years in business"
+                  }
+                ],
+                "sample": true,
+                "text": "Replace these sample figures with ones you can back up."
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "eyebrow": "Our work",
+                "heading": "Places we have left shining",
+                "background": "surface",
+                "count": 3,
+                "link": {
+                  "label": "All jobs",
+                  "url": "/projects/"
+                }
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Reviews",
+                "heading": "What customers say after we leave",
+                "count": 3
+              }
+            },
+            {
+              "component": "service-areas",
+              "props": {
+                "eyebrow": "Service area",
+                "heading": "Where our crews drive",
+                "intro": "Not on the list? Ask, we may already have a crew nearby.",
+                "background": "surface",
+                "count": 12,
+                "link": {
+                  "label": "All service areas",
+                  "url": "/service-areas/"
+                }
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "Before the first visit",
+                "count": 5
+              }
+            }
+          ]
+        },
+        {
+          "id": "daylight",
+          "name": "Daylight",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Friendly home cleaners",
+                "heading": "Your weekend, minus the vacuum",
+                "text": "We clean. You go outside.",
+                "primary": {
+                  "label": "Pick a day",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "Meet the crew",
+                  "url": "/about/"
+                },
+                "actions": [
+                  {
+                    "label": "Every week",
+                    "icon": "calendar",
+                    "url": "/quote/"
+                  },
+                  {
+                    "label": "Just once",
+                    "icon": "sparkle",
+                    "url": "/quote/"
+                  },
+                  {
+                    "label": "Moving out",
+                    "icon": "box",
+                    "url": "/services/"
+                  }
+                ],
+                "stats": [
+                  {
+                    "value": "1,900",
+                    "label": "homes cleaned"
+                  },
+                  {
+                    "value": "45",
+                    "label": "offices every week"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "cleaning-windows",
+                "images": [
+                  "cleaning-supplies"
+                ]
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Services",
+                "heading": "Clean, dry and back to normal",
+                "intro": "Homes, offices and the bad days when a pipe bursts.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "variant": "split-list",
+              "props": {
+                "eyebrow": "Our checklist",
+                "heading": "How we clean a room",
+                "background": "surface",
+                "items": [
+                  {
+                    "title": "Top to bottom",
+                    "text": "Dust falls, so floors come last."
+                  },
+                  {
+                    "title": "Kitchen and bathroom",
+                    "text": "Grease, lime and the corners you never see."
+                  },
+                  {
+                    "title": "Handles and switches",
+                    "text": "The things everybody touches."
+                  },
+                  {
+                    "title": "A last look",
+                    "text": "The crew lead checks the list before leaving."
+                  }
+                ]
+              },
+              "media": {
+                "image": "cleaning-supplies"
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Reviews",
+                "heading": "What customers say after we leave",
+                "count": 3
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "About us",
+                "heading": "We treat your keys like our own",
+                "text": "Tell customers who comes into their home and how you choose and train the crew.\n\nMention insurance and background checks only if you have them.",
+                "background": "surface",
+                "points": [
+                  "Own staff, no day labor",
+                  "Supplies included",
+                  "Pause any time"
+                ],
+                "link": {
+                  "label": "Meet the crew",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "cleaning-windows"
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "eyebrow": "How it works",
+                "heading": "Four steps to a clean place",
+                "items": [
+                  {
+                    "title": "Tell us about the place",
+                    "text": "Rooms, floors, pets and what bothers you most."
+                  },
+                  {
+                    "title": "Fixed price",
+                    "text": "By phone for homes, after a walk-through for offices."
+                  },
+                  {
+                    "title": "First clean",
+                    "text": "A longer visit to get everything to the same level."
+                  },
+                  {
+                    "title": "Keep it that way",
+                    "text": "Change the day or the list whenever you like."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "posts-list",
+              "props": {
+                "eyebrow": "Tips",
+                "heading": "Stains, floors and other small wars",
+                "background": "surface",
+                "count": 3,
+                "link": {
+                  "label": "All articles",
+                  "url": "/news/"
+                }
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "Before the first visit",
+                "count": 5
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Ready for a clean place?",
+                "heading": "Come home to a clean house",
+                "text": "Two minutes for the form, a price the same day if you promise that.",
+                "primary": {
+                  "label": "Get a quote",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "evenshift",
+          "name": "Evening Shift",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Commercial cleaning",
+                "heading": "Clean by the time you open",
+                "text": "Offices, clinics and shops cleaned at night with a checklist you can read in the morning.",
+                "primary": {
+                  "label": "Ask for a walk-through",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "Our services",
+                  "url": "/services/"
+                },
+                "stats": [
+                  {
+                    "value": "1,900",
+                    "label": "homes cleaned"
+                  },
+                  {
+                    "value": "45",
+                    "label": "offices every week"
+                  },
+                  {
+                    "value": "60 min",
+                    "label": "average arrival for water damage"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "cleaning-office"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Services",
+                "heading": "Clean, dry and back to normal",
+                "intro": "Homes, offices and the bad days when a pipe bursts.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "About us",
+                "heading": "We treat your keys like our own",
+                "text": "Tell customers who comes into their home and how you choose and train the crew.\n\nMention insurance and background checks only if you have them.",
+                "points": [
+                  "Own staff, no day labor",
+                  "Supplies included",
+                  "Pause any time"
+                ],
+                "link": {
+                  "label": "Meet the crew",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "cleaning-after"
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "eyebrow": "Why us",
+                "heading": "Reasons people keep us",
+                "background": "dark",
+                "items": [
+                  {
+                    "icon": "users",
+                    "title": "The same crew",
+                    "text": "People you know, with a key you can trust them with."
+                  },
+                  {
+                    "icon": "check",
+                    "title": "A checklist you see",
+                    "text": "You get the list with every visit."
+                  },
+                  {
+                    "icon": "leaf",
+                    "title": "Products you can ask about",
+                    "text": "Tell us about pets, children and allergies."
+                  },
+                  {
+                    "icon": "clock",
+                    "title": "On time or we call",
+                    "text": "No waiting by the window."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "eyebrow": "Our work",
+                "heading": "Places we have left shining",
+                "count": 5,
+                "link": {
+                  "label": "All jobs",
+                  "url": "/projects/"
+                }
+              }
+            },
+            {
+              "component": "stats",
+              "props": {
+                "heading": "Our work in numbers",
+                "items": [
+                  {
+                    "value": "1,900",
+                    "label": "homes cleaned"
+                  },
+                  {
+                    "value": "45",
+                    "label": "offices every week"
+                  },
+                  {
+                    "value": "60 min",
+                    "label": "average arrival for water damage"
+                  },
+                  {
+                    "value": "11",
+                    "label": "years in business"
+                  }
+                ],
+                "sample": true,
+                "text": "Replace these sample figures with ones you can back up."
+              },
+              "media": {
+                "image": "cleaning-office"
+              }
+            },
+            {
+              "component": "testimonials",
+              "variant": "quote-large",
+              "props": {
+                "eyebrow": "Reviews",
+                "heading": "What customers say after we leave",
+                "count": 1
+              }
+            },
+            {
+              "component": "certifications",
+              "props": {
+                "heading": "Insurance and training",
+                "background": "surface"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Ready for a clean place?",
+                "heading": "Come home to a clean house",
+                "text": "Two minutes for the form, a price the same day if you promise that.",
+                "primary": {
+                  "label": "Get a quote",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              },
+              "media": {
+                "image": "cleaning-windows"
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Clean, dry and back to normal",
+        "description": "Homes, offices and the bad days when a pipe bursts."
+      }
+    },
+    {
+      "slug": "services",
+      "title": "Services",
+      "layouts": [
+        {
+          "id": "grid",
+          "name": "Services and process",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Clean, dry and back to normal",
+                "intro": "Homes, offices and the bad days when a pipe bursts.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "count": 24,
+                "showLink": true
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "heading": "Four steps to a clean place",
+                "items": [
+                  {
+                    "title": "Tell us about the place",
+                    "text": "Rooms, floors, pets and what bothers you most."
+                  },
+                  {
+                    "title": "Fixed price",
+                    "text": "By phone for homes, after a walk-through for offices."
+                  },
+                  {
+                    "title": "First clean",
+                    "text": "A longer visit to get everything to the same level."
+                  },
+                  {
+                    "title": "Keep it that way",
+                    "text": "Change the day or the list whenever you like."
+                  }
+                ],
+                "background": "surface"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Come home to a clean house",
+                "primary": {
+                  "label": "Get a quote",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Clean, dry and back to normal",
+        "description": "Homes, offices and the bad days when a pipe bursts."
+      }
+    },
+    {
+      "slug": "projects",
+      "title": "Our work",
+      "layouts": [
+        {
+          "id": "portfolio",
+          "name": "Portfolio",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Places we have left shining",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "count": 24
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Come home to a clean house",
+                "primary": {
+                  "label": "Get a quote",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Places we have left shining",
+        "description": "Finished and current work with pictures and details."
+      }
+    },
+    {
+      "slug": "about",
+      "title": "About",
+      "layouts": [
+        {
+          "id": "story",
+          "name": "Story and team",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "We treat your keys like our own",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "content-section",
+              "variant": "image-right",
+              "props": {
+                "heading": "Our story",
+                "text": "Tell customers who comes into their home and how you choose and train the crew.\n\nMention insurance and background checks only if you have them.",
+                "points": [
+                  "Own staff, no day labor",
+                  "Supplies included",
+                  "Pause any time"
+                ]
+              },
+              "media": {
+                "image": "cleaning-office"
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "heading": "Reasons people keep us",
+                "items": [
+                  {
+                    "icon": "users",
+                    "title": "The same crew",
+                    "text": "People you know, with a key you can trust them with."
+                  },
+                  {
+                    "icon": "check",
+                    "title": "A checklist you see",
+                    "text": "You get the list with every visit."
+                  },
+                  {
+                    "icon": "leaf",
+                    "title": "Products you can ask about",
+                    "text": "Tell us about pets, children and allergies."
+                  },
+                  {
+                    "icon": "clock",
+                    "title": "On time or we call",
+                    "text": "No waiting by the window."
+                  }
+                ],
+                "background": "surface"
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "heading": "Four steps to a clean place",
+                "items": [
+                  {
+                    "title": "Tell us about the place",
+                    "text": "Rooms, floors, pets and what bothers you most."
+                  },
+                  {
+                    "title": "Fixed price",
+                    "text": "By phone for homes, after a walk-through for offices."
+                  },
+                  {
+                    "title": "First clean",
+                    "text": "A longer visit to get everything to the same level."
+                  },
+                  {
+                    "title": "Keep it that way",
+                    "text": "Change the day or the list whenever you like."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "team",
+              "props": {
+                "heading": "The team",
+                "background": "surface"
+              }
+            },
+            {
+              "component": "certifications",
+              "variant": "list",
+              "props": {
+                "heading": "Insurance and training"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Come home to a clean house",
+                "primary": {
+                  "label": "Get a quote",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "We treat your keys like our own",
+        "description": "Who we are and how we work."
+      }
+    },
+    {
+      "slug": "service-areas",
+      "title": "Service areas",
+      "layouts": [
+        {
+          "id": "list",
+          "name": "List and map",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Where our crews drive",
+                "intro": "Not on the list? Ask, we may already have a crew nearby.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "service-areas",
+              "variant": "columns",
+              "props": {
+                "count": 60
+              }
+            },
+            {
+              "component": "map",
+              "variant": "card"
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Service areas",
+        "description": "Not on the list? Ask, we may already have a crew nearby."
+      }
+    },
+    {
+      "slug": "faq",
+      "title": "FAQ",
+      "layouts": [
+        {
+          "id": "accordion",
+          "name": "Accordion",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Before the first visit",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "faq",
+              "variant": "accordion",
+              "props": {
+                "count": 30
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Still have a question?",
+                "primary": {
+                  "label": "Contact us",
+                  "url": "/contact/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Questions and answers",
+        "description": "Answers to common questions."
+      }
+    },
+    {
+      "slug": "news",
+      "title": "News",
+      "layouts": [
+        {
+          "id": "cards",
+          "name": "Cards",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Stains, floors and other small wars",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "posts-list",
+              "variant": "cards",
+              "props": {
+                "count": 12
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "News and tips",
+        "description": "Articles and company news."
+      }
+    },
+    {
+      "slug": "contact",
+      "title": "Contact",
+      "layouts": [
+        {
+          "id": "split",
+          "name": "Form and details",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "split-with-info"
+            },
+            {
+              "component": "map",
+              "variant": "card"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "name": "Form, details and map",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "stacked"
+            },
+            {
+              "component": "business-info",
+              "variant": "card"
+            },
+            {
+              "component": "map",
+              "variant": "embed"
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Contact",
+        "description": "Phone, email, address and a contact form."
+      }
+    },
+    {
+      "slug": "quote",
+      "title": "Get a quote",
+      "layouts": [
+        {
+          "id": "form",
+          "name": "Form",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Tell us about the rooms",
+                "intro": "Two minutes for the form, a price the same day if you promise that.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "quote-form"
+            },
+            {
+              "component": "testimonials",
+              "variant": "cards",
+              "props": {
+                "count": 3,
+                "background": "surface"
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Get a quote",
+        "description": "Two minutes for the form, a price the same day if you promise that."
+      }
+    }
+  ],
+  "conversionGoals": [
+    {
+      "id": "quote",
+      "label": "Get a quote",
+      "primary": true,
+      "component": "quote-form"
+    },
+    {
+      "id": "call",
+      "label": "Phone call",
+      "component": "cta"
+    },
+    {
+      "id": "contact",
+      "label": "Contact form",
+      "component": "contact-form"
+    }
+  ],
+  "seo": {
+    "titlePattern": "{title} | {site} – {city} cleaning",
+    "keywords": [
+      "house cleaning {city}",
+      "office cleaning {city}",
+      "water damage restoration {city}",
+      "window washing {city}"
+    ],
+    "localLandingPages": true,
+    "urlStructure": {
+      "service": "/services/{slug}/",
+      "project": "/projects/{slug}/",
+      "service_area": "/service-areas/{slug}/"
+    }
+  },
+  "structuredData": {
+    "organization": "LocalBusiness",
+    "contentTypes": {
+      "service": "Service",
+      "faq": "FAQPage",
+      "project": "CreativeWork",
+      "testimonial": "Review"
+    }
+  },
+  "integrations": [
+    {
+      "id": "search-console",
+      "name": "Google Search Console",
+      "purpose": "Site verification meta tag",
+      "status": "available"
+    },
+    {
+      "id": "webhooks",
+      "name": "Signed webhooks (Zapier, Make, own systems)",
+      "purpose": "Send every new lead to another tool",
+      "status": "available"
+    },
+    {
+      "id": "analytics",
+      "name": "Google Analytics 4, Tag Manager, Plausible",
+      "purpose": "Visits and conversions, after consent",
+      "status": "available"
+    },
+    {
+      "id": "google-business-profile",
+      "name": "Google Business Profile",
+      "purpose": "Reviews and map listing",
+      "status": "planned"
+    },
+    {
+      "id": "jobber",
+      "name": "Jobber, Housecall Pro, ZenMaid",
+      "purpose": "Hand new requests to the scheduling tool",
+      "status": "planned"
+    },
+    {
+      "id": "xactimate",
+      "name": "Xactimate",
+      "purpose": "Restoration estimates for insurers",
+      "status": "planned"
+    }
+  ],
+  "demo": "demo/cleaning.json"
+}

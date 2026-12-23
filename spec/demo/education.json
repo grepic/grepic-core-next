@@ -1,0 +1,452 @@
+{
+  "version": "1.0.0",
+  "industry": "education",
+  "notice": "Demo content for previews. Every item is marked as demo and the site shows a notice until it is removed. Sample reviews, certificates and figures are placeholders, not real claims.",
+  "items": [
+    {
+      "type": "service",
+      "title": "Science and engineering",
+      "order": 1,
+      "content": "Labs open late and teachers who build things.\n\nThis is sample text. Say who it is for, what it includes and how to get it.",
+      "excerpt": "Labs open late and teachers who build things.",
+      "fields": {
+        "summary": "Labs open late and teachers who build things.",
+        "icon": "flask"
+      },
+      "terms": {
+        "service_category": [
+          "Programs"
+        ]
+      },
+      "media": "education-lab"
+    },
+    {
+      "type": "service",
+      "title": "Business and economics",
+      "order": 2,
+      "content": "Real cases, real companies and a first internship.\n\nThis is sample text. Say who it is for, what it includes and how to get it.",
+      "excerpt": "Real cases, real companies and a first internship.",
+      "fields": {
+        "summary": "Real cases, real companies and a first internship.",
+        "icon": "chart"
+      },
+      "terms": {
+        "service_category": [
+          "Programs"
+        ]
+      },
+      "media": "education-lecture"
+    },
+    {
+      "type": "service",
+      "title": "Teaching",
+      "order": 3,
+      "content": "Classroom practice from the first semester.\n\nThis is sample text. Say who it is for, what it includes and how to get it.",
+      "excerpt": "Classroom practice from the first semester.",
+      "fields": {
+        "summary": "Classroom practice from the first semester.",
+        "icon": "book"
+      },
+      "terms": {
+        "service_category": [
+          "Programs"
+        ]
+      },
+      "media": "education-classroom"
+    },
+    {
+      "type": "service",
+      "title": "Arts and languages",
+      "order": 4,
+      "content": "Small groups, big reading lists.\n\nThis is sample text. Say who it is for, what it includes and how to get it.",
+      "excerpt": "Small groups, big reading lists.",
+      "fields": {
+        "summary": "Small groups, big reading lists.",
+        "icon": "globe"
+      },
+      "terms": {
+        "service_category": [
+          "Programs"
+        ]
+      },
+      "media": "municipal-library"
+    },
+    {
+      "type": "service",
+      "title": "Evening classes",
+      "order": 5,
+      "content": "For people who work during the day.\n\nThis is sample text. Say who it is for, what it includes and how to get it.",
+      "excerpt": "For people who work during the day.",
+      "fields": {
+        "summary": "For people who work during the day.",
+        "icon": "moon"
+      },
+      "terms": {
+        "service_category": [
+          "Continuing education"
+        ]
+      },
+      "media": "education-graduation"
+    },
+    {
+      "type": "service",
+      "title": "Summer school",
+      "order": 6,
+      "content": "Two weeks on campus for high school students.\n\nThis is sample text. Say who it is for, what it includes and how to get it.",
+      "excerpt": "Two weeks on campus for high school students.",
+      "fields": {
+        "summary": "Two weeks on campus for high school students.",
+        "icon": "sun"
+      },
+      "terms": {
+        "service_category": [
+          "Continuing education"
+        ]
+      },
+      "media": "education-campus"
+    },
+    {
+      "type": "project",
+      "title": "Sample project: clean water sensors",
+      "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "fields": {
+        "location": "Engineering",
+        "duration": "2 years"
+      },
+      "terms": {
+        "project_type": [
+          "Research"
+        ]
+      },
+      "media": "education-lab"
+    },
+    {
+      "type": "project",
+      "title": "Sample project: reading with first graders",
+      "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "fields": {
+        "location": "Teaching",
+        "duration": "One school year"
+      },
+      "terms": {
+        "project_type": [
+          "Community"
+        ]
+      },
+      "media": "education-classroom"
+    },
+    {
+      "type": "project",
+      "title": "Sample project: campus trees counted",
+      "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "fields": {
+        "location": "Biology",
+        "duration": "One semester"
+      },
+      "terms": {
+        "project_type": [
+          "Research"
+        ]
+      },
+      "media": "education-campus"
+    },
+    {
+      "type": "project",
+      "title": "Sample project: small business clinic",
+      "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "fields": {
+        "location": "Economics",
+        "duration": "Ongoing"
+      },
+      "terms": {
+        "project_type": [
+          "Community"
+        ]
+      },
+      "media": "education-lecture"
+    },
+    {
+      "type": "event",
+      "title": "Sample event: open day",
+      "content": "A sample event. Replace it with a real one and say who it is for.",
+      "fields": {
+        "start": "+13 days 10:00",
+        "venue": "Main hall"
+      },
+      "media": "education-campus"
+    },
+    {
+      "type": "event",
+      "title": "Sample event: application deadline",
+      "content": "A sample event. Replace it with a real one and say who it is for.",
+      "fields": {
+        "start": "+34 days 23:00",
+        "venue": "Admissions"
+      },
+      "media": "education-graduation"
+    },
+    {
+      "type": "event",
+      "title": "Sample event: science night",
+      "content": "A sample event. Replace it with a real one and say who it is for.",
+      "fields": {
+        "start": "+21 days 18:30",
+        "venue": "Lab building"
+      },
+      "media": "education-lab"
+    },
+    {
+      "type": "event",
+      "title": "Sample event: parents evening",
+      "content": "A sample event. Replace it with a real one and say who it is for.",
+      "fields": {
+        "start": "+28 days 18:00",
+        "venue": "Room 12"
+      },
+      "media": "education-classroom"
+    },
+    {
+      "type": "document",
+      "title": "Sample document: academic calendar",
+      "content": "A sample entry without a file. Upload the real document here.",
+      "terms": {
+        "document_category": [
+          "Calendars"
+        ]
+      }
+    },
+    {
+      "type": "document",
+      "title": "Sample document: application form",
+      "content": "A sample entry without a file. Upload the real document here.",
+      "terms": {
+        "document_category": [
+          "Forms"
+        ]
+      }
+    },
+    {
+      "type": "document",
+      "title": "Sample document: student handbook",
+      "content": "A sample entry without a file. Upload the real document here.",
+      "terms": {
+        "document_category": [
+          "Handbooks"
+        ]
+      }
+    },
+    {
+      "type": "document",
+      "title": "Sample document: list of costs",
+      "content": "A sample entry without a file. Upload the real document here.",
+      "terms": {
+        "document_category": [
+          "Forms"
+        ]
+      }
+    },
+    {
+      "type": "job",
+      "title": "Sample job: science teacher",
+      "content": "A sample job opening. Replace it with a real one: duties, schedule, pay and how to apply.",
+      "fields": {
+        "location": "Lab building",
+        "employment_type": "FULL_TIME"
+      }
+    },
+    {
+      "type": "job",
+      "title": "Sample job: admissions assistant",
+      "content": "A sample job opening. Replace it with a real one: duties, schedule, pay and how to apply.",
+      "fields": {
+        "location": "Main hall",
+        "employment_type": "FULL_TIME"
+      }
+    },
+    {
+      "type": "testimonial",
+      "title": "Sample review 1",
+      "content": "This is a sample review that shows the layout. Replace it with words from a real customer who agreed to be quoted.",
+      "fields": {
+        "author_name": "Sample customer 1",
+        "author_role": "Replace before launch",
+        "rating": "5",
+        "source": "direct",
+        "consent": "1"
+      }
+    },
+    {
+      "type": "testimonial",
+      "title": "Sample review 2",
+      "content": "A short sample. Real reviews work best when they name the job and the result.",
+      "fields": {
+        "author_name": "Sample customer 2",
+        "author_role": "Replace before launch",
+        "rating": "5",
+        "source": "direct",
+        "consent": "1"
+      }
+    },
+    {
+      "type": "testimonial",
+      "title": "Sample review 3",
+      "content": "Sample text in the length of a typical review, so you can see how the design handles two or three sentences. Replace it before launch.",
+      "fields": {
+        "author_name": "Sample customer 3",
+        "author_role": "Replace before launch",
+        "rating": "5",
+        "source": "direct",
+        "consent": "1"
+      }
+    },
+    {
+      "type": "testimonial",
+      "title": "Sample review 4",
+      "content": "One more sample review for the wall layout.",
+      "fields": {
+        "author_name": "Sample customer 4",
+        "author_role": "Replace before launch",
+        "rating": "5",
+        "source": "direct",
+        "consent": "1"
+      }
+    },
+    {
+      "type": "certification",
+      "title": "Sample: regional accreditation",
+      "content": "Replace with your real document.",
+      "fields": {
+        "issuer": "Replace with the issuer",
+        "number": "SAMPLE"
+      }
+    },
+    {
+      "type": "certification",
+      "title": "Sample: state approval",
+      "content": "Replace with your real document.",
+      "fields": {
+        "issuer": "Replace with the issuer",
+        "number": "SAMPLE"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: head of school",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Head of school"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: professor of biology",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Biology"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: admissions adviser",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Admissions"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: student services",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Student services"
+      }
+    },
+    {
+      "type": "faq",
+      "title": "When do classes begin?",
+      "order": 1,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "What does a year cost?",
+      "order": 2,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "Can I get financial aid?",
+      "order": 3,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "Can I transfer credits?",
+      "order": 4,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "Can I visit before I apply?",
+      "order": 5,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "post",
+      "title": "What happens on an open day",
+      "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
+      "excerpt": "A sample article that shows the layout. Replace it with your own.",
+      "media": "education-campus"
+    },
+    {
+      "type": "post",
+      "title": "Students measure the river again",
+      "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
+      "excerpt": "A sample article that shows the layout. Replace it with your own.",
+      "media": "education-lab"
+    },
+    {
+      "type": "post",
+      "title": "Five answers about scholarships",
+      "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
+      "excerpt": "A sample article that shows the layout. Replace it with your own.",
+      "media": "education-graduation"
+    },
+    {
+      "type": "post",
+      "title": "A new room for quiet work",
+      "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
+      "excerpt": "A sample article that shows the layout. Replace it with your own.",
+      "media": "municipal-library"
+    }
+  ]
+}

@@ -1,0 +1,1471 @@
+{
+  "$schema": "../schemas/industry-profile.schema.json",
+  "id": "professional",
+  "version": "1.0.0",
+  "name": "Professional Services",
+  "status": "ready",
+  "description": "Law firms, accountants, consultants and insurance agencies. Sells judgment and trust, converts with consultations and calls.",
+  "subIndustries": [
+    {
+      "id": "law-firm",
+      "name": "Law firm",
+      "schemaOrg": "LegalService",
+      "services": [
+        "Business law",
+        "Estate planning",
+        "Disputes"
+      ]
+    },
+    {
+      "id": "accounting",
+      "name": "Accounting and tax",
+      "schemaOrg": "AccountingService",
+      "services": [
+        "Bookkeeping",
+        "Payroll",
+        "Tax returns"
+      ]
+    },
+    {
+      "id": "consulting",
+      "name": "Consulting",
+      "schemaOrg": "ProfessionalService",
+      "services": [
+        "Strategy",
+        "Operations",
+        "Training"
+      ]
+    },
+    {
+      "id": "insurance",
+      "name": "Insurance agency",
+      "schemaOrg": "InsuranceAgency",
+      "services": [
+        "Home",
+        "Business",
+        "Life"
+      ]
+    }
+  ],
+  "modules": {
+    "recommended": [
+      "services",
+      "documents",
+      "projects",
+      "testimonials",
+      "team",
+      "certifications",
+      "faq",
+      "leads",
+      "quote-requests",
+      "seo",
+      "local-seo",
+      "redirects",
+      "media-optimization",
+      "security",
+      "search",
+      "accessibility-tools"
+    ],
+    "optional": [
+      "careers",
+      "events",
+      "service-areas",
+      "multilingual",
+      "analytics",
+      "external-api",
+      "job-applications"
+    ]
+  },
+  "fields": {
+    "service": [
+      {
+        "key": "fee_model",
+        "label": "How we charge",
+        "type": "select",
+        "options": {
+          "fixed": "Fixed fee",
+          "hourly": "By the hour",
+          "monthly": "Monthly"
+        }
+      }
+    ],
+    "project": [
+      {
+        "key": "sector",
+        "label": "Industry served",
+        "type": "text"
+      },
+      {
+        "key": "result",
+        "label": "Result",
+        "type": "text"
+      }
+    ],
+    "team_member": [
+      {
+        "key": "admissions",
+        "label": "Admissions and licenses",
+        "type": "text"
+      }
+    ]
+  },
+  "designs": [
+    "professional-chambers",
+    "professional-ledger",
+    "professional-advisory",
+    "professional-partner"
+  ],
+  "navigation": [
+    {
+      "label": "Services",
+      "page": "services"
+    },
+    {
+      "label": "Case studies",
+      "page": "projects"
+    },
+    {
+      "label": "About",
+      "page": "about",
+      "children": [
+        {
+          "label": "Documents",
+          "page": "documents"
+        },
+        {
+          "label": "FAQ",
+          "page": "faq"
+        },
+        {
+          "label": "News",
+          "page": "news"
+        }
+      ]
+    },
+    {
+      "label": "Contact",
+      "page": "contact"
+    }
+  ],
+  "menus": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "description": "Main pages in one row, the rest under About.",
+      "items": [
+        {
+          "label": "Services",
+          "page": "services"
+        },
+        {
+          "label": "Case studies",
+          "page": "projects"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "Documents",
+              "page": "documents"
+            },
+            {
+              "label": "FAQ",
+              "page": "faq"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "mega",
+      "name": "Wide menu with services",
+      "description": "Services and other content open as a wide panel with live links to your content.",
+      "header": "mega",
+      "items": [
+        {
+          "label": "Services",
+          "page": "services",
+          "source": "services"
+        },
+        {
+          "label": "Case studies",
+          "page": "projects",
+          "source": "projects"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "Documents",
+              "page": "documents"
+            },
+            {
+              "label": "FAQ",
+              "page": "faq"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "short",
+      "name": "Short menu",
+      "description": "Four links for one-page and campaign sites.",
+      "items": [
+        {
+          "label": "Services",
+          "page": "services"
+        },
+        {
+          "label": "Case studies",
+          "page": "projects"
+        },
+        {
+          "label": "About",
+          "page": "about"
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    }
+  ],
+  "chrome": {
+    "topText": "Law, tax and consulting",
+    "ctaLabel": "Book a consultation",
+    "ctaPage": "quote",
+    "secondaryLabel": "Contact",
+    "secondaryPage": "contact",
+    "footerHeading": "Fifteen minutes can save a year",
+    "footerText": "Law, tax and consulting for companies and families."
+  },
+  "labels": {
+    "moreProjects": "More cases"
+  },
+  "quoteForm": {
+    "fields": [
+      "service",
+      "timeline"
+    ],
+    "labels": {
+      "service": "What is it about?",
+      "timeline": "Is there a deadline?",
+      "message": "A few words are enough"
+    },
+    "timelines": [
+      "This week",
+      "Within a month",
+      "No deadline"
+    ],
+    "note": "Please leave out confidential details until we have spoken. Writing to us does not make you a client yet.",
+    "submitLabel": "Ask for a call",
+    "steps": [
+      "The matter",
+      "Timing",
+      "About you"
+    ],
+    "heading": "Book a consultation"
+  },
+  "pages": [
+    {
+      "slug": "",
+      "title": "Home",
+      "layouts": [
+        {
+          "id": "chambers",
+          "name": "Chambers",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Attorneys",
+                "heading": "Clear counsel for complicated days",
+                "text": "A firm for companies and families who want straight answers.",
+                "primary": {
+                  "label": "Book a consultation",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "Practice areas",
+                  "url": "/services/"
+                }
+              },
+              "media": {
+                "image": "professional-law"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Services",
+                "heading": "Advice you can act on",
+                "intro": "Law, tax and consulting for companies and families.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "The firm",
+                "heading": "Small enough to know your name",
+                "text": "Say who founded the firm and what you are known for.\n\nList bar admissions, licenses and memberships with numbers a client can look up.",
+                "background": "surface",
+                "points": [
+                  "Direct contact",
+                  "Fixed fees where possible",
+                  "Meetings here or by video"
+                ],
+                "link": {
+                  "label": "About the firm",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "professional-desk"
+              }
+            },
+            {
+              "component": "team",
+              "props": {
+                "eyebrow": "People",
+                "heading": "The people you will talk to",
+                "count": 4
+              }
+            },
+            {
+              "component": "testimonials",
+              "variant": "quote-large",
+              "props": {
+                "eyebrow": "Clients",
+                "heading": "In our clients’ words",
+                "background": "dark",
+                "count": 1
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "eyebrow": "Case studies",
+                "heading": "Problems we have helped solve",
+                "count": 3,
+                "link": {
+                  "label": "All cases",
+                  "url": "/projects/"
+                }
+              }
+            },
+            {
+              "component": "posts-list",
+              "props": {
+                "eyebrow": "Insights",
+                "heading": "Short notes on law, tax and work",
+                "background": "surface",
+                "count": 3,
+                "link": {
+                  "label": "All articles",
+                  "url": "/news/"
+                }
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "Asked in almost every first meeting",
+                "count": 5
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Something on your mind?",
+                "heading": "Fifteen minutes can save a year",
+                "text": "The first call is there to find out if we can help. Say here if it is free.",
+                "primary": {
+                  "label": "Book a consultation",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              },
+              "media": {
+                "image": "professional-law"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ledger",
+          "name": "Ledger",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Accounting and tax",
+                "heading": "Your books, in order",
+                "text": "Monthly numbers you understand and returns filed on time.",
+                "primary": {
+                  "label": "Talk to an accountant",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "Services",
+                  "url": "/services/"
+                },
+                "highlights": [
+                  "Fixed monthly fee",
+                  "One contact",
+                  "Works with your software"
+                ]
+              },
+              "media": {
+                "image": "professional-charts"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Services",
+                "heading": "Advice you can act on",
+                "intro": "Law, tax and consulting for companies and families.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "variant": "split-list",
+              "props": {
+                "eyebrow": "Method",
+                "heading": "From a pile of paper to a decision",
+                "background": "surface",
+                "items": [
+                  {
+                    "title": "Listen",
+                    "text": "You talk, we take notes and ask."
+                  },
+                  {
+                    "title": "Sort",
+                    "text": "What is urgent, what is important, what can go."
+                  },
+                  {
+                    "title": "Decide",
+                    "text": "Two or three options with cost and risk."
+                  },
+                  {
+                    "title": "Do",
+                    "text": "We take care of the work and report in plain words."
+                  }
+                ]
+              },
+              "media": {
+                "image": "professional-charts"
+              }
+            },
+            {
+              "component": "stats",
+              "props": {
+                "heading": "The firm in numbers",
+                "items": [
+                  {
+                    "value": "260",
+                    "label": "clients served"
+                  },
+                  {
+                    "value": "19",
+                    "label": "people in the firm"
+                  },
+                  {
+                    "value": "28",
+                    "label": "years of practice"
+                  },
+                  {
+                    "value": "1 day",
+                    "label": "to a first answer"
+                  }
+                ],
+                "sample": true,
+                "text": "Replace these sample figures with ones you can back up."
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "eyebrow": "Working together",
+                "heading": "What happens after you call",
+                "background": "surface",
+                "items": [
+                  {
+                    "title": "First call",
+                    "text": "Fifteen minutes to see if we are the right people."
+                  },
+                  {
+                    "title": "Meeting",
+                    "text": "Bring the papers you have. Order does not matter."
+                  },
+                  {
+                    "title": "Proposal",
+                    "text": "Scope, fee and dates on one page."
+                  },
+                  {
+                    "title": "Work begins",
+                    "text": "With one contact and regular updates."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "listing",
+              "variant": "rows",
+              "props": {
+                "eyebrow": "Downloads",
+                "heading": "Checklists and forms",
+                "contentType": "document",
+                "perPage": 4,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "All documents",
+                  "url": "/documents/"
+                }
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Clients",
+                "heading": "In our clients’ words",
+                "background": "surface",
+                "count": 3
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "Asked in almost every first meeting",
+                "count": 5
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Something on your mind?",
+                "heading": "Fifteen minutes can save a year",
+                "text": "The first call is there to find out if we can help. Say here if it is free.",
+                "primary": {
+                  "label": "Book a consultation",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "advisory",
+          "name": "Advisory",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Consulting",
+                "heading": "Better questions, better company",
+                "text": "We sit down with your team, look at the numbers and leave you with a plan people follow.",
+                "primary": {
+                  "label": "Start a conversation",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "Case studies",
+                  "url": "/projects/"
+                },
+                "stats": [
+                  {
+                    "value": "260",
+                    "label": "clients served"
+                  },
+                  {
+                    "value": "19",
+                    "label": "people in the firm"
+                  },
+                  {
+                    "value": "28",
+                    "label": "years of practice"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "professional-meeting"
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "eyebrow": "Case studies",
+                "heading": "Problems we have helped solve",
+                "count": 4,
+                "link": {
+                  "label": "All cases",
+                  "url": "/projects/"
+                }
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Services",
+                "heading": "Advice you can act on",
+                "intro": "Law, tax and consulting for companies and families.",
+                "background": "surface",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "eyebrow": "Why us",
+                "heading": "How we like to work",
+                "items": [
+                  {
+                    "icon": "phone",
+                    "title": "You reach the person who does the work",
+                    "text": "No layers between you and the answer."
+                  },
+                  {
+                    "icon": "doc",
+                    "title": "Fees in writing",
+                    "text": "Before we start, for every step."
+                  },
+                  {
+                    "icon": "clock",
+                    "title": "Answers within a day",
+                    "text": "Promise only what you keep, then write it here."
+                  },
+                  {
+                    "icon": "shield",
+                    "title": "Quiet and careful",
+                    "text": "What you tell us stays with us."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "The firm",
+                "heading": "Small enough to know your name",
+                "text": "Say who founded the firm and what you are known for.\n\nList bar admissions, licenses and memberships with numbers a client can look up.",
+                "background": "surface",
+                "points": [
+                  "Direct contact",
+                  "Fixed fees where possible",
+                  "Meetings here or by video"
+                ],
+                "link": {
+                  "label": "About the firm",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "professional-lobby"
+              }
+            },
+            {
+              "component": "testimonials",
+              "variant": "quote-large",
+              "props": {
+                "eyebrow": "Clients",
+                "heading": "In our clients’ words",
+                "count": 1
+              }
+            },
+            {
+              "component": "posts-list",
+              "props": {
+                "eyebrow": "Insights",
+                "heading": "Short notes on law, tax and work",
+                "background": "surface",
+                "count": 4,
+                "link": {
+                  "label": "All articles",
+                  "url": "/news/"
+                }
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Something on your mind?",
+                "heading": "Fifteen minutes can save a year",
+                "text": "The first call is there to find out if we can help. Say here if it is free.",
+                "primary": {
+                  "label": "Book a consultation",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "partner",
+          "name": "Partner",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Insurance and finance",
+                "heading": "Someone on your side of the desk",
+                "text": "We compare, explain and answer the phone when something happens.",
+                "primary": {
+                  "label": "Ask for a review",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "Meet the team",
+                  "url": "/about/"
+                },
+                "actions": [
+                  {
+                    "label": "For my company",
+                    "icon": "landmark",
+                    "url": "/services/"
+                  },
+                  {
+                    "label": "For my family",
+                    "icon": "heart",
+                    "url": "/services/"
+                  },
+                  {
+                    "label": "Report a claim",
+                    "icon": "doc",
+                    "url": "/contact/"
+                  }
+                ],
+                "stats": [
+                  {
+                    "value": "260",
+                    "label": "clients served"
+                  },
+                  {
+                    "value": "19",
+                    "label": "people in the firm"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "professional-lobby",
+                "images": [
+                  "professional-desk"
+                ]
+              }
+            },
+            {
+              "component": "features",
+              "variant": "pictures",
+              "props": {
+                "eyebrow": "Start here",
+                "heading": "What is on your desk?",
+                "items": [
+                  {
+                    "title": "I run a company",
+                    "text": "Contracts, taxes and decisions that need a second pair of eyes.",
+                    "link": {
+                      "label": "For companies",
+                      "url": "/services/"
+                    }
+                  },
+                  {
+                    "title": "It is about my family",
+                    "text": "Wills, property and difficult conversations.",
+                    "link": {
+                      "label": "For families",
+                      "url": "/services/"
+                    }
+                  },
+                  {
+                    "title": "I have a letter with a deadline",
+                    "text": "Tell us the date and we will look at it first.",
+                    "link": {
+                      "label": "Write to us",
+                      "url": "/contact/"
+                    }
+                  }
+                ]
+              },
+              "media": {
+                "items": [
+                  "professional-meeting",
+                  "professional-desk",
+                  "professional-law"
+                ]
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Services",
+                "heading": "Advice you can act on",
+                "intro": "Law, tax and consulting for companies and families.",
+                "background": "surface",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "team",
+              "props": {
+                "eyebrow": "People",
+                "heading": "The people you will talk to",
+                "count": 4
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "eyebrow": "Why us",
+                "heading": "How we like to work",
+                "background": "dark",
+                "items": [
+                  {
+                    "icon": "phone",
+                    "title": "You reach the person who does the work",
+                    "text": "No layers between you and the answer."
+                  },
+                  {
+                    "icon": "doc",
+                    "title": "Fees in writing",
+                    "text": "Before we start, for every step."
+                  },
+                  {
+                    "icon": "clock",
+                    "title": "Answers within a day",
+                    "text": "Promise only what you keep, then write it here."
+                  },
+                  {
+                    "icon": "shield",
+                    "title": "Quiet and careful",
+                    "text": "What you tell us stays with us."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "eyebrow": "Working together",
+                "heading": "What happens after you call",
+                "items": [
+                  {
+                    "title": "First call",
+                    "text": "Fifteen minutes to see if we are the right people."
+                  },
+                  {
+                    "title": "Meeting",
+                    "text": "Bring the papers you have. Order does not matter."
+                  },
+                  {
+                    "title": "Proposal",
+                    "text": "Scope, fee and dates on one page."
+                  },
+                  {
+                    "title": "Work begins",
+                    "text": "With one contact and regular updates."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Clients",
+                "heading": "In our clients’ words",
+                "background": "surface",
+                "count": 3
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "Asked in almost every first meeting",
+                "count": 5
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Something on your mind?",
+                "heading": "Fifteen minutes can save a year",
+                "text": "The first call is there to find out if we can help. Say here if it is free.",
+                "primary": {
+                  "label": "Book a consultation",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Advice you can act on",
+        "description": "Law, tax and consulting for companies and families."
+      }
+    },
+    {
+      "slug": "services",
+      "title": "Services",
+      "layouts": [
+        {
+          "id": "grid",
+          "name": "Services and process",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Advice you can act on",
+                "intro": "Law, tax and consulting for companies and families.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "count": 24,
+                "showLink": true
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "heading": "What happens after you call",
+                "items": [
+                  {
+                    "title": "First call",
+                    "text": "Fifteen minutes to see if we are the right people."
+                  },
+                  {
+                    "title": "Meeting",
+                    "text": "Bring the papers you have. Order does not matter."
+                  },
+                  {
+                    "title": "Proposal",
+                    "text": "Scope, fee and dates on one page."
+                  },
+                  {
+                    "title": "Work begins",
+                    "text": "With one contact and regular updates."
+                  }
+                ],
+                "background": "surface"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Fifteen minutes can save a year",
+                "primary": {
+                  "label": "Book a consultation",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Advice you can act on",
+        "description": "Law, tax and consulting for companies and families."
+      }
+    },
+    {
+      "slug": "projects",
+      "title": "Case studies",
+      "layouts": [
+        {
+          "id": "portfolio",
+          "name": "Portfolio",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Problems we have helped solve",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "count": 24
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Fifteen minutes can save a year",
+                "primary": {
+                  "label": "Book a consultation",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Problems we have helped solve",
+        "description": "Finished and current work with pictures and details."
+      }
+    },
+    {
+      "slug": "documents",
+      "title": "Documents",
+      "layouts": [
+        {
+          "id": "list",
+          "name": "Documents with search",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Checklists and forms",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "listing",
+              "variant": "rows",
+              "props": {
+                "contentType": "document",
+                "perPage": 24,
+                "showSearch": true,
+                "showFilter": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Checklists and forms",
+        "description": "Files to read and download."
+      }
+    },
+    {
+      "slug": "about",
+      "title": "About",
+      "layouts": [
+        {
+          "id": "story",
+          "name": "Story and team",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Small enough to know your name",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "content-section",
+              "variant": "image-right",
+              "props": {
+                "heading": "Our story",
+                "text": "Say who founded the firm and what you are known for.\n\nList bar admissions, licenses and memberships with numbers a client can look up.",
+                "points": [
+                  "Direct contact",
+                  "Fixed fees where possible",
+                  "Meetings here or by video"
+                ]
+              },
+              "media": {
+                "image": "professional-charts"
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "heading": "How we like to work",
+                "items": [
+                  {
+                    "icon": "phone",
+                    "title": "You reach the person who does the work",
+                    "text": "No layers between you and the answer."
+                  },
+                  {
+                    "icon": "doc",
+                    "title": "Fees in writing",
+                    "text": "Before we start, for every step."
+                  },
+                  {
+                    "icon": "clock",
+                    "title": "Answers within a day",
+                    "text": "Promise only what you keep, then write it here."
+                  },
+                  {
+                    "icon": "shield",
+                    "title": "Quiet and careful",
+                    "text": "What you tell us stays with us."
+                  }
+                ],
+                "background": "surface"
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "heading": "What happens after you call",
+                "items": [
+                  {
+                    "title": "First call",
+                    "text": "Fifteen minutes to see if we are the right people."
+                  },
+                  {
+                    "title": "Meeting",
+                    "text": "Bring the papers you have. Order does not matter."
+                  },
+                  {
+                    "title": "Proposal",
+                    "text": "Scope, fee and dates on one page."
+                  },
+                  {
+                    "title": "Work begins",
+                    "text": "With one contact and regular updates."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "team",
+              "props": {
+                "heading": "The people you will talk to",
+                "background": "surface"
+              }
+            },
+            {
+              "component": "certifications",
+              "variant": "list",
+              "props": {
+                "heading": "Licenses and memberships"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Fifteen minutes can save a year",
+                "primary": {
+                  "label": "Book a consultation",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Small enough to know your name",
+        "description": "Who we are and how we work."
+      }
+    },
+    {
+      "slug": "faq",
+      "title": "FAQ",
+      "layouts": [
+        {
+          "id": "accordion",
+          "name": "Accordion",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Asked in almost every first meeting",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "faq",
+              "variant": "accordion",
+              "props": {
+                "count": 30
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Still have a question?",
+                "primary": {
+                  "label": "Contact us",
+                  "url": "/contact/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Questions and answers",
+        "description": "Answers to common questions."
+      }
+    },
+    {
+      "slug": "news",
+      "title": "News",
+      "layouts": [
+        {
+          "id": "cards",
+          "name": "Cards",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Short notes on law, tax and work",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "posts-list",
+              "variant": "cards",
+              "props": {
+                "count": 12
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "News and tips",
+        "description": "Articles and company news."
+      }
+    },
+    {
+      "slug": "contact",
+      "title": "Contact",
+      "layouts": [
+        {
+          "id": "split",
+          "name": "Form and details",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "split-with-info"
+            },
+            {
+              "component": "map",
+              "variant": "card"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "name": "Form, details and map",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "stacked"
+            },
+            {
+              "component": "business-info",
+              "variant": "card"
+            },
+            {
+              "component": "map",
+              "variant": "embed"
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Contact",
+        "description": "Phone, email, address and a contact form."
+      }
+    },
+    {
+      "slug": "quote",
+      "title": "Book a consultation",
+      "layouts": [
+        {
+          "id": "form",
+          "name": "Form",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Tell us briefly what it is about",
+                "intro": "The first call is there to find out if we can help. Say here if it is free.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "quote-form"
+            },
+            {
+              "component": "testimonials",
+              "variant": "cards",
+              "props": {
+                "count": 3,
+                "background": "surface"
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Book a consultation",
+        "description": "The first call is there to find out if we can help. Say here if it is free."
+      }
+    }
+  ],
+  "conversionGoals": [
+    {
+      "id": "quote",
+      "label": "Book a consultation",
+      "primary": true,
+      "component": "quote-form"
+    },
+    {
+      "id": "call",
+      "label": "Phone call",
+      "component": "cta"
+    },
+    {
+      "id": "contact",
+      "label": "Contact form",
+      "component": "contact-form"
+    }
+  ],
+  "seo": {
+    "titlePattern": "{title} | {site}",
+    "keywords": [
+      "law firm {city}",
+      "accountant {city}",
+      "business consultant {city}",
+      "insurance agency {city}"
+    ],
+    "localLandingPages": false,
+    "urlStructure": {
+      "service": "/services/{slug}/",
+      "project": "/projects/{slug}/"
+    }
+  },
+  "structuredData": {
+    "organization": "ProfessionalService",
+    "contentTypes": {
+      "service": "Service",
+      "faq": "FAQPage",
+      "project": "CreativeWork",
+      "testimonial": "Review"
+    }
+  },
+  "integrations": [
+    {
+      "id": "search-console",
+      "name": "Google Search Console",
+      "purpose": "Site verification meta tag",
+      "status": "available"
+    },
+    {
+      "id": "webhooks",
+      "name": "Signed webhooks (Zapier, Make, own systems)",
+      "purpose": "Send every new lead to another tool",
+      "status": "available"
+    },
+    {
+      "id": "analytics",
+      "name": "Google Analytics 4, Tag Manager, Plausible",
+      "purpose": "Visits and conversions, after consent",
+      "status": "available"
+    },
+    {
+      "id": "google-business-profile",
+      "name": "Google Business Profile",
+      "purpose": "Reviews and map listing",
+      "status": "planned"
+    },
+    {
+      "id": "calendly",
+      "name": "Calendly, Microsoft Bookings",
+      "purpose": "Let clients pick a time",
+      "status": "planned"
+    },
+    {
+      "id": "clio",
+      "name": "Clio, Karbon",
+      "purpose": "Send new inquiries to the practice system",
+      "status": "planned"
+    }
+  ],
+  "demo": "demo/professional.json"
+}

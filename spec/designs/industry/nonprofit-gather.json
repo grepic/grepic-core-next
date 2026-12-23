@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "nonprofit-gather",
+  "version": "1.0.0",
+  "name": "Gather",
+  "description": "A long table at dusk: terracotta and cream over a full picture, with people before figures.",
+  "scope": "industry",
+  "industry": "nonprofit",
+  "homeLayout": "gather",
+  "picture": "nonprofit-supper",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#fffaf4",
+        "surface": "#f7eadd",
+        "text": "#2c1a14",
+        "muted": "#6b5349",
+        "primary": "#a63d1c",
+        "onPrimary": "#ffffff",
+        "accent": "#f2a65a",
+        "onAccent": "#111111",
+        "border": "#ddcfc3",
+        "deep": "#33180f",
+        "onDeep": "#ffffff",
+        "accentLight": "#f2a65a"
+      },
+      "dark": {
+        "background": "#170b07",
+        "surface": "#271c18",
+        "text": "#f3f4f6",
+        "muted": "#ada9aa",
+        "primary": "#bf735c",
+        "onPrimary": "#111111",
+        "accent": "#f2a65a",
+        "onAccent": "#111111",
+        "border": "#453c38",
+        "deep": "#0e0704",
+        "onDeep": "#ffffff",
+        "card": "#271c18",
+        "accentLight": "#f2a65a"
+      }
+    },
+    "font": {
+      "heading": "bricolage-grotesque",
+      "body": "dm-sans",
+      "baseSize": 17,
+      "scale": 1.33,
+      "headingWeight": 700,
+      "bodyWeight": 400,
+      "lineHeight": 1.65,
+      "headingCase": "none",
+      "letterSpacing": -0.035,
+      "display": 1.35
+    },
+    "space": {
+      "unit": 4,
+      "section": "airy",
+      "container": 1300,
+      "gutter": 20
+    },
+    "radius": {
+      "small": 8,
+      "medium": 14,
+      "large": 20,
+      "button": "pill"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "filled",
+    "headerSurface": "light",
+    "footerSurface": "dark",
+    "heroOverlay": "scrim",
+    "imageShape": "rounded",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "left",
+    "eyebrow": "pill",
+    "texture": "none",
+    "buttonStyle": "arrow"
+  },
+  "components": {
+    "site-header": "overlay",
+    "hero": "full-bleed",
+    "service-grid": "cards",
+    "project-portfolio": "mosaic",
+    "stats": "photo",
+    "testimonials": "quote-large",
+    "cta": "photo",
+    "content-section": "image-left",
+    "features": "panels",
+    "timeline": "steps",
+    "faq": "split",
+    "listing": "rows",
+    "posts-list": "feature",
+    "team": "portraits",
+    "service-areas": "chips",
+    "quote-form": "single",
+    "contact-form": "split-with-info",
+    "certifications": "logos",
+    "site-footer": "statement",
+    "entry-header": "photo"
+  }
+}

@@ -1,0 +1,1501 @@
+{
+  "$schema": "../schemas/industry-profile.schema.json",
+  "id": "retail",
+  "version": "1.0.0",
+  "name": "Retail & E-commerce",
+  "status": "ready",
+  "description": "Independent stores and showrooms. Shows what is on the shelves with price and stock, brings people to the store with product questions and reservations. Catalog only: no cart or payment yet.",
+  "subIndustries": [
+    {
+      "id": "boutique",
+      "name": "Boutique and clothing",
+      "schemaOrg": "ClothingStore",
+      "services": [
+        "Clothes",
+        "Alterations",
+        "Gift cards"
+      ]
+    },
+    {
+      "id": "home-goods",
+      "name": "Home goods",
+      "schemaOrg": "HomeGoodsStore",
+      "services": [
+        "Furniture",
+        "Lighting",
+        "Gifts"
+      ]
+    },
+    {
+      "id": "hardware",
+      "name": "Hardware and garden",
+      "schemaOrg": "HardwareStore",
+      "services": [
+        "Tools",
+        "Paint",
+        "Key cutting"
+      ]
+    },
+    {
+      "id": "specialty-food",
+      "name": "Specialty food",
+      "schemaOrg": "GroceryStore",
+      "services": [
+        "Cheese",
+        "Wine",
+        "Gift baskets"
+      ]
+    }
+  ],
+  "modules": {
+    "recommended": [
+      "services",
+      "products",
+      "events",
+      "testimonials",
+      "team",
+      "certifications",
+      "faq",
+      "leads",
+      "quote-requests",
+      "seo",
+      "local-seo",
+      "redirects",
+      "media-optimization",
+      "security",
+      "search",
+      "accessibility-tools"
+    ],
+    "optional": [
+      "documents",
+      "careers",
+      "service-areas",
+      "multilingual",
+      "analytics",
+      "external-api",
+      "job-applications",
+      "projects"
+    ]
+  },
+  "fields": {
+    "product": [
+      {
+        "key": "material",
+        "label": "Material",
+        "type": "text"
+      },
+      {
+        "key": "sizes",
+        "label": "Sizes",
+        "type": "text"
+      },
+      {
+        "key": "made_in",
+        "label": "Made in",
+        "type": "text"
+      }
+    ]
+  },
+  "designs": [
+    "retail-mainstreet",
+    "retail-atelier",
+    "retail-stockroom",
+    "retail-popup"
+  ],
+  "navigation": [
+    {
+      "label": "Products",
+      "page": "products"
+    },
+    {
+      "label": "In the store",
+      "page": "services"
+    },
+    {
+      "label": "Events",
+      "page": "events"
+    },
+    {
+      "label": "About",
+      "page": "about",
+      "children": [
+        {
+          "label": "FAQ",
+          "page": "faq"
+        },
+        {
+          "label": "News",
+          "page": "news"
+        }
+      ]
+    },
+    {
+      "label": "Contact",
+      "page": "contact"
+    }
+  ],
+  "menus": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "description": "Main pages in one row, the rest under About.",
+      "items": [
+        {
+          "label": "Products",
+          "page": "products"
+        },
+        {
+          "label": "In the store",
+          "page": "services"
+        },
+        {
+          "label": "Events",
+          "page": "events"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "FAQ",
+              "page": "faq"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "mega",
+      "name": "Wide menu with services",
+      "description": "Services and other content open as a wide panel with live links to your content.",
+      "header": "mega",
+      "items": [
+        {
+          "label": "Products",
+          "page": "products",
+          "source": "products"
+        },
+        {
+          "label": "In the store",
+          "page": "services",
+          "source": "services"
+        },
+        {
+          "label": "Events",
+          "page": "events"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "FAQ",
+              "page": "faq"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "short",
+      "name": "Short menu",
+      "description": "Four links for one-page and campaign sites.",
+      "items": [
+        {
+          "label": "Products",
+          "page": "products"
+        },
+        {
+          "label": "In the store",
+          "page": "services"
+        },
+        {
+          "label": "About",
+          "page": "about"
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    }
+  ],
+  "chrome": {
+    "topText": "Open six days, late on Thursday",
+    "ctaLabel": "Ask about a product",
+    "ctaPage": "quote",
+    "secondaryLabel": "Contact",
+    "secondaryPage": "contact",
+    "footerHeading": "Ask, and we will look in the back",
+    "footerText": "Small services that make shopping easier."
+  },
+  "labels": {
+    "services": "In the store",
+    "moreServices": "More in the store"
+  },
+  "quoteForm": {
+    "fields": [
+      "service"
+    ],
+    "labels": {
+      "service": "What is it about?",
+      "message": "Which product, size or color?"
+    },
+    "submitLabel": "Send my question",
+    "steps": [
+      "The product",
+      "Pickup",
+      "About you"
+    ],
+    "heading": "Ask about a product"
+  },
+  "pages": [
+    {
+      "slug": "",
+      "title": "Home",
+      "layouts": [
+        {
+          "id": "mainstreet",
+          "name": "Corner Shop",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Independent store",
+                "heading": "The kind of store you tell friends about",
+                "text": "Clothes, home and gifts from people who still make things.",
+                "primary": {
+                  "label": "See what is new",
+                  "url": "/products/"
+                },
+                "secondary": {
+                  "label": "Visit the store",
+                  "url": "/contact/"
+                },
+                "highlights": [
+                  "Open six days",
+                  "Gift wrapping"
+                ]
+              },
+              "media": {
+                "image": "retail-storefront"
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "eyebrow": "In the store now",
+                "heading": "New on the shelves",
+                "contentType": "product",
+                "perPage": 3,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "All products",
+                  "url": "/products/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "props": {
+                "eyebrow": "Departments",
+                "heading": "Where would you like to look?",
+                "background": "surface",
+                "items": [
+                  {
+                    "title": "Clothes",
+                    "text": "Cotton, linen and wool that lasts.",
+                    "link": {
+                      "label": "See clothes",
+                      "url": "/products/"
+                    }
+                  },
+                  {
+                    "title": "Home goods",
+                    "text": "Candles, bowls and good soap.",
+                    "link": {
+                      "label": "See home",
+                      "url": "/products/"
+                    }
+                  },
+                  {
+                    "title": "Gifts",
+                    "text": "For people who have everything.",
+                    "link": {
+                      "label": "See gifts",
+                      "url": "/products/"
+                    }
+                  }
+                ]
+              },
+              "media": {
+                "items": [
+                  "retail-shop",
+                  "retail-products",
+                  "retail-bags"
+                ]
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "The store",
+                "heading": "A store with a memory",
+                "text": "Tell people who opened the store and what stood there before.\n\nWrite about two makers you work with and why you like what they do.",
+                "points": [
+                  "Independent since the first day",
+                  "Advice without pressure",
+                  "Open late on Thursday"
+                ],
+                "link": {
+                  "label": "Our story",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "retail-counter"
+              }
+            },
+            {
+              "component": "testimonials",
+              "variant": "quote-large",
+              "props": {
+                "eyebrow": "Customers",
+                "heading": "Kind words from the counter",
+                "background": "dark",
+                "count": 1
+              }
+            },
+            {
+              "component": "events-list",
+              "variant": "cards",
+              "props": {
+                "eyebrow": "In the store",
+                "heading": "Evenings, workshops and sales",
+                "count": 3,
+                "link": {
+                  "label": "All events",
+                  "url": "/events/"
+                }
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "In the store",
+                "heading": "More than a cash register",
+                "intro": "Small services that make shopping easier.",
+                "background": "surface",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "Asked at the counter",
+                "count": 5
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Looking for something special?",
+                "heading": "Ask, and we will look in the back",
+                "text": "Tell us what you need. We answer the same day the store is open.",
+                "primary": {
+                  "label": "Ask about a product",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              },
+              "media": {
+                "image": "retail-storefront"
+              }
+            }
+          ]
+        },
+        {
+          "id": "atelier",
+          "name": "Atelier",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Clothes and objects",
+                "heading": "Fewer things. Better things.",
+                "text": "A small collection that changes with the light outside.",
+                "primary": {
+                  "label": "The collection",
+                  "url": "/products/"
+                },
+                "secondary": {
+                  "label": "About the store",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "retail-products"
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "eyebrow": "In the store now",
+                "heading": "New on the shelves",
+                "contentType": "product",
+                "perPage": 4,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "All products",
+                  "url": "/products/"
+                }
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "The store",
+                "heading": "A store with a memory",
+                "text": "Tell people who opened the store and what stood there before.\n\nWrite about two makers you work with and why you like what they do.",
+                "points": [
+                  "Independent since the first day",
+                  "Advice without pressure",
+                  "Open late on Thursday"
+                ],
+                "link": {
+                  "label": "Our story",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "retail-shop"
+              }
+            },
+            {
+              "component": "features",
+              "variant": "split-list",
+              "props": {
+                "eyebrow": "What we look for",
+                "heading": "How something gets onto our shelves",
+                "background": "surface",
+                "items": [
+                  {
+                    "title": "Small makers",
+                    "text": "Workshops we have visited."
+                  },
+                  {
+                    "title": "Good materials",
+                    "text": "You can feel the difference."
+                  },
+                  {
+                    "title": "Fair prices",
+                    "text": "For you and for the people who made it."
+                  },
+                  {
+                    "title": "Repairs",
+                    "text": "We would rather fix it than sell you a new one."
+                  }
+                ]
+              },
+              "media": {
+                "image": "retail-products"
+              }
+            },
+            {
+              "component": "features",
+              "props": {
+                "eyebrow": "Departments",
+                "heading": "Where would you like to look?",
+                "items": [
+                  {
+                    "title": "Clothes",
+                    "text": "Cotton, linen and wool that lasts.",
+                    "link": {
+                      "label": "See clothes",
+                      "url": "/products/"
+                    }
+                  },
+                  {
+                    "title": "Home goods",
+                    "text": "Candles, bowls and good soap.",
+                    "link": {
+                      "label": "See home",
+                      "url": "/products/"
+                    }
+                  },
+                  {
+                    "title": "Gifts",
+                    "text": "For people who have everything.",
+                    "link": {
+                      "label": "See gifts",
+                      "url": "/products/"
+                    }
+                  }
+                ]
+              },
+              "media": {
+                "items": [
+                  "retail-shop",
+                  "retail-products",
+                  "retail-bags"
+                ]
+              }
+            },
+            {
+              "component": "testimonials",
+              "variant": "quote-large",
+              "props": {
+                "eyebrow": "Customers",
+                "heading": "Kind words from the counter",
+                "background": "surface",
+                "count": 1
+              }
+            },
+            {
+              "component": "posts-list",
+              "props": {
+                "eyebrow": "Journal",
+                "heading": "Makers, materials and care",
+                "count": 3,
+                "link": {
+                  "label": "All articles",
+                  "url": "/news/"
+                }
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Looking for something special?",
+                "heading": "Ask, and we will look in the back",
+                "text": "Tell us what you need. We answer the same day the store is open.",
+                "primary": {
+                  "label": "Ask about a product",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "stockroom",
+          "name": "Stockroom",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "In stock today",
+                "heading": "Find it, reserve it, pick it up",
+                "text": "The whole shelf online, so you know before you drive.",
+                "primary": {
+                  "label": "Browse products",
+                  "url": "/products/"
+                },
+                "actions": [
+                  {
+                    "label": "Reserve",
+                    "icon": "box",
+                    "url": "/quote/",
+                    "text": "We hold it for two days"
+                  },
+                  {
+                    "label": "Pick up",
+                    "icon": "clock",
+                    "url": "/contact/",
+                    "text": "Same day"
+                  },
+                  {
+                    "label": "Return",
+                    "icon": "doc",
+                    "url": "/faq/",
+                    "text": "How it works"
+                  }
+                ]
+              },
+              "media": {
+                "image": "retail-counter"
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "eyebrow": "In the store now",
+                "heading": "New on the shelves",
+                "contentType": "product",
+                "perPage": 6,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "All products",
+                  "url": "/products/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "eyebrow": "Why here",
+                "heading": "Why people come back",
+                "background": "dark",
+                "items": [
+                  {
+                    "icon": "heart",
+                    "title": "Chosen, not ordered by the ton",
+                    "text": "We know who makes most of what we sell."
+                  },
+                  {
+                    "icon": "users",
+                    "title": "People who help",
+                    "text": "Ask us anything. We have tried it."
+                  },
+                  {
+                    "icon": "box",
+                    "title": "Easy returns",
+                    "text": "Write your real return terms here."
+                  },
+                  {
+                    "icon": "pin",
+                    "title": "Around the corner",
+                    "text": "Open late on Thursday."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "eyebrow": "How to order",
+                "heading": "See it, ask, pick it up",
+                "items": [
+                  {
+                    "title": "Look around",
+                    "text": "Here or in the store."
+                  },
+                  {
+                    "title": "Ask us",
+                    "text": "Size, color, stock. A person answers."
+                  },
+                  {
+                    "title": "We set it aside",
+                    "text": "For two days, no payment needed."
+                  },
+                  {
+                    "title": "Come and get it",
+                    "text": "Try it on and pay in the store."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "In the store",
+                "heading": "More than a cash register",
+                "intro": "Small services that make shopping easier.",
+                "background": "surface",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Customers",
+                "heading": "Kind words from the counter",
+                "count": 3
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "Asked at the counter",
+                "background": "surface",
+                "count": 5
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Looking for something special?",
+                "heading": "Ask, and we will look in the back",
+                "text": "Tell us what you need. We answer the same day the store is open.",
+                "primary": {
+                  "label": "Ask about a product",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "popup",
+          "name": "Pop-Up",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Gifts and good mood",
+                "heading": "Find the right gift in ten minutes",
+                "text": "Bright things for birthdays, kitchens and people you like.",
+                "primary": {
+                  "label": "See gifts",
+                  "url": "/products/"
+                },
+                "secondary": {
+                  "label": "Ask for help",
+                  "url": "/quote/"
+                },
+                "actions": [
+                  {
+                    "label": "For her",
+                    "icon": "heart",
+                    "url": "/products/"
+                  },
+                  {
+                    "label": "For him",
+                    "icon": "star",
+                    "url": "/products/"
+                  },
+                  {
+                    "label": "For the house",
+                    "icon": "home",
+                    "url": "/products/"
+                  }
+                ],
+                "stats": [
+                  {
+                    "value": "70",
+                    "label": "small makers"
+                  },
+                  {
+                    "value": "6",
+                    "label": "days a week"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "retail-bags",
+                "images": [
+                  "retail-products"
+                ]
+              }
+            },
+            {
+              "component": "features",
+              "props": {
+                "eyebrow": "Departments",
+                "heading": "Where would you like to look?",
+                "items": [
+                  {
+                    "title": "Clothes",
+                    "text": "Cotton, linen and wool that lasts.",
+                    "link": {
+                      "label": "See clothes",
+                      "url": "/products/"
+                    }
+                  },
+                  {
+                    "title": "Home goods",
+                    "text": "Candles, bowls and good soap.",
+                    "link": {
+                      "label": "See home",
+                      "url": "/products/"
+                    }
+                  },
+                  {
+                    "title": "Gifts",
+                    "text": "For people who have everything.",
+                    "link": {
+                      "label": "See gifts",
+                      "url": "/products/"
+                    }
+                  }
+                ]
+              },
+              "media": {
+                "items": [
+                  "retail-shop",
+                  "retail-products",
+                  "retail-bags"
+                ]
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "eyebrow": "In the store now",
+                "heading": "New on the shelves",
+                "background": "surface",
+                "contentType": "product",
+                "perPage": 3,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "All products",
+                  "url": "/products/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "eyebrow": "Why here",
+                "heading": "Why people come back",
+                "background": "dark",
+                "items": [
+                  {
+                    "icon": "heart",
+                    "title": "Chosen, not ordered by the ton",
+                    "text": "We know who makes most of what we sell."
+                  },
+                  {
+                    "icon": "users",
+                    "title": "People who help",
+                    "text": "Ask us anything. We have tried it."
+                  },
+                  {
+                    "icon": "box",
+                    "title": "Easy returns",
+                    "text": "Write your real return terms here."
+                  },
+                  {
+                    "icon": "pin",
+                    "title": "Around the corner",
+                    "text": "Open late on Thursday."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "events-list",
+              "variant": "cards",
+              "props": {
+                "eyebrow": "In the store",
+                "heading": "Evenings, workshops and sales",
+                "count": 3,
+                "link": {
+                  "label": "All events",
+                  "url": "/events/"
+                }
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Customers",
+                "heading": "Kind words from the counter",
+                "background": "surface",
+                "count": 3
+              }
+            },
+            {
+              "component": "features",
+              "variant": "split-list",
+              "props": {
+                "eyebrow": "What we look for",
+                "heading": "How something gets onto our shelves",
+                "items": [
+                  {
+                    "title": "Small makers",
+                    "text": "Workshops we have visited."
+                  },
+                  {
+                    "title": "Good materials",
+                    "text": "You can feel the difference."
+                  },
+                  {
+                    "title": "Fair prices",
+                    "text": "For you and for the people who made it."
+                  },
+                  {
+                    "title": "Repairs",
+                    "text": "We would rather fix it than sell you a new one."
+                  }
+                ]
+              },
+              "media": {
+                "image": "retail-shop"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Looking for something special?",
+                "heading": "Ask, and we will look in the back",
+                "text": "Tell us what you need. We answer the same day the store is open.",
+                "primary": {
+                  "label": "Ask about a product",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "More than a cash register",
+        "description": "Small services that make shopping easier."
+      }
+    },
+    {
+      "slug": "products",
+      "title": "Products",
+      "layouts": [
+        {
+          "id": "catalog",
+          "name": "Catalog with search",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "New on the shelves",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "contentType": "product",
+                "perPage": 12,
+                "showSearch": true,
+                "showFilter": true
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Ask, and we will look in the back",
+                "primary": {
+                  "label": "Ask about a product",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "New on the shelves",
+        "description": "Products with price, details and availability."
+      }
+    },
+    {
+      "slug": "services",
+      "title": "In the store",
+      "layouts": [
+        {
+          "id": "grid",
+          "name": "Services and process",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "More than a cash register",
+                "intro": "Small services that make shopping easier.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "count": 24,
+                "showLink": true
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "heading": "See it, ask, pick it up",
+                "items": [
+                  {
+                    "title": "Look around",
+                    "text": "Here or in the store."
+                  },
+                  {
+                    "title": "Ask us",
+                    "text": "Size, color, stock. A person answers."
+                  },
+                  {
+                    "title": "We set it aside",
+                    "text": "For two days, no payment needed."
+                  },
+                  {
+                    "title": "Come and get it",
+                    "text": "Try it on and pay in the store."
+                  }
+                ],
+                "background": "surface"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Ask, and we will look in the back",
+                "primary": {
+                  "label": "Ask about a product",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "More than a cash register",
+        "description": "Small services that make shopping easier."
+      }
+    },
+    {
+      "slug": "events",
+      "title": "Events",
+      "layouts": [
+        {
+          "id": "list",
+          "name": "Events by date",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Evenings, workshops and sales",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "events-list",
+              "variant": "list",
+              "props": {
+                "count": 24
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Ask, and we will look in the back",
+                "primary": {
+                  "label": "Ask about a product",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Evenings, workshops and sales",
+        "description": "Dates, times and places."
+      }
+    },
+    {
+      "slug": "about",
+      "title": "About",
+      "layouts": [
+        {
+          "id": "story",
+          "name": "Story and team",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "A store with a memory",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "content-section",
+              "variant": "image-right",
+              "props": {
+                "heading": "Our story",
+                "text": "Tell people who opened the store and what stood there before.\n\nWrite about two makers you work with and why you like what they do.",
+                "points": [
+                  "Independent since the first day",
+                  "Advice without pressure",
+                  "Open late on Thursday"
+                ]
+              },
+              "media": {
+                "image": "retail-counter"
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "heading": "Why people come back",
+                "items": [
+                  {
+                    "icon": "heart",
+                    "title": "Chosen, not ordered by the ton",
+                    "text": "We know who makes most of what we sell."
+                  },
+                  {
+                    "icon": "users",
+                    "title": "People who help",
+                    "text": "Ask us anything. We have tried it."
+                  },
+                  {
+                    "icon": "box",
+                    "title": "Easy returns",
+                    "text": "Write your real return terms here."
+                  },
+                  {
+                    "icon": "pin",
+                    "title": "Around the corner",
+                    "text": "Open late on Thursday."
+                  }
+                ],
+                "background": "surface"
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "heading": "See it, ask, pick it up",
+                "items": [
+                  {
+                    "title": "Look around",
+                    "text": "Here or in the store."
+                  },
+                  {
+                    "title": "Ask us",
+                    "text": "Size, color, stock. A person answers."
+                  },
+                  {
+                    "title": "We set it aside",
+                    "text": "For two days, no payment needed."
+                  },
+                  {
+                    "title": "Come and get it",
+                    "text": "Try it on and pay in the store."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "team",
+              "props": {
+                "heading": "The team",
+                "background": "surface"
+              }
+            },
+            {
+              "component": "certifications",
+              "variant": "list",
+              "props": {
+                "heading": "Memberships and labels"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Ask, and we will look in the back",
+                "primary": {
+                  "label": "Ask about a product",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "A store with a memory",
+        "description": "Who we are and how we work."
+      }
+    },
+    {
+      "slug": "faq",
+      "title": "FAQ",
+      "layouts": [
+        {
+          "id": "accordion",
+          "name": "Accordion",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Asked at the counter",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "faq",
+              "variant": "accordion",
+              "props": {
+                "count": 30
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Still have a question?",
+                "primary": {
+                  "label": "Contact us",
+                  "url": "/contact/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Questions and answers",
+        "description": "Answers to common questions."
+      }
+    },
+    {
+      "slug": "news",
+      "title": "News",
+      "layouts": [
+        {
+          "id": "cards",
+          "name": "Cards",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Makers, materials and care",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "posts-list",
+              "variant": "cards",
+              "props": {
+                "count": 12
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "News and tips",
+        "description": "Articles and company news."
+      }
+    },
+    {
+      "slug": "contact",
+      "title": "Contact",
+      "layouts": [
+        {
+          "id": "split",
+          "name": "Form and details",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "split-with-info"
+            },
+            {
+              "component": "map",
+              "variant": "card"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "name": "Form, details and map",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "stacked"
+            },
+            {
+              "component": "business-info",
+              "variant": "card"
+            },
+            {
+              "component": "map",
+              "variant": "embed"
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Contact",
+        "description": "Phone, email, address and a contact form."
+      }
+    },
+    {
+      "slug": "quote",
+      "title": "Ask about a product",
+      "layouts": [
+        {
+          "id": "form",
+          "name": "Form",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "What are you looking for?",
+                "intro": "Tell us what you need. We answer the same day the store is open.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "quote-form"
+            },
+            {
+              "component": "testimonials",
+              "variant": "cards",
+              "props": {
+                "count": 3,
+                "background": "surface"
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Ask about a product",
+        "description": "Tell us what you need. We answer the same day the store is open."
+      }
+    }
+  ],
+  "conversionGoals": [
+    {
+      "id": "quote",
+      "label": "Ask about a product",
+      "primary": true,
+      "component": "quote-form"
+    },
+    {
+      "id": "call",
+      "label": "Phone call",
+      "component": "cta"
+    },
+    {
+      "id": "contact",
+      "label": "Contact form",
+      "component": "contact-form"
+    }
+  ],
+  "seo": {
+    "titlePattern": "{title} | {site} – {city} store",
+    "keywords": [
+      "gift shop {city}",
+      "boutique {city}",
+      "home goods {city}",
+      "local store {city}"
+    ],
+    "localLandingPages": false,
+    "urlStructure": {
+      "service": "/services/{slug}/",
+      "product": "/products/{slug}/"
+    }
+  },
+  "structuredData": {
+    "organization": "Store",
+    "contentTypes": {
+      "service": "Service",
+      "faq": "FAQPage",
+      "testimonial": "Review",
+      "product": "Product",
+      "event": "Event"
+    }
+  },
+  "integrations": [
+    {
+      "id": "search-console",
+      "name": "Google Search Console",
+      "purpose": "Site verification meta tag",
+      "status": "available"
+    },
+    {
+      "id": "webhooks",
+      "name": "Signed webhooks (Zapier, Make, own systems)",
+      "purpose": "Send every new lead to another tool",
+      "status": "available"
+    },
+    {
+      "id": "analytics",
+      "name": "Google Analytics 4, Tag Manager, Plausible",
+      "purpose": "Visits and conversions, after consent",
+      "status": "available"
+    },
+    {
+      "id": "google-business-profile",
+      "name": "Google Business Profile",
+      "purpose": "Reviews and map listing",
+      "status": "planned"
+    },
+    {
+      "id": "shopify",
+      "name": "Shopify, WooCommerce",
+      "purpose": "Cart, payment and stock",
+      "status": "planned"
+    },
+    {
+      "id": "square-pos",
+      "name": "Square, Lightspeed",
+      "purpose": "Stock from the register",
+      "status": "planned"
+    }
+  ],
+  "demo": "demo/retail.json"
+}

@@ -1,0 +1,1581 @@
+{
+  "$schema": "../schemas/industry-profile.schema.json",
+  "id": "agriculture",
+  "version": "1.0.0",
+  "name": "Agriculture & Farming",
+  "status": "ready",
+  "description": "Family farms, growers, feed suppliers and custom operators. Shows what is in season and who grows it, converts with price requests and visits.",
+  "subIndustries": [
+    {
+      "id": "family-farm",
+      "name": "Family farm and farm stand",
+      "schemaOrg": "LocalBusiness",
+      "services": [
+        "Farm boxes",
+        "Farm stand",
+        "Visits"
+      ]
+    },
+    {
+      "id": "grain",
+      "name": "Grain and feed",
+      "schemaOrg": "LocalBusiness",
+      "services": [
+        "Grain",
+        "Hay",
+        "Feed"
+      ]
+    },
+    {
+      "id": "greenhouse",
+      "name": "Greenhouse and nursery",
+      "schemaOrg": "GardenStore",
+      "services": [
+        "Seedlings",
+        "Herbs",
+        "Plants"
+      ]
+    },
+    {
+      "id": "custom-work",
+      "name": "Custom field work",
+      "schemaOrg": "LocalBusiness",
+      "services": [
+        "Planting",
+        "Spraying",
+        "Harvest"
+      ]
+    }
+  ],
+  "modules": {
+    "recommended": [
+      "services",
+      "products",
+      "events",
+      "testimonials",
+      "team",
+      "certifications",
+      "faq",
+      "service-areas",
+      "leads",
+      "quote-requests",
+      "seo",
+      "local-seo",
+      "redirects",
+      "media-optimization",
+      "security",
+      "search",
+      "accessibility-tools"
+    ],
+    "optional": [
+      "equipment",
+      "documents",
+      "careers",
+      "projects",
+      "multilingual",
+      "analytics",
+      "external-api",
+      "job-applications"
+    ]
+  },
+  "fields": {
+    "product": [
+      {
+        "key": "season",
+        "label": "Season",
+        "type": "text"
+      },
+      {
+        "key": "unit",
+        "label": "Sold by",
+        "type": "text"
+      }
+    ],
+    "service": [
+      {
+        "key": "acre_rate",
+        "label": "Rate per acre ($)",
+        "type": "number"
+      }
+    ]
+  },
+  "designs": [
+    "agriculture-homestead",
+    "agriculture-harvest",
+    "agriculture-greenline",
+    "agriculture-marketday"
+  ],
+  "navigation": [
+    {
+      "label": "What we do",
+      "page": "services"
+    },
+    {
+      "label": "Products",
+      "page": "products"
+    },
+    {
+      "label": "Farm days",
+      "page": "events"
+    },
+    {
+      "label": "About",
+      "page": "about",
+      "children": [
+        {
+          "label": "Where to find us",
+          "page": "service-areas"
+        },
+        {
+          "label": "FAQ",
+          "page": "faq"
+        },
+        {
+          "label": "News",
+          "page": "news"
+        }
+      ]
+    },
+    {
+      "label": "Contact",
+      "page": "contact"
+    }
+  ],
+  "menus": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "description": "Main pages in one row, the rest under About.",
+      "items": [
+        {
+          "label": "What we do",
+          "page": "services"
+        },
+        {
+          "label": "Products",
+          "page": "products"
+        },
+        {
+          "label": "Farm days",
+          "page": "events"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "Where to find us",
+              "page": "service-areas"
+            },
+            {
+              "label": "FAQ",
+              "page": "faq"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "mega",
+      "name": "Wide menu with services",
+      "description": "Services and other content open as a wide panel with live links to your content.",
+      "header": "mega",
+      "items": [
+        {
+          "label": "What we do",
+          "page": "services",
+          "source": "services"
+        },
+        {
+          "label": "Products",
+          "page": "products",
+          "source": "products"
+        },
+        {
+          "label": "Farm days",
+          "page": "events"
+        },
+        {
+          "label": "Where to find us",
+          "page": "service-areas",
+          "source": "service-areas"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "FAQ",
+              "page": "faq"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "short",
+      "name": "Short menu",
+      "description": "Four links for one-page and campaign sites.",
+      "items": [
+        {
+          "label": "What we do",
+          "page": "services"
+        },
+        {
+          "label": "Products",
+          "page": "products"
+        },
+        {
+          "label": "About",
+          "page": "about"
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    }
+  ],
+  "chrome": {
+    "topText": "Vegetables, grain, hay and field work",
+    "ctaLabel": "Ask for prices",
+    "ctaPage": "quote",
+    "secondaryLabel": "Contact",
+    "secondaryPage": "contact",
+    "footerHeading": "Ask what is ready this week",
+    "footerText": "Crops, feed, plants and field work from one farm."
+  },
+  "labels": {
+    "services": "What we do",
+    "moreServices": "More from the farm",
+    "serviceAreas": "Where to find us"
+  },
+  "quoteForm": {
+    "fields": [
+      "service",
+      "address",
+      "timeline"
+    ],
+    "labels": {
+      "service": "What do you need?",
+      "address": "Delivery address",
+      "timeline": "When do you need it?",
+      "message": "Amounts and details"
+    },
+    "submitLabel": "Ask for a price",
+    "steps": [
+      "The order",
+      "Place and time",
+      "About you"
+    ],
+    "heading": "Ask for prices"
+  },
+  "pages": [
+    {
+      "slug": "",
+      "title": "Home",
+      "layouts": [
+        {
+          "id": "homestead",
+          "name": "Homestead",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Family farm",
+                "heading": "Good things grow slowly",
+                "text": "Vegetables, eggs and hay from fields we have looked after for four generations.",
+                "primary": {
+                  "label": "See what is in season",
+                  "url": "/products/"
+                },
+                "secondary": {
+                  "label": "Our farm",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "agriculture-farm"
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "The farm",
+                "heading": "The same land, four generations",
+                "text": "Tell people who farms the land today and how it started.\n\nWrite about the soil, the animals and one decision you are proud of. If you hold a certificate, name it here with its number.",
+                "points": [
+                  "Family run",
+                  "Visitors welcome on open days",
+                  "Fields within 10 miles"
+                ],
+                "link": {
+                  "label": "Our farm",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "agriculture-pasture"
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "eyebrow": "In season",
+                "heading": "What we have right now",
+                "background": "surface",
+                "contentType": "product",
+                "perPage": 3,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "All products",
+                  "url": "/products/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "variant": "split-list",
+              "props": {
+                "eyebrow": "The year",
+                "heading": "What the farm does, season by season",
+                "items": [
+                  {
+                    "title": "Spring",
+                    "text": "Seedlings go out and the first greens come in."
+                  },
+                  {
+                    "title": "Summer",
+                    "text": "Tomatoes, beans, hay and long days."
+                  },
+                  {
+                    "title": "Fall",
+                    "text": "Harvest, pumpkins and full silos."
+                  },
+                  {
+                    "title": "Winter",
+                    "text": "Machines apart in the shop, plans on the table."
+                  }
+                ]
+              },
+              "media": {
+                "image": "agriculture-greenhouse"
+              }
+            },
+            {
+              "component": "testimonials",
+              "variant": "quote-large",
+              "props": {
+                "eyebrow": "Customers",
+                "heading": "What buyers say",
+                "background": "dark",
+                "count": 1
+              }
+            },
+            {
+              "component": "events-list",
+              "variant": "cards",
+              "props": {
+                "eyebrow": "Open days",
+                "heading": "Come and see the farm",
+                "count": 3,
+                "link": {
+                  "label": "All events",
+                  "url": "/events/"
+                }
+              }
+            },
+            {
+              "component": "service-areas",
+              "props": {
+                "eyebrow": "Where to find us",
+                "heading": "Markets and delivery routes",
+                "intro": "We stop in these places every week in season.",
+                "background": "surface",
+                "count": 12,
+                "link": {
+                  "label": "All places",
+                  "url": "/service-areas/"
+                }
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Buying by the box or by the truck?",
+                "heading": "Ask what is ready this week",
+                "text": "We answer with a price and a pickup day.",
+                "primary": {
+                  "label": "Ask for prices",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              },
+              "media": {
+                "image": "agriculture-farm"
+              }
+            }
+          ]
+        },
+        {
+          "id": "harvest",
+          "name": "Harvest",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Grain, hay and field work",
+                "heading": "Harvest does not wait",
+                "text": "Grain, feed and custom work for farms across the county.",
+                "primary": {
+                  "label": "Ask for prices",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "Field work",
+                  "url": "/services/"
+                },
+                "stats": [
+                  {
+                    "value": "1,200",
+                    "label": "acres farmed"
+                  },
+                  {
+                    "value": "4",
+                    "label": "generations"
+                  },
+                  {
+                    "value": "18",
+                    "label": "crops a year"
+                  },
+                  {
+                    "value": "40 mi",
+                    "label": "delivery radius"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "agriculture-wheat"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "What we do",
+                "heading": "From our fields to your table, barn or shop",
+                "intro": "Crops, feed, plants and field work from one farm.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "stats",
+              "props": {
+                "heading": "The farm in numbers",
+                "items": [
+                  {
+                    "value": "1,200",
+                    "label": "acres farmed"
+                  },
+                  {
+                    "value": "4",
+                    "label": "generations"
+                  },
+                  {
+                    "value": "18",
+                    "label": "crops a year"
+                  },
+                  {
+                    "value": "40 mi",
+                    "label": "delivery radius"
+                  }
+                ],
+                "sample": true,
+                "text": "Replace these sample figures with ones you can back up."
+              },
+              "media": {
+                "image": "agriculture-tractor"
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "eyebrow": "In season",
+                "heading": "What we have right now",
+                "background": "surface",
+                "contentType": "product",
+                "perPage": 4,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "All products",
+                  "url": "/products/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "eyebrow": "Why buy from us",
+                "heading": "Food and feed with an address",
+                "items": [
+                  {
+                    "icon": "sun",
+                    "title": "Grown here",
+                    "text": "You can walk the field your order came from."
+                  },
+                  {
+                    "icon": "truck",
+                    "title": "Delivery or pickup",
+                    "text": "Say how far you deliver and on which days."
+                  },
+                  {
+                    "icon": "chart",
+                    "title": "Weights you can check",
+                    "text": "Every load goes over the scale with a ticket."
+                  },
+                  {
+                    "icon": "phone",
+                    "title": "The farmer answers",
+                    "text": "No call center, just someone with muddy boots."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "eyebrow": "How to order",
+                "heading": "From the field to your door",
+                "background": "surface",
+                "items": [
+                  {
+                    "title": "Tell us what you need",
+                    "text": "Crop, amount and where it should go."
+                  },
+                  {
+                    "title": "We check the field",
+                    "text": "And tell you honestly what will be ready."
+                  },
+                  {
+                    "title": "Price in writing",
+                    "text": "By the ton, the bale or the box."
+                  },
+                  {
+                    "title": "Pick up or delivery",
+                    "text": "On the day we agree."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "service-areas",
+              "props": {
+                "eyebrow": "Where to find us",
+                "heading": "Markets and delivery routes",
+                "intro": "We stop in these places every week in season.",
+                "count": 12,
+                "link": {
+                  "label": "All places",
+                  "url": "/service-areas/"
+                }
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "People ask us at the market",
+                "count": 5
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Buying by the box or by the truck?",
+                "heading": "Ask what is ready this week",
+                "text": "We answer with a price and a pickup day.",
+                "primary": {
+                  "label": "Ask for prices",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              },
+              "media": {
+                "image": "agriculture-tractor"
+              }
+            }
+          ]
+        },
+        {
+          "id": "greenline",
+          "name": "Greenline",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Modern growing",
+                "heading": "Fresh greens, every week of the year",
+                "text": "Greenhouse vegetables and seedlings for shops, kitchens and growers.",
+                "primary": {
+                  "label": "Ask for a price list",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "Products",
+                  "url": "/products/"
+                },
+                "actions": [
+                  {
+                    "label": "For shops",
+                    "icon": "bag",
+                    "url": "/quote/"
+                  },
+                  {
+                    "label": "For kitchens",
+                    "icon": "fork",
+                    "url": "/quote/"
+                  },
+                  {
+                    "label": "For growers",
+                    "icon": "leaf",
+                    "url": "/services/"
+                  }
+                ],
+                "stats": [
+                  {
+                    "value": "1,200",
+                    "label": "acres farmed"
+                  },
+                  {
+                    "value": "4",
+                    "label": "generations"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "agriculture-greenhouse",
+                "images": [
+                  "agriculture-market"
+                ]
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "What we do",
+                "heading": "From our fields to your table, barn or shop",
+                "intro": "Crops, feed, plants and field work from one farm.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "eyebrow": "Why buy from us",
+                "heading": "Food and feed with an address",
+                "background": "dark",
+                "items": [
+                  {
+                    "icon": "sun",
+                    "title": "Grown here",
+                    "text": "You can walk the field your order came from."
+                  },
+                  {
+                    "icon": "truck",
+                    "title": "Delivery or pickup",
+                    "text": "Say how far you deliver and on which days."
+                  },
+                  {
+                    "icon": "chart",
+                    "title": "Weights you can check",
+                    "text": "Every load goes over the scale with a ticket."
+                  },
+                  {
+                    "icon": "phone",
+                    "title": "The farmer answers",
+                    "text": "No call center, just someone with muddy boots."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "eyebrow": "In season",
+                "heading": "What we have right now",
+                "contentType": "product",
+                "perPage": 3,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "All products",
+                  "url": "/products/"
+                }
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "The farm",
+                "heading": "The same land, four generations",
+                "text": "Tell people who farms the land today and how it started.\n\nWrite about the soil, the animals and one decision you are proud of. If you hold a certificate, name it here with its number.",
+                "background": "surface",
+                "points": [
+                  "Family run",
+                  "Visitors welcome on open days",
+                  "Fields within 10 miles"
+                ],
+                "link": {
+                  "label": "Our farm",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "agriculture-tractor"
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "eyebrow": "How to order",
+                "heading": "From the field to your door",
+                "items": [
+                  {
+                    "title": "Tell us what you need",
+                    "text": "Crop, amount and where it should go."
+                  },
+                  {
+                    "title": "We check the field",
+                    "text": "And tell you honestly what will be ready."
+                  },
+                  {
+                    "title": "Price in writing",
+                    "text": "By the ton, the bale or the box."
+                  },
+                  {
+                    "title": "Pick up or delivery",
+                    "text": "On the day we agree."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Customers",
+                "heading": "What buyers say",
+                "background": "surface",
+                "count": 3
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "People ask us at the market",
+                "count": 5
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Buying by the box or by the truck?",
+                "heading": "Ask what is ready this week",
+                "text": "We answer with a price and a pickup day.",
+                "primary": {
+                  "label": "Ask for prices",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "marketday",
+          "name": "Market Day",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Farm stand and weekly boxes",
+                "heading": "Picked this morning",
+                "text": "Come to the stand on Saturday or let us pack a box for you.",
+                "primary": {
+                  "label": "Order a box",
+                  "url": "/quote/"
+                },
+                "actions": [
+                  {
+                    "label": "This week",
+                    "icon": "leaf",
+                    "url": "/products/",
+                    "text": "What is ripe now"
+                  },
+                  {
+                    "label": "Where to find us",
+                    "icon": "pin",
+                    "url": "/service-areas/",
+                    "text": "Markets and hours"
+                  },
+                  {
+                    "label": "Visit the farm",
+                    "icon": "sun",
+                    "url": "/events/",
+                    "text": "Open days"
+                  }
+                ]
+              },
+              "media": {
+                "image": "agriculture-market"
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "eyebrow": "In season",
+                "heading": "What we have right now",
+                "contentType": "product",
+                "perPage": 6,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "All products",
+                  "url": "/products/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "props": {
+                "eyebrow": "Who we grow for",
+                "heading": "Find your way in",
+                "background": "surface",
+                "items": [
+                  {
+                    "title": "Families",
+                    "text": "Weekly boxes and the farm stand.",
+                    "link": {
+                      "label": "What is in season",
+                      "url": "/products/"
+                    }
+                  },
+                  {
+                    "title": "Shops and kitchens",
+                    "text": "Steady supply with one contact.",
+                    "link": {
+                      "label": "Ask for a price list",
+                      "url": "/quote/"
+                    }
+                  },
+                  {
+                    "title": "Other farms",
+                    "text": "Seed, feed and field work.",
+                    "link": {
+                      "label": "Our services",
+                      "url": "/services/"
+                    }
+                  }
+                ]
+              },
+              "media": {
+                "items": [
+                  "agriculture-market",
+                  "agriculture-greenhouse",
+                  "agriculture-tractor"
+                ]
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "The farm",
+                "heading": "The same land, four generations",
+                "text": "Tell people who farms the land today and how it started.\n\nWrite about the soil, the animals and one decision you are proud of. If you hold a certificate, name it here with its number.",
+                "points": [
+                  "Family run",
+                  "Visitors welcome on open days",
+                  "Fields within 10 miles"
+                ],
+                "link": {
+                  "label": "Our farm",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "agriculture-farm"
+              }
+            },
+            {
+              "component": "events-list",
+              "variant": "list",
+              "props": {
+                "eyebrow": "Open days",
+                "heading": "Come and see the farm",
+                "background": "surface",
+                "count": 4,
+                "link": {
+                  "label": "All events",
+                  "url": "/events/"
+                }
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Customers",
+                "heading": "What buyers say",
+                "count": 3
+              }
+            },
+            {
+              "component": "service-areas",
+              "props": {
+                "eyebrow": "Where to find us",
+                "heading": "Markets and delivery routes",
+                "intro": "We stop in these places every week in season.",
+                "background": "surface",
+                "count": 12,
+                "link": {
+                  "label": "All places",
+                  "url": "/service-areas/"
+                }
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "People ask us at the market",
+                "count": 5
+              }
+            },
+            {
+              "component": "posts-list",
+              "props": {
+                "eyebrow": "Farm notes",
+                "heading": "What is happening in the fields",
+                "background": "surface",
+                "count": 3,
+                "link": {
+                  "label": "All articles",
+                  "url": "/news/"
+                }
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Buying by the box or by the truck?",
+                "heading": "Ask what is ready this week",
+                "text": "We answer with a price and a pickup day.",
+                "primary": {
+                  "label": "Ask for prices",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "From our fields to your table, barn or shop",
+        "description": "Crops, feed, plants and field work from one farm."
+      }
+    },
+    {
+      "slug": "services",
+      "title": "What we do",
+      "layouts": [
+        {
+          "id": "grid",
+          "name": "Services and process",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "From our fields to your table, barn or shop",
+                "intro": "Crops, feed, plants and field work from one farm.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "count": 24,
+                "showLink": true
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "heading": "From the field to your door",
+                "items": [
+                  {
+                    "title": "Tell us what you need",
+                    "text": "Crop, amount and where it should go."
+                  },
+                  {
+                    "title": "We check the field",
+                    "text": "And tell you honestly what will be ready."
+                  },
+                  {
+                    "title": "Price in writing",
+                    "text": "By the ton, the bale or the box."
+                  },
+                  {
+                    "title": "Pick up or delivery",
+                    "text": "On the day we agree."
+                  }
+                ],
+                "background": "surface"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Ask what is ready this week",
+                "primary": {
+                  "label": "Ask for prices",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "From our fields to your table, barn or shop",
+        "description": "Crops, feed, plants and field work from one farm."
+      }
+    },
+    {
+      "slug": "products",
+      "title": "Products",
+      "layouts": [
+        {
+          "id": "catalog",
+          "name": "Catalog with search",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "What we have right now",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "contentType": "product",
+                "perPage": 12,
+                "showSearch": true,
+                "showFilter": true
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Ask what is ready this week",
+                "primary": {
+                  "label": "Ask for prices",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "What we have right now",
+        "description": "Products with price, details and availability."
+      }
+    },
+    {
+      "slug": "events",
+      "title": "Farm days",
+      "layouts": [
+        {
+          "id": "list",
+          "name": "Events by date",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Come and see the farm",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "events-list",
+              "variant": "list",
+              "props": {
+                "count": 24
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Ask what is ready this week",
+                "primary": {
+                  "label": "Ask for prices",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Come and see the farm",
+        "description": "Dates, times and places."
+      }
+    },
+    {
+      "slug": "about",
+      "title": "About",
+      "layouts": [
+        {
+          "id": "story",
+          "name": "Story and team",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "The same land, four generations",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "content-section",
+              "variant": "image-right",
+              "props": {
+                "heading": "Our story",
+                "text": "Tell people who farms the land today and how it started.\n\nWrite about the soil, the animals and one decision you are proud of. If you hold a certificate, name it here with its number.",
+                "points": [
+                  "Family run",
+                  "Visitors welcome on open days",
+                  "Fields within 10 miles"
+                ]
+              },
+              "media": {
+                "image": "agriculture-market"
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "heading": "Food and feed with an address",
+                "items": [
+                  {
+                    "icon": "sun",
+                    "title": "Grown here",
+                    "text": "You can walk the field your order came from."
+                  },
+                  {
+                    "icon": "truck",
+                    "title": "Delivery or pickup",
+                    "text": "Say how far you deliver and on which days."
+                  },
+                  {
+                    "icon": "chart",
+                    "title": "Weights you can check",
+                    "text": "Every load goes over the scale with a ticket."
+                  },
+                  {
+                    "icon": "phone",
+                    "title": "The farmer answers",
+                    "text": "No call center, just someone with muddy boots."
+                  }
+                ],
+                "background": "surface"
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "heading": "From the field to your door",
+                "items": [
+                  {
+                    "title": "Tell us what you need",
+                    "text": "Crop, amount and where it should go."
+                  },
+                  {
+                    "title": "We check the field",
+                    "text": "And tell you honestly what will be ready."
+                  },
+                  {
+                    "title": "Price in writing",
+                    "text": "By the ton, the bale or the box."
+                  },
+                  {
+                    "title": "Pick up or delivery",
+                    "text": "On the day we agree."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "team",
+              "props": {
+                "heading": "The team",
+                "background": "surface"
+              }
+            },
+            {
+              "component": "certifications",
+              "variant": "list",
+              "props": {
+                "heading": "Certificates and inspections"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Ask what is ready this week",
+                "primary": {
+                  "label": "Ask for prices",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "The same land, four generations",
+        "description": "Who we are and how we work."
+      }
+    },
+    {
+      "slug": "service-areas",
+      "title": "Where to find us",
+      "layouts": [
+        {
+          "id": "list",
+          "name": "List and map",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Markets and delivery routes",
+                "intro": "We stop in these places every week in season.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "service-areas",
+              "variant": "columns",
+              "props": {
+                "count": 60
+              }
+            },
+            {
+              "component": "map",
+              "variant": "card"
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Where to find us",
+        "description": "We stop in these places every week in season."
+      }
+    },
+    {
+      "slug": "faq",
+      "title": "FAQ",
+      "layouts": [
+        {
+          "id": "accordion",
+          "name": "Accordion",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "People ask us at the market",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "faq",
+              "variant": "accordion",
+              "props": {
+                "count": 30
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Still have a question?",
+                "primary": {
+                  "label": "Contact us",
+                  "url": "/contact/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Questions and answers",
+        "description": "Answers to common questions."
+      }
+    },
+    {
+      "slug": "news",
+      "title": "News",
+      "layouts": [
+        {
+          "id": "cards",
+          "name": "Cards",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "What is happening in the fields",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "posts-list",
+              "variant": "cards",
+              "props": {
+                "count": 12
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "News and tips",
+        "description": "Articles and company news."
+      }
+    },
+    {
+      "slug": "contact",
+      "title": "Contact",
+      "layouts": [
+        {
+          "id": "split",
+          "name": "Form and details",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "split-with-info"
+            },
+            {
+              "component": "map",
+              "variant": "card"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "name": "Form, details and map",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "stacked"
+            },
+            {
+              "component": "business-info",
+              "variant": "card"
+            },
+            {
+              "component": "map",
+              "variant": "embed"
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Contact",
+        "description": "Phone, email, address and a contact form."
+      }
+    },
+    {
+      "slug": "quote",
+      "title": "Ask for prices",
+      "layouts": [
+        {
+          "id": "form",
+          "name": "Form",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Tell us what you need",
+                "intro": "We answer with a price and a pickup day.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "quote-form"
+            },
+            {
+              "component": "testimonials",
+              "variant": "cards",
+              "props": {
+                "count": 3,
+                "background": "surface"
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Ask for prices",
+        "description": "We answer with a price and a pickup day."
+      }
+    }
+  ],
+  "conversionGoals": [
+    {
+      "id": "quote",
+      "label": "Ask for prices",
+      "primary": true,
+      "component": "quote-form"
+    },
+    {
+      "id": "call",
+      "label": "Phone call",
+      "component": "cta"
+    },
+    {
+      "id": "contact",
+      "label": "Contact form",
+      "component": "contact-form"
+    }
+  ],
+  "seo": {
+    "titlePattern": "{title} | {site}",
+    "keywords": [
+      "farm near {city}",
+      "farm stand {city}",
+      "hay for sale {city}",
+      "fresh vegetables {city}"
+    ],
+    "localLandingPages": true,
+    "urlStructure": {
+      "service": "/services/{slug}/",
+      "service_area": "/service-areas/{slug}/",
+      "product": "/products/{slug}/"
+    }
+  },
+  "structuredData": {
+    "organization": "LocalBusiness",
+    "contentTypes": {
+      "service": "Service",
+      "faq": "FAQPage",
+      "testimonial": "Review",
+      "product": "Product",
+      "event": "Event"
+    }
+  },
+  "integrations": [
+    {
+      "id": "search-console",
+      "name": "Google Search Console",
+      "purpose": "Site verification meta tag",
+      "status": "available"
+    },
+    {
+      "id": "webhooks",
+      "name": "Signed webhooks (Zapier, Make, own systems)",
+      "purpose": "Send every new lead to another tool",
+      "status": "available"
+    },
+    {
+      "id": "analytics",
+      "name": "Google Analytics 4, Tag Manager, Plausible",
+      "purpose": "Visits and conversions, after consent",
+      "status": "available"
+    },
+    {
+      "id": "google-business-profile",
+      "name": "Google Business Profile",
+      "purpose": "Reviews and map listing",
+      "status": "planned"
+    },
+    {
+      "id": "local-line",
+      "name": "Local Line, Barn2Door",
+      "purpose": "Orders and weekly boxes",
+      "status": "planned"
+    },
+    {
+      "id": "farm-weather",
+      "name": "Weather station feed",
+      "purpose": "Field conditions on the site",
+      "status": "planned"
+    }
+  ],
+  "demo": "demo/agriculture.json"
+}

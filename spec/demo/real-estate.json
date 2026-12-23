@@ -1,0 +1,544 @@
+{
+  "version": "1.0.0",
+  "industry": "real-estate",
+  "notice": "Demo content for previews. Every item is marked as demo and the site shows a notice until it is removed. Sample reviews, certificates and figures are placeholders, not real claims.",
+  "items": [
+    {
+      "type": "service",
+      "title": "Home sales",
+      "order": 1,
+      "content": "Pricing, photos, showings and paperwork handled by one agent.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Pricing, photos, showings and paperwork handled by one agent.",
+      "fields": {
+        "summary": "Pricing, photos, showings and paperwork handled by one agent.",
+        "icon": "home"
+      },
+      "terms": {
+        "service_category": [
+          "Sales"
+        ]
+      },
+      "media": "realestate-villa"
+    },
+    {
+      "type": "service",
+      "title": "Buyer representation",
+      "order": 2,
+      "content": "We search, compare and negotiate on your side of the table.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "We search, compare and negotiate on your side of the table.",
+      "fields": {
+        "summary": "We search, compare and negotiate on your side of the table.",
+        "icon": "key"
+      },
+      "terms": {
+        "service_category": [
+          "Sales"
+        ]
+      },
+      "media": "realestate-keys"
+    },
+    {
+      "type": "service",
+      "title": "Rentals",
+      "order": 3,
+      "content": "Apartments and houses with clear terms and quick answers.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Apartments and houses with clear terms and quick answers.",
+      "fields": {
+        "summary": "Apartments and houses with clear terms and quick answers.",
+        "icon": "bed"
+      },
+      "terms": {
+        "service_category": [
+          "Rentals"
+        ]
+      },
+      "media": "realestate-living"
+    },
+    {
+      "type": "service",
+      "title": "Property management",
+      "order": 4,
+      "content": "Rent, repairs and reports for owners who have other things to do.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Rent, repairs and reports for owners who have other things to do.",
+      "fields": {
+        "summary": "Rent, repairs and reports for owners who have other things to do.",
+        "icon": "calendar"
+      },
+      "terms": {
+        "service_category": [
+          "Management"
+        ]
+      },
+      "media": "realestate-street"
+    },
+    {
+      "type": "service",
+      "title": "Commercial space",
+      "order": 5,
+      "content": "Offices, shops and warehouses for lease or purchase.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Offices, shops and warehouses for lease or purchase.",
+      "fields": {
+        "summary": "Offices, shops and warehouses for lease or purchase.",
+        "icon": "warehouse"
+      },
+      "terms": {
+        "service_category": [
+          "Commercial"
+        ]
+      },
+      "media": "realestate-apartments"
+    },
+    {
+      "type": "service",
+      "title": "Home valuation",
+      "order": 6,
+      "content": "A price range based on recent sales nearby, explained in plain words.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "A price range based on recent sales nearby, explained in plain words.",
+      "fields": {
+        "summary": "A price range based on recent sales nearby, explained in plain words.",
+        "icon": "chart"
+      },
+      "terms": {
+        "service_category": [
+          "Sales"
+        ]
+      },
+      "media": "realestate-street"
+    },
+    {
+      "type": "property",
+      "title": "Sample: house with a pool",
+      "content": "A sample entry. Replace it with your own.",
+      "excerpt": "A sample entry. Replace it with your own.",
+      "fields": {
+        "listing_type": "sale",
+        "price": "645000",
+        "address": "12 Sample Street",
+        "city": "Riverbend",
+        "beds": "4",
+        "baths": "3",
+        "area_sqft": "2850",
+        "status": "available"
+      },
+      "terms": {
+        "property_type": [
+          "House"
+        ]
+      },
+      "media": "realestate-villa"
+    },
+    {
+      "type": "property",
+      "title": "Sample: city apartment",
+      "content": "A sample entry. Replace it with your own.",
+      "excerpt": "A sample entry. Replace it with your own.",
+      "fields": {
+        "listing_type": "rent",
+        "price": "1950",
+        "address": "88 Sample Avenue",
+        "city": "Eastgate",
+        "beds": "2",
+        "baths": "1",
+        "area_sqft": "940",
+        "status": "available"
+      },
+      "terms": {
+        "property_type": [
+          "Apartment"
+        ]
+      },
+      "media": "realestate-living"
+    },
+    {
+      "type": "property",
+      "title": "Sample: family home on a quiet street",
+      "content": "A sample entry. Replace it with your own.",
+      "excerpt": "A sample entry. Replace it with your own.",
+      "fields": {
+        "listing_type": "sale",
+        "price": "389000",
+        "address": "5 Sample Lane",
+        "city": "Oak Hollow",
+        "beds": "3",
+        "baths": "2",
+        "area_sqft": "1720",
+        "status": "pending"
+      },
+      "terms": {
+        "property_type": [
+          "House"
+        ]
+      },
+      "media": "realestate-street"
+    },
+    {
+      "type": "property",
+      "title": "Sample: new-build tower, two bedrooms",
+      "content": "A sample entry. Replace it with your own.",
+      "excerpt": "A sample entry. Replace it with your own.",
+      "fields": {
+        "listing_type": "sale",
+        "price": "512000",
+        "address": "200 Sample Plaza",
+        "city": "Lakeview",
+        "beds": "2",
+        "baths": "2",
+        "area_sqft": "1180",
+        "status": "available"
+      },
+      "terms": {
+        "property_type": [
+          "Apartment"
+        ]
+      },
+      "media": "realestate-apartments"
+    },
+    {
+      "type": "property",
+      "title": "Sample: shop on Main Street",
+      "content": "A sample entry. Replace it with your own.",
+      "excerpt": "A sample entry. Replace it with your own.",
+      "fields": {
+        "listing_type": "lease",
+        "price": "3400",
+        "address": "31 Sample Street",
+        "city": "Riverbend",
+        "area_sqft": "1300",
+        "status": "available"
+      },
+      "terms": {
+        "property_type": [
+          "Commercial"
+        ]
+      },
+      "media": "retail-storefront"
+    },
+    {
+      "type": "property",
+      "title": "Sample: corner office",
+      "content": "A sample entry. Replace it with your own.",
+      "excerpt": "A sample entry. Replace it with your own.",
+      "fields": {
+        "listing_type": "lease",
+        "price": "4200",
+        "address": "200 Sample Plaza",
+        "city": "Lakeview",
+        "area_sqft": "1650",
+        "status": "available"
+      },
+      "terms": {
+        "property_type": [
+          "Commercial"
+        ]
+      },
+      "media": "professional-meeting"
+    },
+    {
+      "type": "agent",
+      "title": "Sample agent: residential sales",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "title": "Residential sales",
+        "license": "SAMPLE"
+      }
+    },
+    {
+      "type": "agent",
+      "title": "Sample agent: rentals",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "title": "Rentals",
+        "license": "SAMPLE"
+      }
+    },
+    {
+      "type": "agent",
+      "title": "Sample agent: commercial",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "title": "Commercial",
+        "license": "SAMPLE"
+      }
+    },
+    {
+      "type": "agent",
+      "title": "Sample agent: property management",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "title": "Property management",
+        "license": "SAMPLE"
+      }
+    },
+    {
+      "type": "testimonial",
+      "title": "Sample review 1",
+      "content": "This is a sample review that shows the layout. Replace it with words from a real customer who agreed to be quoted.",
+      "fields": {
+        "author_name": "Sample customer 1",
+        "author_role": "Replace before launch",
+        "rating": "5",
+        "source": "direct",
+        "consent": "1"
+      }
+    },
+    {
+      "type": "testimonial",
+      "title": "Sample review 2",
+      "content": "A short sample. Real reviews work best when they name the job and the result.",
+      "fields": {
+        "author_name": "Sample customer 2",
+        "author_role": "Replace before launch",
+        "rating": "5",
+        "source": "direct",
+        "consent": "1"
+      }
+    },
+    {
+      "type": "testimonial",
+      "title": "Sample review 3",
+      "content": "Sample text in the length of a typical review, so you can see how the design handles two or three sentences. Replace it before launch.",
+      "fields": {
+        "author_name": "Sample customer 3",
+        "author_role": "Replace before launch",
+        "rating": "5",
+        "source": "direct",
+        "consent": "1"
+      }
+    },
+    {
+      "type": "testimonial",
+      "title": "Sample review 4",
+      "content": "One more sample review for the wall layout.",
+      "fields": {
+        "author_name": "Sample customer 4",
+        "author_role": "Replace before launch",
+        "rating": "5",
+        "source": "direct",
+        "consent": "1"
+      }
+    },
+    {
+      "type": "certification",
+      "title": "Sample: real estate broker license",
+      "content": "Replace with your real document.",
+      "fields": {
+        "issuer": "Replace with the issuer",
+        "number": "SAMPLE"
+      }
+    },
+    {
+      "type": "certification",
+      "title": "Sample: association membership",
+      "content": "Replace with your real document.",
+      "fields": {
+        "issuer": "Replace with the issuer",
+        "number": "SAMPLE"
+      }
+    },
+    {
+      "type": "certification",
+      "title": "Sample: professional liability insurance",
+      "content": "Replace with your real document.",
+      "fields": {
+        "issuer": "Replace with the issuer",
+        "number": "SAMPLE"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: owner",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Owner"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: operations lead",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Operations"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: customer contact",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Customer contact"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: crew lead",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Crew lead"
+      }
+    },
+    {
+      "type": "faq",
+      "title": "How do I know what my home is worth?",
+      "order": 1,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "What does an agent cost?",
+      "order": 2,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "Can I see a home on the weekend?",
+      "order": 3,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "What do I need to rent an apartment?",
+      "order": 4,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "How long does it take to sell?",
+      "order": 5,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Riverbend",
+      "order": 1,
+      "content": "A sample entry for Riverbend. Describe what people should know about this place.",
+      "excerpt": "Sample entry.",
+      "fields": {
+        "city": "Riverbend",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Oak Hollow",
+      "order": 2,
+      "content": "A sample entry for Oak Hollow. Describe what people should know about this place.",
+      "excerpt": "Sample entry.",
+      "fields": {
+        "city": "Oak Hollow",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Millbrook",
+      "order": 3,
+      "content": "A sample entry for Millbrook. Describe what people should know about this place.",
+      "excerpt": "Sample entry.",
+      "fields": {
+        "city": "Millbrook",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Stone Ridge",
+      "order": 4,
+      "content": "A sample entry for Stone Ridge. Describe what people should know about this place.",
+      "excerpt": "Sample entry.",
+      "fields": {
+        "city": "Stone Ridge",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Cedar Point",
+      "order": 5,
+      "content": "A sample entry for Cedar Point. Describe what people should know about this place.",
+      "excerpt": "Sample entry.",
+      "fields": {
+        "city": "Cedar Point",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Fairhaven",
+      "order": 6,
+      "content": "A sample entry for Fairhaven. Describe what people should know about this place.",
+      "excerpt": "Sample entry.",
+      "fields": {
+        "city": "Fairhaven",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Eastgate",
+      "order": 7,
+      "content": "A sample entry for Eastgate. Describe what people should know about this place.",
+      "excerpt": "Sample entry.",
+      "fields": {
+        "city": "Eastgate",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Lakeview",
+      "order": 8,
+      "content": "A sample entry for Lakeview. Describe what people should know about this place.",
+      "excerpt": "Sample entry.",
+      "fields": {
+        "city": "Lakeview",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "post",
+      "title": "What to look at on a first viewing",
+      "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
+      "excerpt": "A sample article that shows the layout. Replace it with your own.",
+      "media": "realestate-living"
+    },
+    {
+      "type": "post",
+      "title": "Five repairs that pay off before a sale",
+      "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
+      "excerpt": "A sample article that shows the layout. Replace it with your own.",
+      "media": "realestate-villa"
+    },
+    {
+      "type": "post",
+      "title": "Renting out your home: where to begin",
+      "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
+      "excerpt": "A sample article that shows the layout. Replace it with your own.",
+      "media": "realestate-keys"
+    }
+  ]
+}

@@ -29,20 +29,10 @@
       ],
       "fields": [
         {
-          "key": "sku",
-          "label": "SKU",
-          "type": "text"
-        },
-        {
           "key": "price",
           "label": "Price",
-          "type": "number"
-        },
-        {
-          "key": "currency",
-          "label": "Currency",
-          "type": "text",
-          "help": "ISO code, for example USD."
+          "type": "number",
+          "format": "money"
         },
         {
           "key": "availability",
@@ -59,6 +49,17 @@
           "key": "brand",
           "label": "Brand",
           "type": "text"
+        },
+        {
+          "key": "sku",
+          "label": "SKU",
+          "type": "text"
+        },
+        {
+          "key": "currency",
+          "label": "Currency",
+          "type": "text",
+          "help": "ISO code, for example USD."
         }
       ],
       "schemaOrg": "Product",

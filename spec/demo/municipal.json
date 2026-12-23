@@ -1,0 +1,499 @@
+{
+  "version": "1.0.0",
+  "industry": "municipal",
+  "notice": "Demo content for previews. Every item is marked as demo and the site shows a notice until it is removed. Sample reviews, certificates and figures are placeholders, not real claims.",
+  "items": [
+    {
+      "type": "service",
+      "title": "Permits and licenses",
+      "order": 1,
+      "content": "What you need to build, open a business or hold an event.\n\nThis is sample text. Say who it is for, what it includes and how to get it.",
+      "excerpt": "What you need to build, open a business or hold an event.",
+      "fields": {
+        "summary": "What you need to build, open a business or hold an event.",
+        "icon": "doc"
+      },
+      "terms": {
+        "service_category": [
+          "City hall"
+        ]
+      },
+      "media": "municipal-hall"
+    },
+    {
+      "type": "service",
+      "title": "Water and trash",
+      "order": 2,
+      "content": "Collection days, bills and who to call when it leaks.\n\nThis is sample text. Say who it is for, what it includes and how to get it.",
+      "excerpt": "Collection days, bills and who to call when it leaks.",
+      "fields": {
+        "summary": "Collection days, bills and who to call when it leaks.",
+        "icon": "drop"
+      },
+      "terms": {
+        "service_category": [
+          "At home"
+        ]
+      },
+      "media": "municipal-street"
+    },
+    {
+      "type": "service",
+      "title": "Streets and sidewalks",
+      "order": 3,
+      "content": "Potholes, street lights and snow.\n\nThis is sample text. Say who it is for, what it includes and how to get it.",
+      "excerpt": "Potholes, street lights and snow.",
+      "fields": {
+        "summary": "Potholes, street lights and snow.",
+        "icon": "route"
+      },
+      "terms": {
+        "service_category": [
+          "At home"
+        ]
+      },
+      "media": "municipal-bridge"
+    },
+    {
+      "type": "service",
+      "title": "Parks and recreation",
+      "order": 4,
+      "content": "Playgrounds, courts, classes and shelters you can reserve.\n\nThis is sample text. Say who it is for, what it includes and how to get it.",
+      "excerpt": "Playgrounds, courts, classes and shelters you can reserve.",
+      "fields": {
+        "summary": "Playgrounds, courts, classes and shelters you can reserve.",
+        "icon": "tree"
+      },
+      "terms": {
+        "service_category": [
+          "Community"
+        ]
+      },
+      "media": "municipal-park"
+    },
+    {
+      "type": "service",
+      "title": "Library",
+      "order": 5,
+      "content": "Books, computers, homework help and story time.\n\nThis is sample text. Say who it is for, what it includes and how to get it.",
+      "excerpt": "Books, computers, homework help and story time.",
+      "fields": {
+        "summary": "Books, computers, homework help and story time.",
+        "icon": "book"
+      },
+      "terms": {
+        "service_category": [
+          "Community"
+        ]
+      },
+      "media": "municipal-library"
+    },
+    {
+      "type": "service",
+      "title": "Police and fire",
+      "order": 6,
+      "content": "Non-emergency numbers, reports and safety visits. In an emergency call 911.\n\nThis is sample text. Say who it is for, what it includes and how to get it.",
+      "excerpt": "Non-emergency numbers, reports and safety visits. In an emergency call 911.",
+      "fields": {
+        "summary": "Non-emergency numbers, reports and safety visits. In an emergency call 911.",
+        "icon": "shield"
+      },
+      "terms": {
+        "service_category": [
+          "Safety"
+        ]
+      },
+      "media": "municipal-street"
+    },
+    {
+      "type": "project",
+      "title": "Sample project: bridge repair",
+      "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "fields": {
+        "location": "River Street",
+        "duration": "14 months"
+      },
+      "terms": {
+        "project_type": [
+          "Streets"
+        ]
+      },
+      "media": "municipal-bridge"
+    },
+    {
+      "type": "project",
+      "title": "Sample project: new playground",
+      "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "fields": {
+        "location": "Oak Park",
+        "duration": "5 months"
+      },
+      "terms": {
+        "project_type": [
+          "Parks"
+        ]
+      },
+      "media": "municipal-park"
+    },
+    {
+      "type": "project",
+      "title": "Sample project: Main Street trees",
+      "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "fields": {
+        "location": "Downtown",
+        "duration": "2 years"
+      },
+      "terms": {
+        "project_type": [
+          "Streets"
+        ]
+      },
+      "media": "municipal-street"
+    },
+    {
+      "type": "project",
+      "title": "Sample project: library reading room",
+      "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "fields": {
+        "location": "Public library",
+        "duration": "8 months"
+      },
+      "terms": {
+        "project_type": [
+          "Buildings"
+        ]
+      },
+      "media": "municipal-library"
+    },
+    {
+      "type": "project",
+      "title": "Sample project: city hall steps",
+      "content": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "excerpt": "A sample entry that shows how finished work looks. Replace it with your own work, numbers and photos.",
+      "fields": {
+        "location": "City hall",
+        "duration": "3 months"
+      },
+      "terms": {
+        "project_type": [
+          "Buildings"
+        ]
+      },
+      "media": "municipal-hall"
+    },
+    {
+      "type": "event",
+      "title": "Sample event: council meeting",
+      "content": "A sample event. Replace it with a real one and say who it is for.",
+      "fields": {
+        "start": "+8 days 18:00",
+        "venue": "City hall"
+      },
+      "media": "municipal-hall"
+    },
+    {
+      "type": "event",
+      "title": "Sample event: story time",
+      "content": "A sample event. Replace it with a real one and say who it is for.",
+      "fields": {
+        "start": "+11 days 10:30",
+        "venue": "Library"
+      },
+      "media": "municipal-library"
+    },
+    {
+      "type": "event",
+      "title": "Sample event: park clean-up",
+      "content": "A sample event. Replace it with a real one and say who it is for.",
+      "fields": {
+        "start": "+19 days 09:00",
+        "venue": "Oak Park"
+      },
+      "media": "municipal-park"
+    },
+    {
+      "type": "event",
+      "title": "Sample event: budget hearing",
+      "content": "A sample event. Replace it with a real one and say who it is for.",
+      "fields": {
+        "start": "+33 days 17:30",
+        "venue": "City hall"
+      },
+      "media": "municipal-street"
+    },
+    {
+      "type": "document",
+      "title": "Sample document: council agenda",
+      "content": "A sample entry without a file. Upload the real document here.",
+      "terms": {
+        "document_category": [
+          "Meetings"
+        ]
+      }
+    },
+    {
+      "type": "document",
+      "title": "Sample document: city budget",
+      "content": "A sample entry without a file. Upload the real document here.",
+      "terms": {
+        "document_category": [
+          "Budget"
+        ]
+      }
+    },
+    {
+      "type": "document",
+      "title": "Sample document: building permit form",
+      "content": "A sample entry without a file. Upload the real document here.",
+      "terms": {
+        "document_category": [
+          "Forms"
+        ]
+      }
+    },
+    {
+      "type": "document",
+      "title": "Sample document: park rules",
+      "content": "A sample entry without a file. Upload the real document here.",
+      "terms": {
+        "document_category": [
+          "Rules"
+        ]
+      }
+    },
+    {
+      "type": "job",
+      "title": "Sample job: parks crew",
+      "content": "A sample job opening. Replace it with a real one: duties, schedule, pay and how to apply.",
+      "fields": {
+        "location": "City parks",
+        "employment_type": "FULL_TIME"
+      }
+    },
+    {
+      "type": "job",
+      "title": "Sample job: librarian",
+      "content": "A sample job opening. Replace it with a real one: duties, schedule, pay and how to apply.",
+      "fields": {
+        "location": "Library",
+        "employment_type": "FULL_TIME"
+      }
+    },
+    {
+      "type": "job",
+      "title": "Sample job: permit clerk",
+      "content": "A sample job opening. Replace it with a real one: duties, schedule, pay and how to apply.",
+      "fields": {
+        "location": "City hall",
+        "employment_type": "FULL_TIME"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: mayor",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Mayor"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: council member, district 1",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Council member"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: city manager",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "City manager"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: city clerk",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "City clerk"
+      }
+    },
+    {
+      "type": "faq",
+      "title": "When is my trash collected?",
+      "order": 1,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "How do I get a building permit?",
+      "order": 2,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "Where can I pay my water bill?",
+      "order": 3,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "How do I speak at a council meeting?",
+      "order": 4,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "How do I ask for a public record?",
+      "order": 5,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Riverbend",
+      "order": 1,
+      "content": "A sample entry for Riverbend. Describe what people should know about this place.",
+      "excerpt": "Sample entry.",
+      "fields": {
+        "city": "Riverbend",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Oak Hollow",
+      "order": 2,
+      "content": "A sample entry for Oak Hollow. Describe what people should know about this place.",
+      "excerpt": "Sample entry.",
+      "fields": {
+        "city": "Oak Hollow",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Millbrook",
+      "order": 3,
+      "content": "A sample entry for Millbrook. Describe what people should know about this place.",
+      "excerpt": "Sample entry.",
+      "fields": {
+        "city": "Millbrook",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Stone Ridge",
+      "order": 4,
+      "content": "A sample entry for Stone Ridge. Describe what people should know about this place.",
+      "excerpt": "Sample entry.",
+      "fields": {
+        "city": "Stone Ridge",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Cedar Point",
+      "order": 5,
+      "content": "A sample entry for Cedar Point. Describe what people should know about this place.",
+      "excerpt": "Sample entry.",
+      "fields": {
+        "city": "Cedar Point",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Fairhaven",
+      "order": 6,
+      "content": "A sample entry for Fairhaven. Describe what people should know about this place.",
+      "excerpt": "Sample entry.",
+      "fields": {
+        "city": "Fairhaven",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Eastgate",
+      "order": 7,
+      "content": "A sample entry for Eastgate. Describe what people should know about this place.",
+      "excerpt": "Sample entry.",
+      "fields": {
+        "city": "Eastgate",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Lakeview",
+      "order": 8,
+      "content": "A sample entry for Lakeview. Describe what people should know about this place.",
+      "excerpt": "Sample entry.",
+      "fields": {
+        "city": "Lakeview",
+        "region": "Sample County"
+      }
+    },
+    {
+      "type": "post",
+      "title": "Leaf collection starts next month",
+      "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
+      "excerpt": "A sample article that shows the layout. Replace it with your own.",
+      "media": "municipal-park"
+    },
+    {
+      "type": "post",
+      "title": "Bridge repair: which lanes stay open",
+      "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
+      "excerpt": "A sample article that shows the layout. Replace it with your own.",
+      "media": "municipal-bridge"
+    },
+    {
+      "type": "post",
+      "title": "New reading hours at the library",
+      "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
+      "excerpt": "A sample article that shows the layout. Replace it with your own.",
+      "media": "municipal-library"
+    },
+    {
+      "type": "post",
+      "title": "What the council decided this week",
+      "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
+      "excerpt": "A sample article that shows the layout. Replace it with your own.",
+      "media": "municipal-hall"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "medical-companion",
+  "version": "1.0.0",
+  "name": "Companion",
+  "description": "For animal clinics: warm sand and forest, big paws-friendly pictures and a visit request in the hero.",
+  "scope": "industry",
+  "industry": "medical",
+  "homeLayout": "companion",
+  "picture": "medical-vet",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#fffdf7",
+        "surface": "#f4ecd9",
+        "text": "#26301f",
+        "muted": "#5c6650",
+        "primary": "#4a6b1e",
+        "onPrimary": "#ffffff",
+        "accent": "#f2a541",
+        "onAccent": "#111111",
+        "border": "#d9d4c1",
+        "deep": "#2d3d1c",
+        "onDeep": "#ffffff",
+        "accentLight": "#f2a541"
+      },
+      "dark": {
+        "background": "#141b0d",
+        "surface": "#242b1e",
+        "text": "#f3f4f6",
+        "muted": "#acafab",
+        "primary": "#849a66",
+        "onPrimary": "#111111",
+        "accent": "#f2a541",
+        "onAccent": "#111111",
+        "border": "#43493e",
+        "deep": "#0c1008",
+        "onDeep": "#ffffff",
+        "card": "#242b1e",
+        "accentLight": "#f2a541"
+      }
+    },
+    "font": {
+      "heading": "bricolage-grotesque",
+      "body": "source-sans-3",
+      "baseSize": 18,
+      "scale": 1.28,
+      "headingWeight": 750,
+      "bodyWeight": 400,
+      "lineHeight": 1.65,
+      "headingCase": "none",
+      "letterSpacing": -0.02,
+      "display": 1.1
+    },
+    "space": {
+      "unit": 4,
+      "section": "regular",
+      "container": 1240,
+      "gutter": 24
+    },
+    "radius": {
+      "small": 10,
+      "medium": 16,
+      "large": 22,
+      "button": "rounded"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "soft"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "elevated",
+    "headerSurface": "light",
+    "footerSurface": "dark",
+    "heroOverlay": "brand",
+    "imageShape": "rounded",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "left",
+    "eyebrow": "bar",
+    "texture": "dots",
+    "buttonStyle": "solid"
+  },
+  "components": {
+    "site-header": "split-cta",
+    "hero": "form",
+    "service-grid": "raised",
+    "project-portfolio": "grid",
+    "stats": "band",
+    "testimonials": "cards",
+    "cta": "band",
+    "content-section": "image-left",
+    "features": "icons",
+    "timeline": "horizontal",
+    "faq": "accordion",
+    "listing": "grid",
+    "posts-list": "list",
+    "team": "cards",
+    "service-areas": "panel",
+    "quote-form": "compact",
+    "contact-form": "split-with-info",
+    "certifications": "logos",
+    "site-footer": "big-cta",
+    "entry-header": "photo"
+  }
+}

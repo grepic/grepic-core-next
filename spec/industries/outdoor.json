@@ -1,0 +1,1514 @@
+{
+  "$schema": "../schemas/industry-profile.schema.json",
+  "id": "outdoor",
+  "version": "1.0.0",
+  "name": "Outdoor & Recreation",
+  "status": "ready",
+  "description": "Campgrounds, guides, rentals and lodges. Sells the feeling with large pictures, converts with trip requests by date and number of people.",
+  "subIndustries": [
+    {
+      "id": "campground",
+      "name": "Campground",
+      "schemaOrg": "Campground",
+      "services": [
+        "Tent sites",
+        "Cabins",
+        "RV sites"
+      ]
+    },
+    {
+      "id": "outfitter",
+      "name": "Outfitter and rental",
+      "schemaOrg": "SportsActivityLocation",
+      "services": [
+        "Kayaks",
+        "Bikes",
+        "Gear"
+      ]
+    },
+    {
+      "id": "guide",
+      "name": "Guides and tours",
+      "schemaOrg": "TouristAttraction",
+      "services": [
+        "Hikes",
+        "Fishing",
+        "Climbing"
+      ]
+    },
+    {
+      "id": "lodge",
+      "name": "Lodge and cabins",
+      "schemaOrg": "LodgingBusiness",
+      "services": [
+        "Cabins",
+        "Meals",
+        "Retreats"
+      ]
+    }
+  ],
+  "modules": {
+    "recommended": [
+      "services",
+      "equipment",
+      "events",
+      "testimonials",
+      "team",
+      "certifications",
+      "faq",
+      "leads",
+      "quote-requests",
+      "seo",
+      "local-seo",
+      "redirects",
+      "media-optimization",
+      "security",
+      "search",
+      "accessibility-tools"
+    ],
+    "optional": [
+      "documents",
+      "careers",
+      "projects",
+      "service-areas",
+      "multilingual",
+      "analytics",
+      "external-api",
+      "job-applications"
+    ]
+  },
+  "fields": {
+    "service": [
+      {
+        "key": "difficulty",
+        "label": "Difficulty",
+        "type": "select",
+        "options": {
+          "easy": "Easy",
+          "moderate": "Moderate",
+          "hard": "Hard"
+        }
+      },
+      {
+        "key": "group_size",
+        "label": "Group size",
+        "type": "text"
+      },
+      {
+        "key": "season",
+        "label": "Season",
+        "type": "text"
+      }
+    ],
+    "equipment": [
+      {
+        "key": "deposit",
+        "label": "Deposit ($)",
+        "type": "number"
+      }
+    ]
+  },
+  "designs": [
+    "outdoor-basecamp",
+    "outdoor-lakeside",
+    "outdoor-trailhead",
+    "outdoor-hideaway"
+  ],
+  "navigation": [
+    {
+      "label": "Trips & stays",
+      "page": "services"
+    },
+    {
+      "label": "Rental",
+      "page": "equipment"
+    },
+    {
+      "label": "Calendar",
+      "page": "events"
+    },
+    {
+      "label": "About",
+      "page": "about",
+      "children": [
+        {
+          "label": "FAQ",
+          "page": "faq"
+        },
+        {
+          "label": "News",
+          "page": "news"
+        }
+      ]
+    },
+    {
+      "label": "Contact",
+      "page": "contact"
+    }
+  ],
+  "menus": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "description": "Main pages in one row, the rest under About.",
+      "items": [
+        {
+          "label": "Trips & stays",
+          "page": "services"
+        },
+        {
+          "label": "Rental",
+          "page": "equipment"
+        },
+        {
+          "label": "Calendar",
+          "page": "events"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "FAQ",
+              "page": "faq"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "mega",
+      "name": "Wide menu with services",
+      "description": "Services and other content open as a wide panel with live links to your content.",
+      "header": "mega",
+      "items": [
+        {
+          "label": "Trips & stays",
+          "page": "services",
+          "source": "services"
+        },
+        {
+          "label": "Rental",
+          "page": "equipment",
+          "source": "equipment"
+        },
+        {
+          "label": "Calendar",
+          "page": "events"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "FAQ",
+              "page": "faq"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "short",
+      "name": "Short menu",
+      "description": "Four links for one-page and campaign sites.",
+      "items": [
+        {
+          "label": "Trips & stays",
+          "page": "services"
+        },
+        {
+          "label": "Rental",
+          "page": "equipment"
+        },
+        {
+          "label": "About",
+          "page": "about"
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    }
+  ],
+  "chrome": {
+    "topText": "Trips, rental and places to sleep",
+    "ctaLabel": "Plan a trip",
+    "ctaPage": "quote",
+    "secondaryLabel": "Contact",
+    "secondaryPage": "contact",
+    "footerHeading": "Leave the phone, take a paddle",
+    "footerText": "Water, forest and mountain, with or without a guide."
+  },
+  "labels": {
+    "services": "Trips & stays",
+    "moreServices": "More trips and stays"
+  },
+  "quoteForm": {
+    "fields": [
+      "service",
+      "preferred_date",
+      "guests"
+    ],
+    "labels": {
+      "service": "What would you like to do?",
+      "guests": "How many people?",
+      "message": "Ages, experience and wishes"
+    },
+    "note": "This is a request. Your trip is booked once we confirm the date and price.",
+    "submitLabel": "Send my plan",
+    "steps": [
+      "The trip",
+      "Date and group",
+      "About you"
+    ],
+    "heading": "Plan a trip"
+  },
+  "pages": [
+    {
+      "slug": "",
+      "title": "Home",
+      "layouts": [
+        {
+          "id": "basecamp",
+          "name": "Basecamp",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Camping and guided trips",
+                "heading": "Sleep under a bigger sky",
+                "text": "Tent sites, cabins and guides at the edge of the mountains.",
+                "primary": {
+                  "label": "Plan a trip",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "Where to stay",
+                  "url": "/services/"
+                },
+                "stats": [
+                  {
+                    "value": "35",
+                    "label": "miles of trail"
+                  },
+                  {
+                    "value": "60",
+                    "label": "boats and bikes"
+                  },
+                  {
+                    "value": "24",
+                    "label": "tent sites"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "outdoor-camp"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Trips and stays",
+                "heading": "Ways to spend a day outside",
+                "intro": "Water, forest and mountain, with or without a guide.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All trips",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "About us",
+                "heading": "We came for a summer and stayed",
+                "text": "Tell guests who runs the place and how you ended up here.\n\nMention permits, first-aid training and group sizes, because people ask.",
+                "background": "surface",
+                "points": [
+                  "Small groups",
+                  "Gear checked every day",
+                  "Trips in English and Spanish"
+                ],
+                "link": {
+                  "label": "Meet the guides",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "outdoor-cabin"
+              }
+            },
+            {
+              "component": "features",
+              "variant": "split-list",
+              "props": {
+                "eyebrow": "A day with us",
+                "heading": "From the first coffee to the campfire",
+                "items": [
+                  {
+                    "title": "Morning",
+                    "text": "Coffee, gear check and a look at the sky."
+                  },
+                  {
+                    "title": "Noon",
+                    "text": "Lunch where the view is best."
+                  },
+                  {
+                    "title": "Afternoon",
+                    "text": "A swim, a summit or a nap."
+                  },
+                  {
+                    "title": "Evening",
+                    "text": "Fire, stories and tired feet."
+                  }
+                ]
+              },
+              "media": {
+                "image": "outdoor-trail"
+              }
+            },
+            {
+              "component": "events-list",
+              "variant": "cards",
+              "props": {
+                "eyebrow": "Calendar",
+                "heading": "Next group trips",
+                "background": "surface",
+                "count": 3,
+                "link": {
+                  "label": "Full calendar",
+                  "url": "/events/"
+                }
+              }
+            },
+            {
+              "component": "testimonials",
+              "variant": "quote-large",
+              "props": {
+                "eyebrow": "Our guests",
+                "heading": "What people say on the way home",
+                "count": 1
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "eyebrow": "Rental",
+                "heading": "Gear you can take today",
+                "background": "surface",
+                "contentType": "equipment",
+                "perPage": 4,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "All rental gear",
+                  "url": "/equipment/"
+                }
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "The weather looks good",
+                "heading": "Leave the phone, take a paddle",
+                "text": "Send a date and the number of people. We answer with a plan.",
+                "primary": {
+                  "label": "Plan a trip",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              },
+              "media": {
+                "image": "outdoor-kayak"
+              }
+            }
+          ]
+        },
+        {
+          "id": "lakeside",
+          "name": "Lakeside",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Kayaks, boards and calm water",
+                "heading": "The lake is quiet at eight",
+                "text": "Tours for beginners and boats for people who already know.",
+                "primary": {
+                  "label": "Pick a tour",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "Rent a kayak",
+                  "url": "/equipment/"
+                },
+                "highlights": [
+                  "Lessons included",
+                  "Life jackets for all sizes",
+                  "Dogs welcome"
+                ]
+              },
+              "media": {
+                "image": "outdoor-kayak"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Trips and stays",
+                "heading": "Ways to spend a day outside",
+                "intro": "Water, forest and mountain, with or without a guide.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All trips",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "eyebrow": "Rental",
+                "heading": "Gear you can take today",
+                "background": "surface",
+                "contentType": "equipment",
+                "perPage": 3,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "All rental gear",
+                  "url": "/equipment/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "eyebrow": "Why with us",
+                "heading": "Come back tired and happy",
+                "items": [
+                  {
+                    "icon": "users",
+                    "title": "Guides who live here",
+                    "text": "They know the trail in rain, fog and August."
+                  },
+                  {
+                    "icon": "shield",
+                    "title": "Safety talk first",
+                    "text": "Everyone learns the basics before we set off."
+                  },
+                  {
+                    "icon": "sun",
+                    "title": "Weather plan",
+                    "text": "Say what happens when it storms: new date or money back."
+                  },
+                  {
+                    "icon": "leaf",
+                    "title": "Leave no trace",
+                    "text": "We bring back everything we take out."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "About us",
+                "heading": "We came for a summer and stayed",
+                "text": "Tell guests who runs the place and how you ended up here.\n\nMention permits, first-aid training and group sizes, because people ask.",
+                "background": "surface",
+                "points": [
+                  "Small groups",
+                  "Gear checked every day",
+                  "Trips in English and Spanish"
+                ],
+                "link": {
+                  "label": "Meet the guides",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "outdoor-camp"
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Our guests",
+                "heading": "What people say on the way home",
+                "count": 3
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "eyebrow": "How to book",
+                "heading": "Four steps to the trailhead",
+                "background": "surface",
+                "items": [
+                  {
+                    "title": "Pick a trip",
+                    "text": "Or tell us what you like and we suggest one."
+                  },
+                  {
+                    "title": "Send the date",
+                    "text": "And how many of you are coming."
+                  },
+                  {
+                    "title": "We confirm",
+                    "text": "With the price, a packing list and where to meet."
+                  },
+                  {
+                    "title": "Go outside",
+                    "text": "We take care of the rest."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "Before you pack",
+                "count": 5
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "The weather looks good",
+                "heading": "Leave the phone, take a paddle",
+                "text": "Send a date and the number of people. We answer with a plan.",
+                "primary": {
+                  "label": "Plan a trip",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "trailhead",
+          "name": "Trailhead",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Hiking and biking",
+                "heading": "Thirty-five miles of good reasons",
+                "text": "Marked trails, honest maps and a place to rent what you forgot.",
+                "primary": {
+                  "label": "Find a trail",
+                  "url": "/services/"
+                },
+                "actions": [
+                  {
+                    "label": "Hike",
+                    "icon": "mountain",
+                    "url": "/services/",
+                    "text": "Trails and guides"
+                  },
+                  {
+                    "label": "Ride",
+                    "icon": "route",
+                    "url": "/equipment/",
+                    "text": "Bikes by the hour"
+                  },
+                  {
+                    "label": "Sleep",
+                    "icon": "tent",
+                    "url": "/services/",
+                    "text": "Tents and cabins"
+                  }
+                ]
+              },
+              "media": {
+                "image": "outdoor-trail"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Trips and stays",
+                "heading": "Ways to spend a day outside",
+                "intro": "Water, forest and mountain, with or without a guide.",
+                "background": "surface",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All trips",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "eyebrow": "Rental",
+                "heading": "Gear you can take today",
+                "contentType": "equipment",
+                "perPage": 3,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "All rental gear",
+                  "url": "/equipment/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "variant": "panels",
+              "props": {
+                "eyebrow": "Where to start",
+                "heading": "Choose your kind of day",
+                "items": [
+                  {
+                    "title": "First time out",
+                    "text": "Short, easy and with someone next to you.",
+                    "link": {
+                      "label": "Easy trips",
+                      "url": "/services/"
+                    }
+                  },
+                  {
+                    "title": "Families",
+                    "text": "Trips that work with small legs.",
+                    "link": {
+                      "label": "Family days",
+                      "url": "/services/"
+                    }
+                  },
+                  {
+                    "title": "Bring your own plan",
+                    "text": "Rent the gear, take the map and go.",
+                    "link": {
+                      "label": "Rent gear",
+                      "url": "/equipment/"
+                    }
+                  }
+                ]
+              },
+              "media": {
+                "items": [
+                  "outdoor-kayak",
+                  "outdoor-camp",
+                  "outdoor-bikes"
+                ]
+              }
+            },
+            {
+              "component": "events-list",
+              "variant": "list",
+              "props": {
+                "eyebrow": "Calendar",
+                "heading": "Next group trips",
+                "background": "surface",
+                "count": 4,
+                "link": {
+                  "label": "Full calendar",
+                  "url": "/events/"
+                }
+              }
+            },
+            {
+              "component": "stats",
+              "props": {
+                "heading": "The outdoors in numbers",
+                "items": [
+                  {
+                    "value": "35",
+                    "label": "miles of trail"
+                  },
+                  {
+                    "value": "60",
+                    "label": "boats and bikes"
+                  },
+                  {
+                    "value": "24",
+                    "label": "tent sites"
+                  },
+                  {
+                    "value": "12",
+                    "label": "guides"
+                  }
+                ],
+                "sample": true,
+                "text": "Replace these sample figures with ones you can back up."
+              },
+              "media": {
+                "image": "outdoor-bikes"
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "Before you pack",
+                "count": 5
+              }
+            },
+            {
+              "component": "posts-list",
+              "props": {
+                "eyebrow": "Trail notes",
+                "heading": "Routes, weather and gear",
+                "background": "surface",
+                "count": 3,
+                "link": {
+                  "label": "All articles",
+                  "url": "/news/"
+                }
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "The weather looks good",
+                "heading": "Leave the phone, take a paddle",
+                "text": "Send a date and the number of people. We answer with a plan.",
+                "primary": {
+                  "label": "Plan a trip",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              },
+              "media": {
+                "image": "outdoor-trail"
+              }
+            }
+          ]
+        },
+        {
+          "id": "hideaway",
+          "name": "Hideaway",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Cabins in the woods",
+                "heading": "Nobody will find you here",
+                "text": "Four cabins, one lake and a wood stove already warm when you arrive.",
+                "primary": {
+                  "label": "Ask for dates",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "The cabins",
+                  "url": "/services/"
+                },
+                "actions": [
+                  {
+                    "label": "What to bring",
+                    "icon": "bag",
+                    "url": "/faq/"
+                  },
+                  {
+                    "label": "How to get here",
+                    "icon": "pin",
+                    "url": "/contact/"
+                  },
+                  {
+                    "label": "Things to do",
+                    "icon": "mountain",
+                    "url": "/services/"
+                  }
+                ],
+                "stats": [
+                  {
+                    "value": "35",
+                    "label": "miles of trail"
+                  },
+                  {
+                    "value": "60",
+                    "label": "boats and bikes"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "outdoor-cabin",
+                "images": [
+                  "outdoor-kayak"
+                ]
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "About us",
+                "heading": "We came for a summer and stayed",
+                "text": "Tell guests who runs the place and how you ended up here.\n\nMention permits, first-aid training and group sizes, because people ask.",
+                "points": [
+                  "Small groups",
+                  "Gear checked every day",
+                  "Trips in English and Spanish"
+                ],
+                "link": {
+                  "label": "Meet the guides",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "outdoor-camp"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Trips and stays",
+                "heading": "Ways to spend a day outside",
+                "intro": "Water, forest and mountain, with or without a guide.",
+                "background": "surface",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All trips",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "variant": "split-list",
+              "props": {
+                "eyebrow": "A day with us",
+                "heading": "From the first coffee to the campfire",
+                "items": [
+                  {
+                    "title": "Morning",
+                    "text": "Coffee, gear check and a look at the sky."
+                  },
+                  {
+                    "title": "Noon",
+                    "text": "Lunch where the view is best."
+                  },
+                  {
+                    "title": "Afternoon",
+                    "text": "A swim, a summit or a nap."
+                  },
+                  {
+                    "title": "Evening",
+                    "text": "Fire, stories and tired feet."
+                  }
+                ]
+              },
+              "media": {
+                "image": "outdoor-cabin"
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Our guests",
+                "heading": "What people say on the way home",
+                "background": "surface",
+                "count": 3
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "eyebrow": "How to book",
+                "heading": "Four steps to the trailhead",
+                "items": [
+                  {
+                    "title": "Pick a trip",
+                    "text": "Or tell us what you like and we suggest one."
+                  },
+                  {
+                    "title": "Send the date",
+                    "text": "And how many of you are coming."
+                  },
+                  {
+                    "title": "We confirm",
+                    "text": "With the price, a packing list and where to meet."
+                  },
+                  {
+                    "title": "Go outside",
+                    "text": "We take care of the rest."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "Before you pack",
+                "background": "surface",
+                "count": 5
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "The weather looks good",
+                "heading": "Leave the phone, take a paddle",
+                "text": "Send a date and the number of people. We answer with a plan.",
+                "primary": {
+                  "label": "Plan a trip",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Ways to spend a day outside",
+        "description": "Water, forest and mountain, with or without a guide."
+      }
+    },
+    {
+      "slug": "services",
+      "title": "Trips & stays",
+      "layouts": [
+        {
+          "id": "grid",
+          "name": "Services and process",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Ways to spend a day outside",
+                "intro": "Water, forest and mountain, with or without a guide.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "count": 24,
+                "showLink": true
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "heading": "Four steps to the trailhead",
+                "items": [
+                  {
+                    "title": "Pick a trip",
+                    "text": "Or tell us what you like and we suggest one."
+                  },
+                  {
+                    "title": "Send the date",
+                    "text": "And how many of you are coming."
+                  },
+                  {
+                    "title": "We confirm",
+                    "text": "With the price, a packing list and where to meet."
+                  },
+                  {
+                    "title": "Go outside",
+                    "text": "We take care of the rest."
+                  }
+                ],
+                "background": "surface"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Leave the phone, take a paddle",
+                "primary": {
+                  "label": "Plan a trip",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Ways to spend a day outside",
+        "description": "Water, forest and mountain, with or without a guide."
+      }
+    },
+    {
+      "slug": "equipment",
+      "title": "Rental",
+      "layouts": [
+        {
+          "id": "catalog",
+          "name": "Catalog with search",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Gear you can take today",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "contentType": "equipment",
+                "perPage": 12,
+                "showSearch": true,
+                "showFilter": true
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Leave the phone, take a paddle",
+                "primary": {
+                  "label": "Plan a trip",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Gear you can take today",
+        "description": "Gear for rent with day prices."
+      }
+    },
+    {
+      "slug": "events",
+      "title": "Calendar",
+      "layouts": [
+        {
+          "id": "list",
+          "name": "Events by date",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Next group trips",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "events-list",
+              "variant": "list",
+              "props": {
+                "count": 24
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Leave the phone, take a paddle",
+                "primary": {
+                  "label": "Plan a trip",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Next group trips",
+        "description": "Dates, times and places."
+      }
+    },
+    {
+      "slug": "about",
+      "title": "About",
+      "layouts": [
+        {
+          "id": "story",
+          "name": "Story and team",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "We came for a summer and stayed",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "content-section",
+              "variant": "image-right",
+              "props": {
+                "heading": "Our story",
+                "text": "Tell guests who runs the place and how you ended up here.\n\nMention permits, first-aid training and group sizes, because people ask.",
+                "points": [
+                  "Small groups",
+                  "Gear checked every day",
+                  "Trips in English and Spanish"
+                ]
+              },
+              "media": {
+                "image": "outdoor-kayak"
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "heading": "Come back tired and happy",
+                "items": [
+                  {
+                    "icon": "users",
+                    "title": "Guides who live here",
+                    "text": "They know the trail in rain, fog and August."
+                  },
+                  {
+                    "icon": "shield",
+                    "title": "Safety talk first",
+                    "text": "Everyone learns the basics before we set off."
+                  },
+                  {
+                    "icon": "sun",
+                    "title": "Weather plan",
+                    "text": "Say what happens when it storms: new date or money back."
+                  },
+                  {
+                    "icon": "leaf",
+                    "title": "Leave no trace",
+                    "text": "We bring back everything we take out."
+                  }
+                ],
+                "background": "surface"
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "heading": "Four steps to the trailhead",
+                "items": [
+                  {
+                    "title": "Pick a trip",
+                    "text": "Or tell us what you like and we suggest one."
+                  },
+                  {
+                    "title": "Send the date",
+                    "text": "And how many of you are coming."
+                  },
+                  {
+                    "title": "We confirm",
+                    "text": "With the price, a packing list and where to meet."
+                  },
+                  {
+                    "title": "Go outside",
+                    "text": "We take care of the rest."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "team",
+              "props": {
+                "heading": "Who you will follow",
+                "background": "surface"
+              }
+            },
+            {
+              "component": "certifications",
+              "variant": "list",
+              "props": {
+                "heading": "Permits and training"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Leave the phone, take a paddle",
+                "primary": {
+                  "label": "Plan a trip",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "We came for a summer and stayed",
+        "description": "Who we are and how we work."
+      }
+    },
+    {
+      "slug": "faq",
+      "title": "FAQ",
+      "layouts": [
+        {
+          "id": "accordion",
+          "name": "Accordion",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Before you pack",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "faq",
+              "variant": "accordion",
+              "props": {
+                "count": 30
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Still have a question?",
+                "primary": {
+                  "label": "Contact us",
+                  "url": "/contact/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Questions and answers",
+        "description": "Answers to common questions."
+      }
+    },
+    {
+      "slug": "news",
+      "title": "News",
+      "layouts": [
+        {
+          "id": "cards",
+          "name": "Cards",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Routes, weather and gear",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "posts-list",
+              "variant": "cards",
+              "props": {
+                "count": 12
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "News and tips",
+        "description": "Articles and company news."
+      }
+    },
+    {
+      "slug": "contact",
+      "title": "Contact",
+      "layouts": [
+        {
+          "id": "split",
+          "name": "Form and details",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "split-with-info"
+            },
+            {
+              "component": "map",
+              "variant": "card"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "name": "Form, details and map",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "stacked"
+            },
+            {
+              "component": "business-info",
+              "variant": "card"
+            },
+            {
+              "component": "map",
+              "variant": "embed"
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Contact",
+        "description": "Phone, email, address and a contact form."
+      }
+    },
+    {
+      "slug": "quote",
+      "title": "Plan a trip",
+      "layouts": [
+        {
+          "id": "form",
+          "name": "Form",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Tell us when you want to go",
+                "intro": "Send a date and the number of people. We answer with a plan.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "quote-form"
+            },
+            {
+              "component": "testimonials",
+              "variant": "cards",
+              "props": {
+                "count": 3,
+                "background": "surface"
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Plan a trip",
+        "description": "Send a date and the number of people. We answer with a plan."
+      }
+    }
+  ],
+  "conversionGoals": [
+    {
+      "id": "quote",
+      "label": "Plan a trip",
+      "primary": true,
+      "component": "quote-form"
+    },
+    {
+      "id": "call",
+      "label": "Phone call",
+      "component": "cta"
+    },
+    {
+      "id": "contact",
+      "label": "Contact form",
+      "component": "contact-form"
+    }
+  ],
+  "seo": {
+    "titlePattern": "{title} | {site}",
+    "keywords": [
+      "camping near {city}",
+      "kayak rental {city}",
+      "guided hikes {city}",
+      "cabins near {city}"
+    ],
+    "localLandingPages": false,
+    "urlStructure": {
+      "service": "/services/{slug}/",
+      "equipment": "/equipment/{slug}/"
+    }
+  },
+  "structuredData": {
+    "organization": "SportsActivityLocation",
+    "contentTypes": {
+      "service": "Service",
+      "faq": "FAQPage",
+      "testimonial": "Review",
+      "equipment": "Product",
+      "event": "Event"
+    }
+  },
+  "integrations": [
+    {
+      "id": "search-console",
+      "name": "Google Search Console",
+      "purpose": "Site verification meta tag",
+      "status": "available"
+    },
+    {
+      "id": "webhooks",
+      "name": "Signed webhooks (Zapier, Make, own systems)",
+      "purpose": "Send every new lead to another tool",
+      "status": "available"
+    },
+    {
+      "id": "analytics",
+      "name": "Google Analytics 4, Tag Manager, Plausible",
+      "purpose": "Visits and conversions, after consent",
+      "status": "available"
+    },
+    {
+      "id": "google-business-profile",
+      "name": "Google Business Profile",
+      "purpose": "Reviews and map listing",
+      "status": "planned"
+    },
+    {
+      "id": "fareharbor",
+      "name": "FareHarbor, Peek, Rezdy",
+      "purpose": "Live trip booking",
+      "status": "planned"
+    },
+    {
+      "id": "campspot",
+      "name": "Campspot, ResNexus",
+      "purpose": "Live campsite and cabin availability",
+      "status": "planned"
+    }
+  ],
+  "demo": "demo/outdoor.json"
+}

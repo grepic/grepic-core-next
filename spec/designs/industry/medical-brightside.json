@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "medical-brightside",
+  "version": "1.0.0",
+  "name": "Brightside",
+  "description": "The dentist you do not fear: peach, mint and round shapes, with answers one tap away.",
+  "scope": "industry",
+  "industry": "medical",
+  "homeLayout": "brightside",
+  "picture": "medical-dental",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#fffaf7",
+        "surface": "#fdeee6",
+        "text": "#3a2430",
+        "muted": "#6f5762",
+        "primary": "#b23a55",
+        "onPrimary": "#ffffff",
+        "accent": "#8fd6c4",
+        "onAccent": "#0d2a24",
+        "border": "#e4d4ce",
+        "deep": "#4a2338",
+        "onDeep": "#ffffff",
+        "accentLight": "#8fd6c4"
+      },
+      "dark": {
+        "background": "#211019",
+        "surface": "#312129",
+        "text": "#f3f4f6",
+        "muted": "#b0abaf",
+        "primary": "#c97588",
+        "onPrimary": "#111111",
+        "accent": "#8fd6c4",
+        "onAccent": "#111111",
+        "border": "#4e4047",
+        "deep": "#140a0f",
+        "onDeep": "#ffffff",
+        "card": "#312129",
+        "accentLight": "#8fd6c4"
+      }
+    },
+    "font": {
+      "heading": "outfit",
+      "body": "dm-sans",
+      "baseSize": 17,
+      "scale": 1.27,
+      "headingWeight": 600,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "none",
+      "letterSpacing": -0.025,
+      "display": 1.14
+    },
+    "space": {
+      "unit": 4,
+      "section": "airy",
+      "container": 1280,
+      "gutter": 20
+    },
+    "radius": {
+      "small": 16,
+      "medium": 26,
+      "large": 38,
+      "button": "pill"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": true
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "filled",
+    "headerSurface": "light",
+    "footerSurface": "light",
+    "heroOverlay": "none",
+    "imageShape": "rounded",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "center",
+    "eyebrow": "pill",
+    "texture": "none",
+    "buttonStyle": "solid"
+  },
+  "components": {
+    "site-header": "boxed",
+    "hero": "bento",
+    "service-grid": "bento",
+    "project-portfolio": "strip",
+    "stats": "cards",
+    "testimonials": "wall",
+    "cta": "card",
+    "content-section": "overlap",
+    "features": "pictures",
+    "timeline": "steps",
+    "faq": "split",
+    "listing": "grid",
+    "posts-list": "cards",
+    "team": "cards",
+    "service-areas": "chips",
+    "quote-form": "steps",
+    "contact-form": "split-with-info",
+    "certifications": "logos",
+    "site-footer": "split-panel",
+    "entry-header": "band"
+  }
+}

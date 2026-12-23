@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/module.schema.json",
   "id": "leads",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "name": "Lead management",
   "description": "Stores every form submission as a lead with status, notes, owner and where the visitor came from, emails the team, can confirm to the sender, exports CSV and deletes old leads after the retention period.",
   "category": "leads",
@@ -72,6 +72,16 @@
           "label": "Timeline",
           "type": "text",
           "public": false
+        },
+        {
+          "key": "preferred_date",
+          "label": "Preferred date",
+          "type": "date"
+        },
+        {
+          "key": "guests",
+          "label": "Number of people",
+          "type": "number"
         },
         {
           "key": "status",

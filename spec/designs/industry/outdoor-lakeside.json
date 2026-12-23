@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "outdoor-lakeside",
+  "version": "1.0.0",
+  "name": "Lakeside",
+  "description": "Morning on the water: lake blue and sand, one long picture and a list of easy tours.",
+  "scope": "industry",
+  "industry": "outdoor",
+  "homeLayout": "lakeside",
+  "picture": "outdoor-kayak",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#fdfcf8",
+        "surface": "#e9f1f3",
+        "text": "#0f2f3d",
+        "muted": "#4b6572",
+        "primary": "#0c6480",
+        "onPrimary": "#ffffff",
+        "accent": "#f0b45a",
+        "onAccent": "#111111",
+        "border": "#cdd8db",
+        "deep": "#0d3647",
+        "onDeep": "#ffffff",
+        "accentLight": "#f0b45a"
+      },
+      "dark": {
+        "background": "#061820",
+        "surface": "#172830",
+        "text": "#f3f4f6",
+        "muted": "#a7aeb2",
+        "primary": "#5a96a9",
+        "onPrimary": "#111111",
+        "accent": "#f0b45a",
+        "onAccent": "#111111",
+        "border": "#37464d",
+        "deep": "#040e13",
+        "onDeep": "#ffffff",
+        "card": "#172830",
+        "accentLight": "#f0b45a"
+      }
+    },
+    "font": {
+      "heading": "jost",
+      "body": "work-sans",
+      "baseSize": 17,
+      "scale": 1.34,
+      "headingWeight": 500,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "none",
+      "letterSpacing": -0.03,
+      "display": 1.32
+    },
+    "space": {
+      "unit": 4,
+      "section": "airy",
+      "container": 1320,
+      "gutter": 26
+    },
+    "radius": {
+      "small": 2,
+      "medium": 4,
+      "large": 8,
+      "button": "pill"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "flat",
+    "headerSurface": "light",
+    "footerSurface": "brand",
+    "heroOverlay": "none",
+    "imageShape": "square",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "ruled",
+    "eyebrow": "plain",
+    "texture": "none",
+    "buttonStyle": "underline"
+  },
+  "components": {
+    "site-header": "boxed",
+    "hero": "editorial",
+    "service-grid": "rows",
+    "project-portfolio": "list",
+    "stats": "split",
+    "testimonials": "feature",
+    "cta": "split",
+    "content-section": "wide",
+    "features": "pictures",
+    "timeline": "vertical",
+    "faq": "accordion",
+    "listing": "grid",
+    "posts-list": "list",
+    "team": "portraits",
+    "service-areas": "columns",
+    "quote-form": "single",
+    "contact-form": "split-with-info",
+    "certifications": "list",
+    "site-footer": "columns",
+    "entry-header": "band"
+  }
+}

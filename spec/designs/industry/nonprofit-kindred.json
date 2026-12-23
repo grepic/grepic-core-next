@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "nonprofit-kindred",
+  "version": "1.0.0",
+  "name": "Kindred",
+  "description": "For children and schools: plum, apricot and round cards, gentle and clear.",
+  "scope": "industry",
+  "industry": "nonprofit",
+  "homeLayout": "kindred",
+  "picture": "nonprofit-supplies",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#fffcfa",
+        "surface": "#f6eef8",
+        "text": "#2f1f3d",
+        "muted": "#665573",
+        "primary": "#7a3b94",
+        "onPrimary": "#ffffff",
+        "accent": "#ffb37a",
+        "onAccent": "#1e0c02",
+        "border": "#dcd3e0",
+        "deep": "#371d4a",
+        "onDeep": "#ffffff",
+        "accentLight": "#ffb37a"
+      },
+      "dark": {
+        "background": "#190d21",
+        "surface": "#291e31",
+        "text": "#f3f4f6",
+        "muted": "#adaab2",
+        "primary": "#a77eb8",
+        "onPrimary": "#111111",
+        "accent": "#ffb37a",
+        "onAccent": "#111111",
+        "border": "#473e4e",
+        "deep": "#0f0814",
+        "onDeep": "#ffffff",
+        "card": "#291e31",
+        "accentLight": "#ffb37a"
+      }
+    },
+    "font": {
+      "heading": "plus-jakarta-sans",
+      "body": "work-sans",
+      "baseSize": 17,
+      "scale": 1.27,
+      "headingWeight": 750,
+      "bodyWeight": 400,
+      "lineHeight": 1.65,
+      "headingCase": "none",
+      "letterSpacing": -0.03,
+      "display": 1.12
+    },
+    "space": {
+      "unit": 4,
+      "section": "regular",
+      "container": 1260,
+      "gutter": 20
+    },
+    "radius": {
+      "small": 18,
+      "medium": 26,
+      "large": 36,
+      "button": "pill"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "soft"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": true
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "elevated",
+    "headerSurface": "light",
+    "footerSurface": "light",
+    "heroOverlay": "none",
+    "imageShape": "rounded",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "center",
+    "eyebrow": "pill",
+    "texture": "none",
+    "buttonStyle": "solid"
+  },
+  "components": {
+    "site-header": "boxed",
+    "hero": "bento",
+    "service-grid": "raised",
+    "project-portfolio": "strip",
+    "stats": "cards",
+    "testimonials": "wall",
+    "cta": "card",
+    "content-section": "image-right",
+    "features": "pictures",
+    "timeline": "horizontal",
+    "faq": "split",
+    "listing": "rows",
+    "posts-list": "cards",
+    "team": "cards",
+    "service-areas": "chips",
+    "quote-form": "steps",
+    "contact-form": "split-with-info",
+    "certifications": "logos",
+    "site-footer": "split-panel",
+    "entry-header": "plain"
+  }
+}

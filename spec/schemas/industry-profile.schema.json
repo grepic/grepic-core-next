@@ -413,7 +413,9 @@
                     "projects",
                     "equipment",
                     "vehicles",
-                    "products"
+                    "products",
+                    "properties",
+                    "menu-items"
                   ]
                 },
                 "children": {
@@ -453,6 +455,125 @@
         },
         "footerText": {
           "type": "string"
+        }
+      }
+    },
+    "labels": {
+      "type": "object",
+      "description": "What this trade calls things on the site, for example Programs instead of Services.",
+      "additionalProperties": false,
+      "properties": {
+        "services": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "moreServices": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "moreProjects": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "serviceAreas": {
+          "type": "string",
+          "maxLength": 120
+        }
+      }
+    },
+    "quoteForm": {
+      "type": "object",
+      "description": "The request form for this trade: which fields it asks for and how they are worded. Without it the form asks for service, address, budget and timeline.",
+      "additionalProperties": false,
+      "properties": {
+        "fields": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "enum": [
+              "service",
+              "address",
+              "budget",
+              "timeline",
+              "preferred_date",
+              "guests"
+            ]
+          }
+        },
+        "labels": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "service": {
+              "type": "string",
+              "maxLength": 120
+            },
+            "address": {
+              "type": "string",
+              "maxLength": 120
+            },
+            "budget": {
+              "type": "string",
+              "maxLength": 120
+            },
+            "timeline": {
+              "type": "string",
+              "maxLength": 120
+            },
+            "preferred_date": {
+              "type": "string",
+              "maxLength": 120
+            },
+            "guests": {
+              "type": "string",
+              "maxLength": 120
+            },
+            "message": {
+              "type": "string",
+              "maxLength": 120
+            }
+          }
+        },
+        "budgets": {
+          "type": "array",
+          "maxItems": 8,
+          "items": {
+            "type": "string",
+            "maxLength": 60
+          }
+        },
+        "timelines": {
+          "type": "array",
+          "maxItems": 8,
+          "items": {
+            "type": "string",
+            "maxLength": 60
+          }
+        },
+        "note": {
+          "type": "string",
+          "maxLength": 300,
+          "description": "Shown above the fields, for example what not to send."
+        },
+        "submitLabel": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "steps": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "string",
+            "maxLength": 40
+          },
+          "description": "Titles of the three steps in the step-by-step form."
+        },
+        "heading": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Heading of the short form in the hero."
         }
       }
     }

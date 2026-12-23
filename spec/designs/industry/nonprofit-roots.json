@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "nonprofit-roots",
+  "version": "1.0.0",
+  "name": "Roots",
+  "description": "Trees and gardens: moss, bark and paper with one long picture and a planting calendar.",
+  "scope": "industry",
+  "industry": "nonprofit",
+  "homeLayout": "roots",
+  "picture": "nonprofit-planting",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#fafaf2",
+        "surface": "#ebeedd",
+        "text": "#1f2a17",
+        "muted": "#586149",
+        "primary": "#3f6b1f",
+        "onPrimary": "#ffffff",
+        "accent": "#c98a3a",
+        "onAccent": "#140b02",
+        "border": "#d0d5c3",
+        "deep": "#22361a",
+        "onDeep": "#ffffff",
+        "accentLight": "#cb8f42"
+      },
+      "dark": {
+        "background": "#0f180c",
+        "surface": "#20281d",
+        "text": "#f3f4f6",
+        "muted": "#aaaeab",
+        "primary": "#799762",
+        "onPrimary": "#111111",
+        "accent": "#c98a3a",
+        "onAccent": "#111111",
+        "border": "#3f463d",
+        "deep": "#090e07",
+        "onDeep": "#ffffff",
+        "card": "#20281d",
+        "accentLight": "#c98a3a"
+      }
+    },
+    "font": {
+      "heading": "newsreader",
+      "body": "source-sans-3",
+      "baseSize": 18,
+      "scale": 1.35,
+      "headingWeight": 500,
+      "bodyWeight": 400,
+      "lineHeight": 1.7,
+      "headingCase": "none",
+      "letterSpacing": -0.02,
+      "display": 1.22
+    },
+    "space": {
+      "unit": 4,
+      "section": "airy",
+      "container": 1240,
+      "gutter": 28
+    },
+    "radius": {
+      "small": 0,
+      "medium": 2,
+      "large": 4,
+      "button": "square"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "flat",
+    "headerSurface": "light",
+    "footerSurface": "brand",
+    "heroOverlay": "none",
+    "imageShape": "square",
+    "sectionDivider": "line",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "ruled",
+    "eyebrow": "plain",
+    "texture": "topo",
+    "buttonStyle": "underline"
+  },
+  "components": {
+    "site-header": "centered",
+    "hero": "editorial",
+    "service-grid": "numbered",
+    "project-portfolio": "list",
+    "stats": "split",
+    "testimonials": "feature",
+    "cta": "split",
+    "content-section": "wide",
+    "features": "split-list",
+    "timeline": "vertical",
+    "faq": "two-column",
+    "listing": "table",
+    "posts-list": "list",
+    "team": "portraits",
+    "service-areas": "columns",
+    "quote-form": "single",
+    "contact-form": "split-with-info",
+    "certifications": "list",
+    "site-footer": "columns",
+    "entry-header": "band"
+  }
+}

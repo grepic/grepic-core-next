@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "retail-atelier",
+  "version": "1.0.0",
+  "name": "Atelier",
+  "description": "A gallery for objects: clay and bone, a very large light headline and nothing in the way.",
+  "scope": "industry",
+  "industry": "retail",
+  "homeLayout": "atelier",
+  "picture": "retail-products",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#f7f3ee",
+        "surface": "#ece5dc",
+        "text": "#26201b",
+        "muted": "#6a6057",
+        "primary": "#94492e",
+        "onPrimary": "#ffffff",
+        "accent": "#94492e",
+        "onAccent": "#ffffff",
+        "border": "#d2cbc3",
+        "deep": "#2b231d",
+        "onDeep": "#ffffff",
+        "accentLight": "#b68371"
+      },
+      "dark": {
+        "background": "#13100d",
+        "surface": "#24211e",
+        "text": "#f3f4f6",
+        "muted": "#ababab",
+        "primary": "#b4806d",
+        "onPrimary": "#111111",
+        "accent": "#94492e",
+        "onAccent": "#ffffff",
+        "border": "#43403e",
+        "deep": "#0b0a08",
+        "onDeep": "#ffffff",
+        "card": "#24211e",
+        "accentLight": "#a96d58"
+      }
+    },
+    "font": {
+      "heading": "bodoni-moda",
+      "body": "jost",
+      "baseSize": 17,
+      "scale": 1.42,
+      "headingWeight": 450,
+      "bodyWeight": 400,
+      "lineHeight": 1.7,
+      "headingCase": "none",
+      "letterSpacing": -0.02,
+      "display": 1.45
+    },
+    "space": {
+      "unit": 4,
+      "section": "airy",
+      "container": 1400,
+      "gutter": 20
+    },
+    "radius": {
+      "small": 0,
+      "medium": 0,
+      "large": 0,
+      "button": "square"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "flat",
+    "headerSurface": "light",
+    "footerSurface": "light",
+    "heroOverlay": "none",
+    "imageShape": "square",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "split",
+    "eyebrow": "plain",
+    "texture": "none",
+    "buttonStyle": "underline"
+  },
+  "components": {
+    "site-header": "fullscreen",
+    "hero": "showcase",
+    "service-grid": "rows",
+    "project-portfolio": "strip",
+    "stats": "split",
+    "testimonials": "quote-large",
+    "cta": "split",
+    "content-section": "wide",
+    "features": "split-list",
+    "timeline": "vertical",
+    "faq": "two-column",
+    "listing": "grid",
+    "posts-list": "feature",
+    "team": "portraits",
+    "service-areas": "columns",
+    "quote-form": "single",
+    "contact-form": "split-with-info",
+    "certifications": "list",
+    "site-footer": "statement",
+    "entry-header": "plain"
+  }
+}

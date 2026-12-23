@@ -1,0 +1,404 @@
+{
+  "version": "1.0.0",
+  "industry": "outdoor",
+  "notice": "Demo content for previews. Every item is marked as demo and the site shows a notice until it is removed. Sample reviews, certificates and figures are placeholders, not real claims.",
+  "items": [
+    {
+      "type": "service",
+      "title": "Guided hikes",
+      "order": 1,
+      "content": "Half a day or a whole weekend with a local guide.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Half a day or a whole weekend with a local guide.",
+      "fields": {
+        "summary": "Half a day or a whole weekend with a local guide.",
+        "icon": "mountain"
+      },
+      "terms": {
+        "service_category": [
+          "Trips"
+        ]
+      },
+      "media": "outdoor-trail"
+    },
+    {
+      "type": "service",
+      "title": "Kayak tours",
+      "order": 2,
+      "content": "Calm water for beginners, longer routes for the rest.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Calm water for beginners, longer routes for the rest.",
+      "fields": {
+        "summary": "Calm water for beginners, longer routes for the rest.",
+        "icon": "boat"
+      },
+      "terms": {
+        "service_category": [
+          "Trips"
+        ]
+      },
+      "media": "outdoor-kayak"
+    },
+    {
+      "type": "service",
+      "title": "Camping",
+      "order": 3,
+      "content": "Tent sites by the lake, with fire rings and clean showers.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Tent sites by the lake, with fire rings and clean showers.",
+      "fields": {
+        "summary": "Tent sites by the lake, with fire rings and clean showers.",
+        "icon": "tent"
+      },
+      "terms": {
+        "service_category": [
+          "Stay"
+        ]
+      },
+      "media": "outdoor-camp"
+    },
+    {
+      "type": "service",
+      "title": "Cabins",
+      "order": 4,
+      "content": "A roof, a stove and no neighbors.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "A roof, a stove and no neighbors.",
+      "fields": {
+        "summary": "A roof, a stove and no neighbors.",
+        "icon": "home"
+      },
+      "terms": {
+        "service_category": [
+          "Stay"
+        ]
+      },
+      "media": "outdoor-cabin"
+    },
+    {
+      "type": "service",
+      "title": "Bike rental",
+      "order": 5,
+      "content": "By the hour or the day, helmets included.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "By the hour or the day, helmets included.",
+      "fields": {
+        "summary": "By the hour or the day, helmets included.",
+        "icon": "route"
+      },
+      "terms": {
+        "service_category": [
+          "Rental"
+        ]
+      },
+      "media": "outdoor-bikes"
+    },
+    {
+      "type": "service",
+      "title": "Groups and schools",
+      "order": 6,
+      "content": "Days out for classes, teams and big families.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Days out for classes, teams and big families.",
+      "fields": {
+        "summary": "Days out for classes, teams and big families.",
+        "icon": "users"
+      },
+      "terms": {
+        "service_category": [
+          "Trips"
+        ]
+      },
+      "media": "outdoor-camp"
+    },
+    {
+      "type": "equipment",
+      "title": "Sample: single kayak",
+      "content": "A sample entry. Replace it with your own.",
+      "excerpt": "A sample entry. Replace it with your own.",
+      "fields": {
+        "capacity": "1 person",
+        "availability": "rent",
+        "rate_day": "35"
+      },
+      "media": "outdoor-kayak"
+    },
+    {
+      "type": "equipment",
+      "title": "Sample: mountain bike",
+      "content": "A sample entry. Replace it with your own.",
+      "excerpt": "A sample entry. Replace it with your own.",
+      "fields": {
+        "capacity": "Sizes S to XL",
+        "availability": "rent",
+        "rate_day": "40"
+      },
+      "media": "outdoor-bikes"
+    },
+    {
+      "type": "equipment",
+      "title": "Sample: four-person tent",
+      "content": "A sample entry. Replace it with your own.",
+      "excerpt": "A sample entry. Replace it with your own.",
+      "fields": {
+        "capacity": "4 people",
+        "availability": "rent",
+        "rate_day": "25"
+      },
+      "media": "outdoor-camp"
+    },
+    {
+      "type": "equipment",
+      "title": "Sample: double kayak",
+      "content": "A sample entry. Replace it with your own.",
+      "excerpt": "A sample entry. Replace it with your own.",
+      "fields": {
+        "capacity": "2 people",
+        "availability": "rent",
+        "rate_day": "50"
+      },
+      "media": "outdoor-kayak"
+    },
+    {
+      "type": "equipment",
+      "title": "Sample: backpack and poles",
+      "content": "A sample entry. Replace it with your own.",
+      "excerpt": "A sample entry. Replace it with your own.",
+      "fields": {
+        "capacity": "40 liters",
+        "availability": "rent",
+        "rate_day": "15"
+      },
+      "media": "outdoor-trail"
+    },
+    {
+      "type": "equipment",
+      "title": "Sample: cabin firewood set",
+      "content": "A sample entry. Replace it with your own.",
+      "excerpt": "A sample entry. Replace it with your own.",
+      "fields": {
+        "capacity": "One evening",
+        "availability": "rent",
+        "rate_day": "12"
+      },
+      "media": "outdoor-cabin"
+    },
+    {
+      "type": "event",
+      "title": "Sample event: sunrise paddle",
+      "content": "A sample event. Replace it with a real one and say who it is for.",
+      "fields": {
+        "start": "+9 days 06:30",
+        "venue": "South dock"
+      },
+      "media": "outdoor-kayak"
+    },
+    {
+      "type": "event",
+      "title": "Sample event: family hike",
+      "content": "A sample event. Replace it with a real one and say who it is for.",
+      "fields": {
+        "start": "+16 days 10:00",
+        "venue": "Trailhead"
+      },
+      "media": "outdoor-trail"
+    },
+    {
+      "type": "event",
+      "title": "Sample event: night by the fire",
+      "content": "A sample event. Replace it with a real one and say who it is for.",
+      "fields": {
+        "start": "+23 days 19:30",
+        "venue": "Camp"
+      },
+      "media": "outdoor-camp"
+    },
+    {
+      "type": "event",
+      "title": "Sample event: bike repair class",
+      "content": "A sample event. Replace it with a real one and say who it is for.",
+      "fields": {
+        "start": "+37 days 17:00",
+        "venue": "Rental barn"
+      },
+      "media": "outdoor-bikes"
+    },
+    {
+      "type": "testimonial",
+      "title": "Sample review 1",
+      "content": "This is a sample review that shows the layout. Replace it with words from a real customer who agreed to be quoted.",
+      "fields": {
+        "author_name": "Sample customer 1",
+        "author_role": "Replace before launch",
+        "rating": "5",
+        "source": "direct",
+        "consent": "1"
+      }
+    },
+    {
+      "type": "testimonial",
+      "title": "Sample review 2",
+      "content": "A short sample. Real reviews work best when they name the job and the result.",
+      "fields": {
+        "author_name": "Sample customer 2",
+        "author_role": "Replace before launch",
+        "rating": "5",
+        "source": "direct",
+        "consent": "1"
+      }
+    },
+    {
+      "type": "testimonial",
+      "title": "Sample review 3",
+      "content": "Sample text in the length of a typical review, so you can see how the design handles two or three sentences. Replace it before launch.",
+      "fields": {
+        "author_name": "Sample customer 3",
+        "author_role": "Replace before launch",
+        "rating": "5",
+        "source": "direct",
+        "consent": "1"
+      }
+    },
+    {
+      "type": "testimonial",
+      "title": "Sample review 4",
+      "content": "One more sample review for the wall layout.",
+      "fields": {
+        "author_name": "Sample customer 4",
+        "author_role": "Replace before launch",
+        "rating": "5",
+        "source": "direct",
+        "consent": "1"
+      }
+    },
+    {
+      "type": "certification",
+      "title": "Sample: land use permit",
+      "content": "Replace with your real document.",
+      "fields": {
+        "issuer": "Replace with the issuer",
+        "number": "SAMPLE"
+      }
+    },
+    {
+      "type": "certification",
+      "title": "Sample: wilderness first aid",
+      "content": "Replace with your real document.",
+      "fields": {
+        "issuer": "Replace with the issuer",
+        "number": "SAMPLE"
+      }
+    },
+    {
+      "type": "certification",
+      "title": "Sample: liability insurance",
+      "content": "Replace with your real document.",
+      "fields": {
+        "issuer": "Replace with the issuer",
+        "number": "SAMPLE"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: lead guide",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Lead guide"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: kayak instructor",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Kayak instructor"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: camp host",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Camp host"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: bike mechanic",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Bike mechanic"
+      }
+    },
+    {
+      "type": "faq",
+      "title": "Do I need experience?",
+      "order": 1,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "What happens if it rains?",
+      "order": 2,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "Can I bring my dog?",
+      "order": 3,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "What should I pack?",
+      "order": 4,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "From what age can children come?",
+      "order": 5,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "post",
+      "title": "What to wear when the forecast says maybe",
+      "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
+      "excerpt": "A sample article that shows the layout. Replace it with your own.",
+      "media": "outdoor-trail"
+    },
+    {
+      "type": "post",
+      "title": "Three easy routes for a first kayak trip",
+      "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
+      "excerpt": "A sample article that shows the layout. Replace it with your own.",
+      "media": "outdoor-kayak"
+    },
+    {
+      "type": "post",
+      "title": "How to build a small, safe fire",
+      "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
+      "excerpt": "A sample article that shows the layout. Replace it with your own.",
+      "media": "outdoor-camp"
+    }
+  ]
+}

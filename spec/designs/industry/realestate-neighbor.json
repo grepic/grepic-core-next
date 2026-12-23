@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "realestate-neighbor",
+  "version": "1.0.0",
+  "name": "Good Neighbor",
+  "description": "For rentals and property managers: soft clay and sage, rounded pictures and buttons for everyday requests.",
+  "scope": "industry",
+  "industry": "real-estate",
+  "homeLayout": "neighbor",
+  "picture": "realestate-living",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#fffdf9",
+        "surface": "#f3efe6",
+        "text": "#28322c",
+        "muted": "#5d675f",
+        "primary": "#3e6b52",
+        "onPrimary": "#ffffff",
+        "accent": "#e58a5b",
+        "onAccent": "#111111",
+        "border": "#d9d6ce",
+        "deep": "#2c4a3a",
+        "onDeep": "#ffffff",
+        "accentLight": "#eaa17c"
+      },
+      "dark": {
+        "background": "#14211a",
+        "surface": "#24312a",
+        "text": "#f3f4f6",
+        "muted": "#acb0b0",
+        "primary": "#809d8d",
+        "onPrimary": "#111111",
+        "accent": "#e58a5b",
+        "onAccent": "#111111",
+        "border": "#434e48",
+        "deep": "#0c1410",
+        "onDeep": "#ffffff",
+        "card": "#24312a",
+        "accentLight": "#e58a5b"
+      }
+    },
+    "font": {
+      "heading": "bricolage-grotesque",
+      "body": "dm-sans",
+      "baseSize": 17,
+      "scale": 1.27,
+      "headingWeight": 650,
+      "bodyWeight": 400,
+      "lineHeight": 1.65,
+      "headingCase": "none",
+      "letterSpacing": -0.02,
+      "display": 1.08
+    },
+    "space": {
+      "unit": 4,
+      "section": "regular",
+      "container": 1260,
+      "gutter": 22
+    },
+    "radius": {
+      "small": 12,
+      "medium": 18,
+      "large": 28,
+      "button": "pill"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "filled",
+    "headerSurface": "light",
+    "footerSurface": "light",
+    "heroOverlay": "none",
+    "imageShape": "rounded",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "center",
+    "eyebrow": "pill",
+    "texture": "none",
+    "buttonStyle": "solid"
+  },
+  "components": {
+    "site-header": "boxed",
+    "hero": "bento",
+    "service-grid": "cards",
+    "project-portfolio": "strip",
+    "stats": "cards",
+    "testimonials": "wall",
+    "cta": "card",
+    "content-section": "image-right",
+    "features": "pictures",
+    "timeline": "steps",
+    "faq": "split",
+    "listing": "rows",
+    "posts-list": "cards",
+    "team": "cards",
+    "service-areas": "chips",
+    "quote-form": "steps",
+    "contact-form": "split-with-info",
+    "certifications": "logos",
+    "site-footer": "split-panel",
+    "entry-header": "band"
+  }
+}

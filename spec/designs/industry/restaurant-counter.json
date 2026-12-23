@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "restaurant-counter",
+  "version": "1.0.0",
+  "name": "Counter",
+  "description": "Fast, sunny and loud: tomato red, butter yellow and a start page like a stack of stickers.",
+  "scope": "industry",
+  "industry": "restaurants",
+  "homeLayout": "counter",
+  "picture": "restaurant-coffee",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#fff9e8",
+        "surface": "#ffefc2",
+        "text": "#2b1608",
+        "muted": "#6a4c37",
+        "primary": "#c42a14",
+        "onPrimary": "#ffffff",
+        "accent": "#ffc531",
+        "onAccent": "#111111",
+        "border": "#e3d3aa",
+        "deep": "#3b1508",
+        "onDeep": "#ffffff",
+        "accentLight": "#ffc531"
+      },
+      "dark": {
+        "background": "#1b0904",
+        "surface": "#2b1a16",
+        "text": "#f3f4f6",
+        "muted": "#aea9a9",
+        "primary": "#d56656",
+        "onPrimary": "#111111",
+        "accent": "#ffc531",
+        "onAccent": "#111111",
+        "border": "#493a37",
+        "deep": "#100502",
+        "onDeep": "#ffffff",
+        "card": "#2b1a16",
+        "accentLight": "#ffc531"
+      }
+    },
+    "font": {
+      "heading": "bricolage-grotesque",
+      "body": "work-sans",
+      "baseSize": 17,
+      "scale": 1.3,
+      "headingWeight": 850,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "none",
+      "letterSpacing": -0.035,
+      "display": 1.25
+    },
+    "space": {
+      "unit": 4,
+      "section": "regular",
+      "container": 1300,
+      "gutter": 18
+    },
+    "radius": {
+      "small": 14,
+      "medium": 22,
+      "large": 32,
+      "button": "pill"
+    },
+    "border": {
+      "width": 2,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": true
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "outlined",
+    "headerSurface": "light",
+    "footerSurface": "brand",
+    "heroOverlay": "none",
+    "imageShape": "rounded",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "center",
+    "eyebrow": "pill",
+    "texture": "dots",
+    "buttonStyle": "solid"
+  },
+  "components": {
+    "site-header": "boxed",
+    "hero": "bento",
+    "service-grid": "bento",
+    "project-portfolio": "feature",
+    "stats": "cards",
+    "testimonials": "wall",
+    "cta": "panel",
+    "content-section": "overlap",
+    "features": "pictures",
+    "timeline": "steps",
+    "faq": "accordion",
+    "listing": "grid",
+    "posts-list": "cards",
+    "team": "cards",
+    "service-areas": "chips",
+    "quote-form": "single",
+    "contact-form": "split-with-info",
+    "certifications": "logos",
+    "site-footer": "big-cta",
+    "entry-header": "band"
+  }
+}

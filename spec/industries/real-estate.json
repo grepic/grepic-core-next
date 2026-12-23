@@ -1,0 +1,1593 @@
+{
+  "$schema": "../schemas/industry-profile.schema.json",
+  "id": "real-estate",
+  "version": "1.0.0",
+  "name": "Real Estate & Property Management",
+  "status": "ready",
+  "description": "Residential and commercial agencies and property managers. Shows listings and the people behind them, converts with viewing requests and valuations.",
+  "subIndustries": [
+    {
+      "id": "residential",
+      "name": "Residential agency",
+      "schemaOrg": "RealEstateAgent",
+      "services": [
+        "Home sales",
+        "Buyer representation",
+        "Valuation"
+      ]
+    },
+    {
+      "id": "commercial",
+      "name": "Commercial real estate",
+      "schemaOrg": "RealEstateAgent",
+      "services": [
+        "Leasing",
+        "Sales",
+        "Tenant search"
+      ]
+    },
+    {
+      "id": "property-management",
+      "name": "Property management",
+      "schemaOrg": "RealEstateAgent",
+      "services": [
+        "Rent collection",
+        "Repairs",
+        "Owner reports"
+      ]
+    },
+    {
+      "id": "vacation-rentals",
+      "name": "Vacation rentals",
+      "schemaOrg": "LodgingBusiness",
+      "services": [
+        "Holiday homes",
+        "Guest service",
+        "Cleaning"
+      ]
+    }
+  ],
+  "modules": {
+    "recommended": [
+      "services",
+      "properties",
+      "agents",
+      "testimonials",
+      "team",
+      "certifications",
+      "faq",
+      "service-areas",
+      "leads",
+      "quote-requests",
+      "seo",
+      "local-seo",
+      "redirects",
+      "media-optimization",
+      "security",
+      "search",
+      "accessibility-tools"
+    ],
+    "optional": [
+      "projects",
+      "documents",
+      "events",
+      "careers",
+      "multilingual",
+      "analytics",
+      "external-api",
+      "job-applications"
+    ]
+  },
+  "fields": {
+    "property": [
+      {
+        "key": "year_built",
+        "label": "Year built",
+        "type": "number"
+      },
+      {
+        "key": "lot_size",
+        "label": "Lot size",
+        "type": "text"
+      },
+      {
+        "key": "parking",
+        "label": "Parking",
+        "type": "text"
+      },
+      {
+        "key": "pets",
+        "label": "Pets welcome",
+        "type": "checkbox"
+      }
+    ]
+  },
+  "designs": [
+    "realestate-residence",
+    "realestate-keystone",
+    "realestate-skyline",
+    "realestate-neighbor"
+  ],
+  "navigation": [
+    {
+      "label": "Listings",
+      "page": "properties"
+    },
+    {
+      "label": "Services",
+      "page": "services"
+    },
+    {
+      "label": "Agents",
+      "page": "agents"
+    },
+    {
+      "label": "About",
+      "page": "about",
+      "children": [
+        {
+          "label": "Neighborhoods",
+          "page": "service-areas"
+        },
+        {
+          "label": "FAQ",
+          "page": "faq"
+        },
+        {
+          "label": "News",
+          "page": "news"
+        }
+      ]
+    },
+    {
+      "label": "Contact",
+      "page": "contact"
+    }
+  ],
+  "menus": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "description": "Main pages in one row, the rest under About.",
+      "items": [
+        {
+          "label": "Listings",
+          "page": "properties"
+        },
+        {
+          "label": "Services",
+          "page": "services"
+        },
+        {
+          "label": "Agents",
+          "page": "agents"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "Neighborhoods",
+              "page": "service-areas"
+            },
+            {
+              "label": "FAQ",
+              "page": "faq"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "mega",
+      "name": "Wide menu with services",
+      "description": "Services and other content open as a wide panel with live links to your content.",
+      "header": "mega",
+      "items": [
+        {
+          "label": "Listings",
+          "page": "properties",
+          "source": "properties"
+        },
+        {
+          "label": "Services",
+          "page": "services",
+          "source": "services"
+        },
+        {
+          "label": "Agents",
+          "page": "agents"
+        },
+        {
+          "label": "Neighborhoods",
+          "page": "service-areas",
+          "source": "service-areas"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "FAQ",
+              "page": "faq"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "short",
+      "name": "Short menu",
+      "description": "Four links for one-page and campaign sites.",
+      "items": [
+        {
+          "label": "Listings",
+          "page": "properties"
+        },
+        {
+          "label": "Services",
+          "page": "services"
+        },
+        {
+          "label": "About",
+          "page": "about"
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    }
+  ],
+  "chrome": {
+    "topText": "Homes, rentals and commercial space",
+    "ctaLabel": "Book a viewing",
+    "ctaPage": "quote",
+    "secondaryLabel": "Contact",
+    "secondaryPage": "contact",
+    "footerHeading": "Let us find your next address",
+    "footerText": "One local team for the whole move, from the first look to the last signature."
+  },
+  "labels": {
+    "serviceAreas": "Neighborhoods"
+  },
+  "quoteForm": {
+    "fields": [
+      "service",
+      "preferred_date",
+      "address",
+      "timeline"
+    ],
+    "labels": {
+      "service": "What can we help with?",
+      "address": "Which home or area?",
+      "timeline": "When do you want to move?"
+    },
+    "submitLabel": "Ask for a viewing",
+    "steps": [
+      "What you need",
+      "Place and time",
+      "About you"
+    ],
+    "heading": "Book a viewing"
+  },
+  "pages": [
+    {
+      "slug": "",
+      "title": "Home",
+      "layouts": [
+        {
+          "id": "residence",
+          "name": "Residence",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Homes with character",
+                "heading": "A home worth coming back to",
+                "text": "A small agency for people who care about light, proportions and good neighbors.",
+                "primary": {
+                  "label": "See the homes",
+                  "url": "/properties/"
+                },
+                "secondary": {
+                  "label": "Sell with us",
+                  "url": "/quote/"
+                },
+                "highlights": [
+                  "Private viewings",
+                  "Homes off the main roads",
+                  "One agent per client"
+                ]
+              },
+              "media": {
+                "image": "realestate-villa"
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "eyebrow": "Listings",
+                "heading": "Homes and spaces on the market",
+                "contentType": "property",
+                "perPage": 3,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "All listings",
+                  "url": "/properties/"
+                }
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "About us",
+                "heading": "We live on these streets too",
+                "text": "Tell people who runs the office and how long you have worked in the area.\n\nWrite about the neighborhoods you know best and the kind of clients you enjoy helping.",
+                "points": [
+                  "Local agents",
+                  "Plain answers about price",
+                  "Viewings on your schedule"
+                ],
+                "link": {
+                  "label": "Meet the team",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "realestate-living"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Services",
+                "heading": "Buying, selling and renting under one roof",
+                "intro": "One local team for the whole move, from the first look to the last signature.",
+                "background": "surface",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "testimonials",
+              "variant": "quote-large",
+              "props": {
+                "eyebrow": "Clients",
+                "heading": "What our clients say",
+                "background": "dark",
+                "count": 1
+              }
+            },
+            {
+              "component": "service-areas",
+              "props": {
+                "eyebrow": "Neighborhoods",
+                "heading": "Neighborhoods we know well",
+                "intro": "Schools, shops and prices differ from street to street. Ask us.",
+                "count": 12,
+                "link": {
+                  "label": "All neighborhoods",
+                  "url": "/service-areas/"
+                }
+              }
+            },
+            {
+              "component": "posts-list",
+              "props": {
+                "eyebrow": "Guides",
+                "heading": "Good to know before you move",
+                "background": "surface",
+                "count": 3,
+                "link": {
+                  "label": "All articles",
+                  "url": "/news/"
+                }
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Thinking about a move?",
+                "heading": "Let us find your next address",
+                "text": "Send a few lines and we will call you back.",
+                "primary": {
+                  "label": "Book a viewing",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              },
+              "media": {
+                "image": "realestate-villa"
+              }
+            }
+          ]
+        },
+        {
+          "id": "keystone",
+          "name": "Keystone",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Local real estate office",
+                "heading": "Find a place, sell a place",
+                "text": "Homes and apartments for sale and rent, with agents who answer.",
+                "primary": {
+                  "label": "Search listings",
+                  "url": "/properties/"
+                },
+                "actions": [
+                  {
+                    "label": "Buy a home",
+                    "icon": "home",
+                    "url": "/properties/",
+                    "text": "See what is on the market"
+                  },
+                  {
+                    "label": "Rent",
+                    "icon": "key",
+                    "url": "/properties/",
+                    "text": "Apartments and houses"
+                  },
+                  {
+                    "label": "Sell",
+                    "icon": "chart",
+                    "url": "/quote/",
+                    "text": "Ask what your home is worth"
+                  }
+                ]
+              },
+              "media": {
+                "image": "realestate-street"
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "eyebrow": "Listings",
+                "heading": "Homes and spaces on the market",
+                "contentType": "property",
+                "perPage": 6,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "All listings",
+                  "url": "/properties/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "props": {
+                "eyebrow": "Start here",
+                "heading": "What brings you here?",
+                "background": "surface",
+                "items": [
+                  {
+                    "title": "I want to buy",
+                    "text": "Homes picked for you, viewings that fit your week.",
+                    "link": {
+                      "label": "See homes",
+                      "url": "/properties/"
+                    }
+                  },
+                  {
+                    "title": "I want to sell",
+                    "text": "What your home could sell for, and what to fix first.",
+                    "link": {
+                      "label": "Ask for a valuation",
+                      "url": "/quote/"
+                    }
+                  },
+                  {
+                    "title": "I own a rental",
+                    "text": "We take care of tenants, rent and repairs.",
+                    "link": {
+                      "label": "How we manage",
+                      "url": "/services/"
+                    }
+                  }
+                ]
+              },
+              "media": {
+                "items": [
+                  "realestate-living",
+                  "realestate-villa",
+                  "realestate-apartments"
+                ]
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "eyebrow": "Why us",
+                "heading": "What working with us feels like",
+                "background": "dark",
+                "items": [
+                  {
+                    "icon": "users",
+                    "title": "One agent from start to finish",
+                    "text": "The person who shows the home also answers the phone."
+                  },
+                  {
+                    "icon": "chart",
+                    "title": "Prices with reasons",
+                    "text": "You see the sales we compared before you decide."
+                  },
+                  {
+                    "icon": "clock",
+                    "title": "Viewings after work",
+                    "text": "Evenings and weekends, because that is when you have time."
+                  },
+                  {
+                    "icon": "doc",
+                    "title": "Paperwork explained",
+                    "text": "Every form in plain language before you sign it."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "eyebrow": "Agents",
+                "heading": "Talk to someone who knows the street",
+                "contentType": "agent",
+                "perPage": 3,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "All agents",
+                  "url": "/agents/"
+                }
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "eyebrow": "Step by step",
+                "heading": "From first talk to keys",
+                "background": "surface",
+                "items": [
+                  {
+                    "title": "First talk",
+                    "text": "What you need, what you can spend and when."
+                  },
+                  {
+                    "title": "Search or listing",
+                    "text": "We find homes for you, or buyers for yours."
+                  },
+                  {
+                    "title": "Offer and inspection",
+                    "text": "We negotiate and arrange the checks."
+                  },
+                  {
+                    "title": "Keys",
+                    "text": "Closing day, with someone you know in the room."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Clients",
+                "heading": "What our clients say",
+                "count": 3
+              }
+            },
+            {
+              "component": "service-areas",
+              "props": {
+                "eyebrow": "Neighborhoods",
+                "heading": "Neighborhoods we know well",
+                "intro": "Schools, shops and prices differ from street to street. Ask us.",
+                "count": 12,
+                "link": {
+                  "label": "All neighborhoods",
+                  "url": "/service-areas/"
+                }
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "Buyers and sellers ask us this",
+                "background": "surface",
+                "count": 5
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Thinking about a move?",
+                "heading": "Let us find your next address",
+                "text": "Send a few lines and we will call you back.",
+                "primary": {
+                  "label": "Book a viewing",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "skyline",
+          "name": "Skyline",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Commercial and city living",
+                "heading": "Space above the ordinary",
+                "text": "Apartments, offices and shops in the middle of the city.",
+                "primary": {
+                  "label": "See the spaces",
+                  "url": "/properties/"
+                },
+                "secondary": {
+                  "label": "Talk to an agent",
+                  "url": "/agents/"
+                },
+                "stats": [
+                  {
+                    "value": "140",
+                    "label": "homes sold"
+                  },
+                  {
+                    "value": "24",
+                    "label": "days on the market"
+                  },
+                  {
+                    "value": "310",
+                    "label": "rentals managed"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "realestate-apartments"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Services",
+                "heading": "Buying, selling and renting under one roof",
+                "intro": "One local team for the whole move, from the first look to the last signature.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "eyebrow": "Listings",
+                "heading": "Homes and spaces on the market",
+                "background": "surface",
+                "contentType": "property",
+                "perPage": 4,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "All listings",
+                  "url": "/properties/"
+                }
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "About us",
+                "heading": "We live on these streets too",
+                "text": "Tell people who runs the office and how long you have worked in the area.\n\nWrite about the neighborhoods you know best and the kind of clients you enjoy helping.",
+                "points": [
+                  "Local agents",
+                  "Plain answers about price",
+                  "Viewings on your schedule"
+                ],
+                "link": {
+                  "label": "Meet the team",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "realestate-living"
+              }
+            },
+            {
+              "component": "stats",
+              "props": {
+                "heading": "The office in numbers",
+                "items": [
+                  {
+                    "value": "140",
+                    "label": "homes sold"
+                  },
+                  {
+                    "value": "24",
+                    "label": "days on the market"
+                  },
+                  {
+                    "value": "310",
+                    "label": "rentals managed"
+                  },
+                  {
+                    "value": "15",
+                    "label": "years in the area"
+                  }
+                ],
+                "sample": true,
+                "text": "Replace these sample figures with ones you can back up."
+              },
+              "media": {
+                "image": "realestate-apartments"
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "eyebrow": "Agents",
+                "heading": "Talk to someone who knows the street",
+                "background": "surface",
+                "contentType": "agent",
+                "perPage": 4,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "All agents",
+                  "url": "/agents/"
+                }
+              }
+            },
+            {
+              "component": "testimonials",
+              "variant": "quote-large",
+              "props": {
+                "eyebrow": "Clients",
+                "heading": "What our clients say",
+                "count": 1
+              }
+            },
+            {
+              "component": "posts-list",
+              "props": {
+                "eyebrow": "Guides",
+                "heading": "Good to know before you move",
+                "count": 3,
+                "link": {
+                  "label": "All articles",
+                  "url": "/news/"
+                }
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Thinking about a move?",
+                "heading": "Let us find your next address",
+                "text": "Send a few lines and we will call you back.",
+                "primary": {
+                  "label": "Book a viewing",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              },
+              "media": {
+                "image": "realestate-street"
+              }
+            }
+          ]
+        },
+        {
+          "id": "neighbor",
+          "name": "Good Neighbor",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Rentals and property management",
+                "heading": "Rentals run by people who pick up the phone",
+                "text": "For tenants who want things fixed and owners who want to sleep.",
+                "primary": {
+                  "label": "See rentals",
+                  "url": "/properties/"
+                },
+                "secondary": {
+                  "label": "For owners",
+                  "url": "/services/"
+                },
+                "actions": [
+                  {
+                    "label": "I need a home",
+                    "icon": "key",
+                    "url": "/properties/"
+                  },
+                  {
+                    "label": "I own a rental",
+                    "icon": "home",
+                    "url": "/services/"
+                  },
+                  {
+                    "label": "Something is broken",
+                    "icon": "wrench",
+                    "url": "/contact/"
+                  }
+                ],
+                "stats": [
+                  {
+                    "value": "140",
+                    "label": "homes sold"
+                  },
+                  {
+                    "value": "24",
+                    "label": "days on the market"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "realestate-living",
+                "images": [
+                  "realestate-keys"
+                ]
+              }
+            },
+            {
+              "component": "features",
+              "props": {
+                "eyebrow": "Start here",
+                "heading": "What brings you here?",
+                "items": [
+                  {
+                    "title": "I want to buy",
+                    "text": "Homes picked for you, viewings that fit your week.",
+                    "link": {
+                      "label": "See homes",
+                      "url": "/properties/"
+                    }
+                  },
+                  {
+                    "title": "I want to sell",
+                    "text": "What your home could sell for, and what to fix first.",
+                    "link": {
+                      "label": "Ask for a valuation",
+                      "url": "/quote/"
+                    }
+                  },
+                  {
+                    "title": "I own a rental",
+                    "text": "We take care of tenants, rent and repairs.",
+                    "link": {
+                      "label": "How we manage",
+                      "url": "/services/"
+                    }
+                  }
+                ]
+              },
+              "media": {
+                "items": [
+                  "realestate-living",
+                  "realestate-villa",
+                  "realestate-apartments"
+                ]
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "eyebrow": "Listings",
+                "heading": "Homes and spaces on the market",
+                "background": "surface",
+                "contentType": "property",
+                "perPage": 3,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "All listings",
+                  "url": "/properties/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "variant": "split-list",
+              "props": {
+                "eyebrow": "The search",
+                "heading": "How we find the right home",
+                "items": [
+                  {
+                    "title": "Tell us how you live",
+                    "text": "Commute, schools, a dog, a piano. It all changes the search."
+                  },
+                  {
+                    "title": "Get a short list",
+                    "text": "Five homes worth seeing, not fifty."
+                  },
+                  {
+                    "title": "See them in one trip",
+                    "text": "We plan the route and bring the facts."
+                  },
+                  {
+                    "title": "Make a sound offer",
+                    "text": "With numbers you understand."
+                  }
+                ]
+              },
+              "media": {
+                "image": "realestate-street"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Services",
+                "heading": "Buying, selling and renting under one roof",
+                "intro": "One local team for the whole move, from the first look to the last signature.",
+                "background": "surface",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "eyebrow": "Step by step",
+                "heading": "From first talk to keys",
+                "items": [
+                  {
+                    "title": "First talk",
+                    "text": "What you need, what you can spend and when."
+                  },
+                  {
+                    "title": "Search or listing",
+                    "text": "We find homes for you, or buyers for yours."
+                  },
+                  {
+                    "title": "Offer and inspection",
+                    "text": "We negotiate and arrange the checks."
+                  },
+                  {
+                    "title": "Keys",
+                    "text": "Closing day, with someone you know in the room."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Clients",
+                "heading": "What our clients say",
+                "background": "surface",
+                "count": 3
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "Buyers and sellers ask us this",
+                "count": 5
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Thinking about a move?",
+                "heading": "Let us find your next address",
+                "text": "Send a few lines and we will call you back.",
+                "primary": {
+                  "label": "Book a viewing",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Buying, selling and renting under one roof",
+        "description": "One local team for the whole move, from the first look to the last signature."
+      }
+    },
+    {
+      "slug": "properties",
+      "title": "Listings",
+      "layouts": [
+        {
+          "id": "catalog",
+          "name": "Catalog with search",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Homes and spaces on the market",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "contentType": "property",
+                "perPage": 12,
+                "showSearch": true,
+                "showFilter": true
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Let us find your next address",
+                "primary": {
+                  "label": "Book a viewing",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Homes and spaces on the market",
+        "description": "Homes and spaces with price, size and pictures."
+      }
+    },
+    {
+      "slug": "services",
+      "title": "Services",
+      "layouts": [
+        {
+          "id": "grid",
+          "name": "Services and process",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Buying, selling and renting under one roof",
+                "intro": "One local team for the whole move, from the first look to the last signature.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "count": 24,
+                "showLink": true
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "heading": "From first talk to keys",
+                "items": [
+                  {
+                    "title": "First talk",
+                    "text": "What you need, what you can spend and when."
+                  },
+                  {
+                    "title": "Search or listing",
+                    "text": "We find homes for you, or buyers for yours."
+                  },
+                  {
+                    "title": "Offer and inspection",
+                    "text": "We negotiate and arrange the checks."
+                  },
+                  {
+                    "title": "Keys",
+                    "text": "Closing day, with someone you know in the room."
+                  }
+                ],
+                "background": "surface"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Let us find your next address",
+                "primary": {
+                  "label": "Book a viewing",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Buying, selling and renting under one roof",
+        "description": "One local team for the whole move, from the first look to the last signature."
+      }
+    },
+    {
+      "slug": "agents",
+      "title": "Agents",
+      "layouts": [
+        {
+          "id": "list",
+          "name": "Agents",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Talk to someone who knows the street",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "listing",
+              "variant": "grid",
+              "props": {
+                "contentType": "agent",
+                "perPage": 24,
+                "showSearch": false,
+                "showFilter": false
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Let us find your next address",
+                "primary": {
+                  "label": "Book a viewing",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Talk to someone who knows the street",
+        "description": "The people who show the homes."
+      }
+    },
+    {
+      "slug": "about",
+      "title": "About",
+      "layouts": [
+        {
+          "id": "story",
+          "name": "Story and team",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "We live on these streets too",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "content-section",
+              "variant": "image-right",
+              "props": {
+                "heading": "Our story",
+                "text": "Tell people who runs the office and how long you have worked in the area.\n\nWrite about the neighborhoods you know best and the kind of clients you enjoy helping.",
+                "points": [
+                  "Local agents",
+                  "Plain answers about price",
+                  "Viewings on your schedule"
+                ]
+              },
+              "media": {
+                "image": "realestate-keys"
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "heading": "What working with us feels like",
+                "items": [
+                  {
+                    "icon": "users",
+                    "title": "One agent from start to finish",
+                    "text": "The person who shows the home also answers the phone."
+                  },
+                  {
+                    "icon": "chart",
+                    "title": "Prices with reasons",
+                    "text": "You see the sales we compared before you decide."
+                  },
+                  {
+                    "icon": "clock",
+                    "title": "Viewings after work",
+                    "text": "Evenings and weekends, because that is when you have time."
+                  },
+                  {
+                    "icon": "doc",
+                    "title": "Paperwork explained",
+                    "text": "Every form in plain language before you sign it."
+                  }
+                ],
+                "background": "surface"
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "heading": "From first talk to keys",
+                "items": [
+                  {
+                    "title": "First talk",
+                    "text": "What you need, what you can spend and when."
+                  },
+                  {
+                    "title": "Search or listing",
+                    "text": "We find homes for you, or buyers for yours."
+                  },
+                  {
+                    "title": "Offer and inspection",
+                    "text": "We negotiate and arrange the checks."
+                  },
+                  {
+                    "title": "Keys",
+                    "text": "Closing day, with someone you know in the room."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "team",
+              "props": {
+                "heading": "The team",
+                "background": "surface"
+              }
+            },
+            {
+              "component": "certifications",
+              "variant": "list",
+              "props": {
+                "heading": "Licenses and memberships"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Let us find your next address",
+                "primary": {
+                  "label": "Book a viewing",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "We live on these streets too",
+        "description": "Who we are and how we work."
+      }
+    },
+    {
+      "slug": "service-areas",
+      "title": "Neighborhoods",
+      "layouts": [
+        {
+          "id": "list",
+          "name": "List and map",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Neighborhoods we know well",
+                "intro": "Schools, shops and prices differ from street to street. Ask us.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "service-areas",
+              "variant": "columns",
+              "props": {
+                "count": 60
+              }
+            },
+            {
+              "component": "map",
+              "variant": "card"
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Neighborhoods",
+        "description": "Schools, shops and prices differ from street to street. Ask us."
+      }
+    },
+    {
+      "slug": "faq",
+      "title": "FAQ",
+      "layouts": [
+        {
+          "id": "accordion",
+          "name": "Accordion",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Buyers and sellers ask us this",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "faq",
+              "variant": "accordion",
+              "props": {
+                "count": 30
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Still have a question?",
+                "primary": {
+                  "label": "Contact us",
+                  "url": "/contact/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Questions and answers",
+        "description": "Answers to common questions."
+      }
+    },
+    {
+      "slug": "news",
+      "title": "News",
+      "layouts": [
+        {
+          "id": "cards",
+          "name": "Cards",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Good to know before you move",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "posts-list",
+              "variant": "cards",
+              "props": {
+                "count": 12
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "News and tips",
+        "description": "Articles and company news."
+      }
+    },
+    {
+      "slug": "contact",
+      "title": "Contact",
+      "layouts": [
+        {
+          "id": "split",
+          "name": "Form and details",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "split-with-info"
+            },
+            {
+              "component": "map",
+              "variant": "card"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "name": "Form, details and map",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "stacked"
+            },
+            {
+              "component": "business-info",
+              "variant": "card"
+            },
+            {
+              "component": "map",
+              "variant": "embed"
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Contact",
+        "description": "Phone, email, address and a contact form."
+      }
+    },
+    {
+      "slug": "quote",
+      "title": "Book a viewing",
+      "layouts": [
+        {
+          "id": "form",
+          "name": "Form",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Pick a day and we will open the door",
+                "intro": "Send a few lines and we will call you back.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "quote-form"
+            },
+            {
+              "component": "testimonials",
+              "variant": "cards",
+              "props": {
+                "count": 3,
+                "background": "surface"
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Book a viewing",
+        "description": "Send a few lines and we will call you back."
+      }
+    }
+  ],
+  "conversionGoals": [
+    {
+      "id": "quote",
+      "label": "Book a viewing",
+      "primary": true,
+      "component": "quote-form"
+    },
+    {
+      "id": "call",
+      "label": "Phone call",
+      "component": "cta"
+    },
+    {
+      "id": "contact",
+      "label": "Contact form",
+      "component": "contact-form"
+    }
+  ],
+  "seo": {
+    "titlePattern": "{title} | {site} – {city} real estate",
+    "keywords": [
+      "homes for sale {city}",
+      "{city} real estate agent",
+      "apartments for rent {city}",
+      "property management {city}"
+    ],
+    "localLandingPages": true,
+    "urlStructure": {
+      "service": "/services/{slug}/",
+      "service_area": "/service-areas/{slug}/",
+      "property": "/properties/{slug}/"
+    }
+  },
+  "structuredData": {
+    "organization": "RealEstateAgent",
+    "contentTypes": {
+      "service": "Service",
+      "faq": "FAQPage",
+      "testimonial": "Review",
+      "property": "Accommodation"
+    }
+  },
+  "integrations": [
+    {
+      "id": "search-console",
+      "name": "Google Search Console",
+      "purpose": "Site verification meta tag",
+      "status": "available"
+    },
+    {
+      "id": "webhooks",
+      "name": "Signed webhooks (Zapier, Make, own systems)",
+      "purpose": "Send every new lead to another tool",
+      "status": "available"
+    },
+    {
+      "id": "analytics",
+      "name": "Google Analytics 4, Tag Manager, Plausible",
+      "purpose": "Visits and conversions, after consent",
+      "status": "available"
+    },
+    {
+      "id": "google-business-profile",
+      "name": "Google Business Profile",
+      "purpose": "Reviews and map listing",
+      "status": "planned"
+    },
+    {
+      "id": "mls-idx",
+      "name": "MLS / IDX feed",
+      "purpose": "Listings from the MLS, once you have a feed agreement",
+      "status": "planned"
+    },
+    {
+      "id": "appfolio",
+      "name": "AppFolio, Buildium",
+      "purpose": "Rentals and maintenance requests from the management system",
+      "status": "planned"
+    }
+  ],
+  "demo": "demo/real-estate.json"
+}

@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "municipal-commons",
+  "version": "1.0.0",
+  "name": "Commons",
+  "description": "Built for tasks: plain language, high contrast and three large buttons before anything else.",
+  "scope": "industry",
+  "industry": "municipal",
+  "homeLayout": "commons",
+  "picture": "municipal-park",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#ffffff",
+        "surface": "#f0f4f2",
+        "text": "#14211b",
+        "muted": "#4a5a52",
+        "primary": "#00593a",
+        "onPrimary": "#ffffff",
+        "accent": "#ffce47",
+        "onAccent": "#111111",
+        "border": "#d3d9d6",
+        "deep": "#0c3324",
+        "onDeep": "#ffffff",
+        "accentLight": "#ffce47"
+      },
+      "dark": {
+        "background": "#051710",
+        "surface": "#162721",
+        "text": "#f3f4f6",
+        "muted": "#a7adac",
+        "primary": "#619885",
+        "onPrimary": "#111111",
+        "accent": "#ffce47",
+        "onAccent": "#111111",
+        "border": "#374540",
+        "deep": "#030e0a",
+        "onDeep": "#ffffff",
+        "card": "#162721",
+        "accentLight": "#ffce47"
+      }
+    },
+    "font": {
+      "heading": "public-sans",
+      "body": "public-sans",
+      "baseSize": 18,
+      "scale": 1.24,
+      "headingWeight": 750,
+      "bodyWeight": 400,
+      "lineHeight": 1.65,
+      "headingCase": "none",
+      "letterSpacing": -0.02,
+      "display": 1.02
+    },
+    "space": {
+      "unit": 4,
+      "section": "regular",
+      "container": 1200,
+      "gutter": 22
+    },
+    "radius": {
+      "small": 6,
+      "medium": 8,
+      "large": 10,
+      "button": "rounded"
+    },
+    "border": {
+      "width": 2,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "outlined",
+    "headerSurface": "light",
+    "footerSurface": "light",
+    "heroOverlay": "none",
+    "imageShape": "square",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "left",
+    "eyebrow": "plain",
+    "texture": "none",
+    "buttonStyle": "solid"
+  },
+  "components": {
+    "site-header": "split-cta",
+    "hero": "actions",
+    "service-grid": "tiles",
+    "project-portfolio": "list",
+    "stats": "split",
+    "testimonials": "cards",
+    "cta": "card",
+    "content-section": "image-left",
+    "features": "split-list",
+    "timeline": "vertical",
+    "faq": "two-column",
+    "listing": "rows",
+    "posts-list": "list",
+    "team": "compact",
+    "service-areas": "chips",
+    "quote-form": "steps",
+    "contact-form": "split-with-info",
+    "certifications": "list",
+    "site-footer": "columns",
+    "entry-header": "plain"
+  }
+}

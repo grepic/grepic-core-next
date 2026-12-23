@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "outdoor-hideaway",
+  "version": "1.0.0",
+  "name": "Hideaway",
+  "description": "A cabin with the stove on: bark brown, moss and soft light, arranged like photographs on a table.",
+  "scope": "industry",
+  "industry": "outdoor",
+  "homeLayout": "hideaway",
+  "picture": "outdoor-cabin",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#f8f4ec",
+        "surface": "#ebe4d4",
+        "text": "#2a231b",
+        "muted": "#61574a",
+        "primary": "#5b5a22",
+        "onPrimary": "#ffffff",
+        "accent": "#c9793a",
+        "onAccent": "#160b02",
+        "border": "#d2cbbc",
+        "deep": "#2b2a18",
+        "onDeep": "#ffffff",
+        "accentLight": "#cc8146"
+      },
+      "dark": {
+        "background": "#13130b",
+        "surface": "#24241c",
+        "text": "#f3f4f6",
+        "muted": "#abacab",
+        "primary": "#8f8f69",
+        "onPrimary": "#111111",
+        "accent": "#c9793a",
+        "onAccent": "#111111",
+        "border": "#43433c",
+        "deep": "#0b0b07",
+        "onDeep": "#ffffff",
+        "card": "#24241c",
+        "accentLight": "#c9793a"
+      }
+    },
+    "font": {
+      "heading": "fraunces",
+      "body": "dm-sans",
+      "baseSize": 17,
+      "scale": 1.32,
+      "headingWeight": 500,
+      "bodyWeight": 400,
+      "lineHeight": 1.68,
+      "headingCase": "none",
+      "letterSpacing": -0.025,
+      "display": 1.2
+    },
+    "space": {
+      "unit": 4,
+      "section": "airy",
+      "container": 1240,
+      "gutter": 20
+    },
+    "radius": {
+      "small": 8,
+      "medium": 14,
+      "large": 20,
+      "button": "rounded"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "filled",
+    "headerSurface": "light",
+    "footerSurface": "dark",
+    "heroOverlay": "none",
+    "imageShape": "rounded",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "split",
+    "eyebrow": "plain",
+    "texture": "none",
+    "buttonStyle": "arrow"
+  },
+  "components": {
+    "site-header": "classic",
+    "hero": "bento",
+    "service-grid": "cards",
+    "project-portfolio": "strip",
+    "stats": "cards",
+    "testimonials": "wall",
+    "cta": "photo",
+    "content-section": "image-right",
+    "features": "split-list",
+    "timeline": "vertical",
+    "faq": "split",
+    "listing": "rows",
+    "posts-list": "feature",
+    "team": "portraits",
+    "service-areas": "chips",
+    "quote-form": "single",
+    "contact-form": "split-with-info",
+    "certifications": "list",
+    "site-footer": "split-panel",
+    "entry-header": "photo"
+  }
+}

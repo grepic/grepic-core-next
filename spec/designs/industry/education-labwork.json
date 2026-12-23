@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "education-labwork",
+  "version": "1.0.0",
+  "name": "Labwork",
+  "description": "A research institute at midnight: ink, cyan and violet, with projects before programs.",
+  "scope": "industry",
+  "industry": "education",
+  "homeLayout": "labwork",
+  "picture": "education-lab",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#ffffff",
+        "surface": "#f2f4fa",
+        "text": "#0e1024",
+        "muted": "#535873",
+        "primary": "#4a35c9",
+        "onPrimary": "#ffffff",
+        "accent": "#5fe3f0",
+        "onAccent": "#111111",
+        "border": "#d4d6de",
+        "deep": "#0b0d1f",
+        "onDeep": "#ffffff",
+        "accentLight": "#5fe3f0"
+      },
+      "dark": {
+        "background": "#0d0f20",
+        "surface": "#171a31",
+        "text": "#f3f4f6",
+        "muted": "#a9abb2",
+        "primary": "#a99cff",
+        "onPrimary": "#111111",
+        "accent": "#5fe3f0",
+        "onAccent": "#111111",
+        "border": "#373a4e",
+        "deep": "#070814",
+        "onDeep": "#ffffff",
+        "card": "#171a31",
+        "accentLight": "#5fe3f0"
+      }
+    },
+    "font": {
+      "heading": "space-grotesk",
+      "body": "ibm-plex-sans",
+      "baseSize": 16,
+      "scale": 1.35,
+      "headingWeight": 550,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "none",
+      "letterSpacing": -0.04,
+      "display": 1.38
+    },
+    "space": {
+      "unit": 4,
+      "section": "airy",
+      "container": 1380,
+      "gutter": 16
+    },
+    "radius": {
+      "small": 4,
+      "medium": 8,
+      "large": 12,
+      "button": "square"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "outlined",
+    "headerSurface": "dark",
+    "footerSurface": "dark",
+    "heroOverlay": "scrim",
+    "imageShape": "square",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "dark",
+    "sectionHead": "ruled",
+    "eyebrow": "mono",
+    "texture": "grid",
+    "buttonStyle": "arrow"
+  },
+  "components": {
+    "site-header": "overlay",
+    "hero": "full-bleed",
+    "service-grid": "numbered",
+    "project-portfolio": "feature",
+    "stats": "cards",
+    "testimonials": "quote-large",
+    "cta": "photo",
+    "content-section": "image-right",
+    "features": "split-list",
+    "timeline": "horizontal",
+    "faq": "two-column",
+    "listing": "table",
+    "posts-list": "feature",
+    "team": "portraits",
+    "service-areas": "columns",
+    "quote-form": "compact",
+    "contact-form": "split-with-info",
+    "certifications": "list",
+    "site-footer": "statement",
+    "entry-header": "photo"
+  }
+}

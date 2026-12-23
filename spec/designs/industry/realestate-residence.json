@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "realestate-residence",
+  "version": "1.0.0",
+  "name": "Residence",
+  "description": "A quiet, expensive look: warm white, ink and bronze, a thin serif headline and one long photograph.",
+  "scope": "industry",
+  "industry": "real-estate",
+  "homeLayout": "residence",
+  "picture": "realestate-villa",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#faf7f2",
+        "surface": "#f0ebe2",
+        "text": "#1d1a17",
+        "muted": "#665e55",
+        "primary": "#7a5a34",
+        "onPrimary": "#ffffff",
+        "accent": "#b08a57",
+        "onAccent": "#14100c",
+        "border": "#d5d0c8",
+        "deep": "#24201c",
+        "onDeep": "#ffffff",
+        "accentLight": "#b08a57"
+      },
+      "dark": {
+        "background": "#100e0d",
+        "surface": "#211f1e",
+        "text": "#f3f4f6",
+        "muted": "#aaaaab",
+        "primary": "#9d8569",
+        "onPrimary": "#111111",
+        "accent": "#b08a57",
+        "onAccent": "#111111",
+        "border": "#403e3e",
+        "deep": "#0a0808",
+        "onDeep": "#ffffff",
+        "card": "#211f1e",
+        "accentLight": "#b08a57"
+      }
+    },
+    "font": {
+      "heading": "cormorant-garamond",
+      "body": "jost",
+      "baseSize": 18,
+      "scale": 1.36,
+      "headingWeight": 500,
+      "bodyWeight": 400,
+      "lineHeight": 1.7,
+      "headingCase": "none",
+      "letterSpacing": -0.015,
+      "display": 1.3
+    },
+    "space": {
+      "unit": 4,
+      "section": "airy",
+      "container": 1320,
+      "gutter": 32
+    },
+    "radius": {
+      "small": 0,
+      "medium": 0,
+      "large": 0,
+      "button": "square"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "flat",
+    "headerSurface": "light",
+    "footerSurface": "dark",
+    "heroOverlay": "none",
+    "imageShape": "square",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "split",
+    "eyebrow": "plain",
+    "texture": "none",
+    "buttonStyle": "underline"
+  },
+  "components": {
+    "site-header": "centered",
+    "hero": "editorial",
+    "service-grid": "numbered",
+    "project-portfolio": "strip",
+    "stats": "split",
+    "testimonials": "quote-large",
+    "cta": "photo",
+    "content-section": "wide",
+    "features": "split-list",
+    "timeline": "vertical",
+    "faq": "two-column",
+    "listing": "grid",
+    "posts-list": "feature",
+    "team": "portraits",
+    "service-areas": "columns",
+    "quote-form": "single",
+    "contact-form": "split-with-info",
+    "certifications": "list",
+    "site-footer": "statement",
+    "entry-header": "photo"
+  }
+}

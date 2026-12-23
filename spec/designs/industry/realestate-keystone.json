@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "realestate-keystone",
+  "version": "1.0.0",
+  "name": "Keystone",
+  "description": "The busy local office: white and royal blue, listings first and three clear doors for buyers, tenants and sellers.",
+  "scope": "industry",
+  "industry": "real-estate",
+  "homeLayout": "keystone",
+  "picture": "realestate-street",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#ffffff",
+        "surface": "#f2f5fb",
+        "text": "#101b33",
+        "muted": "#4d5a74",
+        "primary": "#1d4ed8",
+        "onPrimary": "#ffffff",
+        "accent": "#ffb020",
+        "onAccent": "#111111",
+        "border": "#d5d9e1",
+        "deep": "#13244d",
+        "onDeep": "#ffffff",
+        "accentLight": "#ffb020"
+      },
+      "dark": {
+        "background": "#091023",
+        "surface": "#1a2132",
+        "text": "#f3f4f6",
+        "muted": "#a8abb2",
+        "primary": "#6587e4",
+        "onPrimary": "#111111",
+        "accent": "#ffb020",
+        "onAccent": "#111111",
+        "border": "#3a404f",
+        "deep": "#050a15",
+        "onDeep": "#ffffff",
+        "card": "#1a2132",
+        "accentLight": "#ffb020"
+      }
+    },
+    "font": {
+      "heading": "plus-jakarta-sans",
+      "body": "inter",
+      "baseSize": 16,
+      "scale": 1.26,
+      "headingWeight": 800,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "none",
+      "letterSpacing": -0.03,
+      "display": 1.05
+    },
+    "space": {
+      "unit": 4,
+      "section": "regular",
+      "container": 1300,
+      "gutter": 22
+    },
+    "radius": {
+      "small": 8,
+      "medium": 12,
+      "large": 18,
+      "button": "rounded"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "soft"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": true
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "elevated",
+    "headerSurface": "light",
+    "footerSurface": "dark",
+    "heroOverlay": "brand",
+    "imageShape": "rounded",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "left",
+    "eyebrow": "pill",
+    "texture": "none",
+    "buttonStyle": "solid"
+  },
+  "components": {
+    "site-header": "split-cta",
+    "hero": "actions",
+    "service-grid": "tiles",
+    "project-portfolio": "grid",
+    "stats": "cards",
+    "testimonials": "cards",
+    "cta": "card",
+    "content-section": "image-right",
+    "features": "panels",
+    "timeline": "steps",
+    "faq": "accordion",
+    "listing": "spec-cards",
+    "posts-list": "cards",
+    "team": "cards",
+    "service-areas": "chips",
+    "quote-form": "steps",
+    "contact-form": "split-with-info",
+    "certifications": "logos",
+    "site-footer": "directory",
+    "entry-header": "plain"
+  }
+}

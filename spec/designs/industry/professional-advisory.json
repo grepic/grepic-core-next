@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "professional-advisory",
+  "version": "1.0.0",
+  "name": "Advisory",
+  "description": "Consulting in black and white: one strong headline, case studies first and a single signal color.",
+  "scope": "industry",
+  "industry": "professional",
+  "homeLayout": "advisory",
+  "picture": "professional-meeting",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#ffffff",
+        "surface": "#f4f4f2",
+        "text": "#0e0e0e",
+        "muted": "#555552",
+        "primary": "#0e0e0e",
+        "onPrimary": "#ffffff",
+        "accent": "#ff4f1f",
+        "onAccent": "#140300",
+        "border": "#d6d6d4",
+        "deep": "#0e0e0e",
+        "onDeep": "#ffffff",
+        "accentLight": "#ff4f1f"
+      },
+      "dark": {
+        "background": "#060606",
+        "surface": "#171717",
+        "text": "#f3f4f6",
+        "muted": "#a7a8a9",
+        "primary": "#828282",
+        "onPrimary": "#111111",
+        "accent": "#ff4f1f",
+        "onAccent": "#111111",
+        "border": "#373737",
+        "deep": "#040404",
+        "onDeep": "#ffffff",
+        "card": "#171717",
+        "accentLight": "#ff4f1f"
+      }
+    },
+    "font": {
+      "heading": "inter",
+      "body": "inter",
+      "baseSize": 17,
+      "scale": 1.42,
+      "headingWeight": 600,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "none",
+      "letterSpacing": -0.045,
+      "display": 1.3
+    },
+    "space": {
+      "unit": 4,
+      "section": "airy",
+      "container": 1400,
+      "gutter": 20
+    },
+    "radius": {
+      "small": 0,
+      "medium": 0,
+      "large": 0,
+      "button": "square"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "flat",
+    "headerSurface": "light",
+    "footerSurface": "dark",
+    "heroOverlay": "scrim",
+    "imageShape": "square",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "split",
+    "eyebrow": "plain",
+    "texture": "none",
+    "buttonStyle": "arrow"
+  },
+  "components": {
+    "site-header": "fullscreen",
+    "hero": "full-bleed",
+    "service-grid": "numbered",
+    "project-portfolio": "feature",
+    "stats": "split",
+    "testimonials": "quote-large",
+    "cta": "split",
+    "content-section": "image-right",
+    "features": "panels",
+    "timeline": "horizontal",
+    "faq": "split",
+    "listing": "grid",
+    "posts-list": "feature",
+    "team": "portraits",
+    "service-areas": "columns",
+    "quote-form": "single",
+    "contact-form": "split-with-info",
+    "certifications": "list",
+    "site-footer": "statement",
+    "entry-header": "photo"
+  }
+}

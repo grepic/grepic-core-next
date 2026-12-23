@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "cleaning-freshwater",
+  "version": "1.0.0",
+  "name": "Freshwater",
+  "description": "Clear water and white tiles: aqua, lots of light and a before-and-after picture you can drag.",
+  "scope": "industry",
+  "industry": "cleaning",
+  "homeLayout": "freshwater",
+  "picture": "cleaning-supplies",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#ffffff",
+        "surface": "#ecf8fb",
+        "text": "#0c2d3a",
+        "muted": "#486370",
+        "primary": "#0a7391",
+        "onPrimary": "#ffffff",
+        "accent": "#12b5cb",
+        "onAccent": "#111111",
+        "border": "#cfdee2",
+        "deep": "#0b3a4a",
+        "onDeep": "#ffffff",
+        "accentLight": "#12b5cb"
+      },
+      "dark": {
+        "background": "#051a21",
+        "surface": "#162a31",
+        "text": "#f3f4f6",
+        "muted": "#a7aeb2",
+        "primary": "#4f9ab0",
+        "onPrimary": "#111111",
+        "accent": "#12b5cb",
+        "onAccent": "#111111",
+        "border": "#37484e",
+        "deep": "#031014",
+        "onDeep": "#ffffff",
+        "card": "#162a31",
+        "accentLight": "#12b5cb"
+      }
+    },
+    "font": {
+      "heading": "manrope",
+      "body": "dm-sans",
+      "baseSize": 17,
+      "scale": 1.26,
+      "headingWeight": 750,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "none",
+      "letterSpacing": -0.03,
+      "display": 1.1
+    },
+    "space": {
+      "unit": 4,
+      "section": "airy",
+      "container": 1240,
+      "gutter": 24
+    },
+    "radius": {
+      "small": 12,
+      "medium": 18,
+      "large": 26,
+      "button": "pill"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "filled",
+    "headerSurface": "light",
+    "footerSurface": "light",
+    "heroOverlay": "none",
+    "imageShape": "rounded",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "center",
+    "eyebrow": "plain",
+    "texture": "none",
+    "buttonStyle": "solid"
+  },
+  "components": {
+    "site-header": "classic",
+    "hero": "split",
+    "service-grid": "tiles",
+    "project-portfolio": "strip",
+    "stats": "cards",
+    "testimonials": "cards",
+    "cta": "card",
+    "content-section": "image-right",
+    "features": "icons",
+    "timeline": "steps",
+    "faq": "accordion",
+    "listing": "grid",
+    "posts-list": "cards",
+    "team": "cards",
+    "service-areas": "chips",
+    "quote-form": "single",
+    "contact-form": "split-with-info",
+    "certifications": "logos",
+    "site-footer": "split-panel",
+    "entry-header": "plain"
+  }
+}

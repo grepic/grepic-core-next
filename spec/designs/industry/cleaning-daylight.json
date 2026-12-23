@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "cleaning-daylight",
+  "version": "1.0.0",
+  "name": "Daylight",
+  "description": "Cheerful home cleaners: lemon, lilac and round corners, with a weekly plan in three taps.",
+  "scope": "industry",
+  "industry": "cleaning",
+  "homeLayout": "daylight",
+  "picture": "cleaning-windows",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#fffef6",
+        "surface": "#f3eefc",
+        "text": "#2a2140",
+        "muted": "#60577a",
+        "primary": "#6a3fc0",
+        "onPrimary": "#ffffff",
+        "accent": "#ffd84d",
+        "onAccent": "#111111",
+        "border": "#d9d3e4",
+        "deep": "#2f2057",
+        "onDeep": "#ffffff",
+        "accentLight": "#ffd84d"
+      },
+      "dark": {
+        "background": "#150e27",
+        "surface": "#251f36",
+        "text": "#f3f4f6",
+        "muted": "#acaab4",
+        "primary": "#9a7cd4",
+        "onPrimary": "#111111",
+        "accent": "#ffd84d",
+        "onAccent": "#111111",
+        "border": "#443e52",
+        "deep": "#0d0817",
+        "onDeep": "#ffffff",
+        "card": "#251f36",
+        "accentLight": "#ffd84d"
+      }
+    },
+    "font": {
+      "heading": "outfit",
+      "body": "work-sans",
+      "baseSize": 17,
+      "scale": 1.28,
+      "headingWeight": 650,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "none",
+      "letterSpacing": -0.03,
+      "display": 1.18
+    },
+    "space": {
+      "unit": 4,
+      "section": "airy",
+      "container": 1300,
+      "gutter": 18
+    },
+    "radius": {
+      "small": 18,
+      "medium": 28,
+      "large": 40,
+      "button": "pill"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": true
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "filled",
+    "headerSurface": "light",
+    "footerSurface": "brand",
+    "heroOverlay": "none",
+    "imageShape": "rounded",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "left",
+    "eyebrow": "pill",
+    "texture": "dots",
+    "buttonStyle": "solid"
+  },
+  "components": {
+    "site-header": "boxed",
+    "hero": "bento",
+    "service-grid": "bento",
+    "project-portfolio": "feature",
+    "stats": "cards",
+    "testimonials": "wall",
+    "cta": "panel",
+    "content-section": "overlap",
+    "features": "pictures",
+    "timeline": "steps",
+    "faq": "split",
+    "listing": "grid",
+    "posts-list": "list",
+    "team": "cards",
+    "service-areas": "chips",
+    "quote-form": "steps",
+    "contact-form": "split-with-info",
+    "certifications": "logos",
+    "site-footer": "big-cta",
+    "entry-header": "band"
+  }
+}

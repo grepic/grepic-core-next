@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "realestate-skyline",
+  "version": "1.0.0",
+  "name": "Skyline",
+  "description": "City living after dark: near-black, electric blue and apartments lit from inside at full screen.",
+  "scope": "industry",
+  "industry": "real-estate",
+  "homeLayout": "skyline",
+  "picture": "realestate-apartments",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#ffffff",
+        "surface": "#f3f4f7",
+        "text": "#10131a",
+        "muted": "#525a69",
+        "primary": "#2f56e0",
+        "onPrimary": "#ffffff",
+        "accent": "#7aa2ff",
+        "onAccent": "#111111",
+        "border": "#d5d7da",
+        "deep": "#0c0f16",
+        "onDeep": "#ffffff",
+        "accentLight": "#7aa2ff"
+      },
+      "dark": {
+        "background": "#0f1219",
+        "surface": "#191d27",
+        "text": "#f3f4f6",
+        "muted": "#aaacaf",
+        "primary": "#8fb0ff",
+        "onPrimary": "#111111",
+        "accent": "#7aa2ff",
+        "onAccent": "#111111",
+        "border": "#393d45",
+        "deep": "#07090d",
+        "onDeep": "#ffffff",
+        "card": "#191d27",
+        "accentLight": "#7aa2ff"
+      }
+    },
+    "font": {
+      "heading": "outfit",
+      "body": "inter",
+      "baseSize": 17,
+      "scale": 1.36,
+      "headingWeight": 500,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "none",
+      "letterSpacing": -0.035,
+      "display": 1.45
+    },
+    "space": {
+      "unit": 4,
+      "section": "airy",
+      "container": 1380,
+      "gutter": 14
+    },
+    "radius": {
+      "small": 0,
+      "medium": 0,
+      "large": 0,
+      "button": "square"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "filled",
+    "headerSurface": "dark",
+    "footerSurface": "dark",
+    "heroOverlay": "scrim",
+    "imageShape": "square",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "dark",
+    "sectionHead": "ruled",
+    "eyebrow": "mono",
+    "texture": "none",
+    "buttonStyle": "arrow"
+  },
+  "components": {
+    "site-header": "overlay",
+    "hero": "full-bleed",
+    "service-grid": "rows",
+    "project-portfolio": "mosaic",
+    "stats": "photo",
+    "testimonials": "quote-large",
+    "cta": "photo",
+    "content-section": "image-left",
+    "features": "panels",
+    "timeline": "horizontal",
+    "faq": "split",
+    "listing": "grid",
+    "posts-list": "feature",
+    "team": "compact",
+    "service-areas": "columns",
+    "quote-form": "compact",
+    "contact-form": "split-with-info",
+    "certifications": "logos",
+    "site-footer": "statement",
+    "entry-header": "photo"
+  }
+}

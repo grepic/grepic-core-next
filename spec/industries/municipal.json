@@ -1,0 +1,1666 @@
+{
+  "$schema": "../schemas/industry-profile.schema.json",
+  "id": "municipal",
+  "version": "1.0.0",
+  "name": "Municipal & Government",
+  "status": "ready",
+  "description": "Cities, towns, counties and districts. Gets people to a service in two clicks, shows meetings, documents and projects, and takes reports. Plain language and access for everyone come first.",
+  "subIndustries": [
+    {
+      "id": "city",
+      "name": "City or town",
+      "schemaOrg": "CityHall",
+      "services": [
+        "Permits",
+        "Water",
+        "Streets"
+      ]
+    },
+    {
+      "id": "county",
+      "name": "County",
+      "schemaOrg": "GovernmentOrganization",
+      "services": [
+        "Records",
+        "Health",
+        "Roads"
+      ]
+    },
+    {
+      "id": "special-district",
+      "name": "Special district",
+      "schemaOrg": "GovernmentOrganization",
+      "services": [
+        "Fire",
+        "Water",
+        "Parks"
+      ]
+    },
+    {
+      "id": "library",
+      "name": "Public library",
+      "schemaOrg": "Library",
+      "services": [
+        "Books",
+        "Computers",
+        "Classes"
+      ]
+    }
+  ],
+  "modules": {
+    "recommended": [
+      "services",
+      "events",
+      "documents",
+      "careers",
+      "job-applications",
+      "projects",
+      "team",
+      "faq",
+      "service-areas",
+      "leads",
+      "quote-requests",
+      "seo",
+      "local-seo",
+      "redirects",
+      "media-optimization",
+      "security",
+      "search",
+      "accessibility-tools"
+    ],
+    "optional": [
+      "properties",
+      "certifications",
+      "multilingual",
+      "analytics",
+      "external-api"
+    ]
+  },
+  "fields": {
+    "service": [
+      {
+        "key": "fee",
+        "label": "Fee",
+        "type": "text"
+      },
+      {
+        "key": "department",
+        "label": "Department",
+        "type": "text"
+      }
+    ],
+    "project": [
+      {
+        "key": "phase",
+        "label": "Status",
+        "type": "select",
+        "options": {
+          "planned": "Planned",
+          "under-way": "Under way",
+          "done": "Finished"
+        }
+      },
+      {
+        "key": "funding",
+        "label": "Paid for by",
+        "type": "text"
+      }
+    ],
+    "document": [
+      {
+        "key": "meeting",
+        "label": "Meeting",
+        "type": "text"
+      }
+    ]
+  },
+  "designs": [
+    "municipal-civic",
+    "municipal-commons",
+    "municipal-riverside",
+    "municipal-mainstreet"
+  ],
+  "navigation": [
+    {
+      "label": "Services",
+      "page": "services"
+    },
+    {
+      "label": "Meetings & events",
+      "page": "events"
+    },
+    {
+      "label": "Documents",
+      "page": "documents"
+    },
+    {
+      "label": "City projects",
+      "page": "projects"
+    },
+    {
+      "label": "About",
+      "page": "about",
+      "children": [
+        {
+          "label": "Districts",
+          "page": "service-areas"
+        },
+        {
+          "label": "News",
+          "page": "news"
+        },
+        {
+          "label": "City jobs",
+          "page": "careers"
+        },
+        {
+          "label": "FAQ",
+          "page": "faq"
+        }
+      ]
+    },
+    {
+      "label": "Contact",
+      "page": "contact"
+    }
+  ],
+  "menus": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "description": "Main pages in one row, the rest under About.",
+      "items": [
+        {
+          "label": "Services",
+          "page": "services"
+        },
+        {
+          "label": "Meetings & events",
+          "page": "events"
+        },
+        {
+          "label": "Documents",
+          "page": "documents"
+        },
+        {
+          "label": "City projects",
+          "page": "projects"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "Districts",
+              "page": "service-areas"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            },
+            {
+              "label": "City jobs",
+              "page": "careers"
+            },
+            {
+              "label": "FAQ",
+              "page": "faq"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "mega",
+      "name": "Wide menu with services",
+      "description": "Services and other content open as a wide panel with live links to your content.",
+      "header": "mega",
+      "items": [
+        {
+          "label": "Services",
+          "page": "services",
+          "source": "services"
+        },
+        {
+          "label": "Meetings & events",
+          "page": "events"
+        },
+        {
+          "label": "Documents",
+          "page": "documents"
+        },
+        {
+          "label": "City projects",
+          "page": "projects",
+          "source": "projects"
+        },
+        {
+          "label": "Districts",
+          "page": "service-areas",
+          "source": "service-areas"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "News",
+              "page": "news"
+            },
+            {
+              "label": "City jobs",
+              "page": "careers"
+            },
+            {
+              "label": "FAQ",
+              "page": "faq"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "short",
+      "name": "Short menu",
+      "description": "Four links for one-page and campaign sites.",
+      "items": [
+        {
+          "label": "Services",
+          "page": "services"
+        },
+        {
+          "label": "Meetings & events",
+          "page": "events"
+        },
+        {
+          "label": "About",
+          "page": "about"
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    }
+  ],
+  "chrome": {
+    "topText": "City hall is open Monday to Friday",
+    "ctaLabel": "Report an issue",
+    "ctaPage": "quote",
+    "secondaryLabel": "Contact",
+    "secondaryPage": "contact",
+    "footerHeading": "Tell us and we will send someone",
+    "footerText": "The most asked-for city services in one place."
+  },
+  "labels": {
+    "serviceAreas": "Districts"
+  },
+  "quoteForm": {
+    "fields": [
+      "service",
+      "address"
+    ],
+    "labels": {
+      "service": "What is it about?",
+      "address": "Where is it?",
+      "message": "What did you see?"
+    },
+    "note": "In an emergency call 911. Reports sent here are read during office hours.",
+    "submitLabel": "Send the report",
+    "heading": "Report an issue",
+    "steps": [
+      "The problem",
+      "The place",
+      "About you"
+    ]
+  },
+  "pages": [
+    {
+      "slug": "",
+      "title": "Home",
+      "layouts": [
+        {
+          "id": "civic",
+          "name": "Civic",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Official city website",
+                "heading": "Welcome to city hall",
+                "text": "Services, meetings and news for people who live and work here.",
+                "primary": {
+                  "label": "All services",
+                  "url": "/services/"
+                },
+                "actions": [
+                  {
+                    "label": "Report an issue",
+                    "icon": "wrench",
+                    "url": "/quote/"
+                  },
+                  {
+                    "label": "Meetings",
+                    "icon": "calendar",
+                    "url": "/events/"
+                  },
+                  {
+                    "label": "Documents",
+                    "icon": "doc",
+                    "url": "/documents/"
+                  },
+                  {
+                    "label": "Jobs",
+                    "icon": "users",
+                    "url": "/careers/"
+                  }
+                ]
+              },
+              "media": {
+                "image": "municipal-hall"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Services",
+                "heading": "What can we help you with?",
+                "intro": "The most asked-for city services in one place.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All city services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "posts-list",
+              "props": {
+                "eyebrow": "News",
+                "heading": "News from the city",
+                "background": "surface",
+                "count": 3,
+                "link": {
+                  "label": "All news",
+                  "url": "/news/"
+                }
+              }
+            },
+            {
+              "component": "events-list",
+              "variant": "list",
+              "props": {
+                "eyebrow": "Calendar",
+                "heading": "Meetings and events",
+                "count": 4,
+                "link": {
+                  "label": "Full calendar",
+                  "url": "/events/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "variant": "panels",
+              "props": {
+                "eyebrow": "I am a…",
+                "heading": "Find your way around",
+                "background": "surface",
+                "items": [
+                  {
+                    "title": "Residents",
+                    "text": "Trash days, bills, parks and schools.",
+                    "link": {
+                      "label": "Services for you",
+                      "url": "/services/"
+                    }
+                  },
+                  {
+                    "title": "Businesses",
+                    "text": "Permits, bids and zoning.",
+                    "link": {
+                      "label": "Permits",
+                      "url": "/services/"
+                    }
+                  },
+                  {
+                    "title": "Visitors",
+                    "text": "Parking, events and things to see.",
+                    "link": {
+                      "label": "Events",
+                      "url": "/events/"
+                    }
+                  }
+                ]
+              },
+              "media": {
+                "items": [
+                  "municipal-park",
+                  "municipal-street",
+                  "municipal-bridge"
+                ]
+              }
+            },
+            {
+              "component": "listing",
+              "variant": "rows",
+              "props": {
+                "eyebrow": "Documents",
+                "heading": "Agendas, budgets and forms",
+                "contentType": "document",
+                "perPage": 4,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "All documents",
+                  "url": "/documents/"
+                }
+              }
+            },
+            {
+              "component": "stats",
+              "props": {
+                "heading": "The city in numbers",
+                "background": "dark",
+                "items": [
+                  {
+                    "value": "18,400",
+                    "label": "residents"
+                  },
+                  {
+                    "value": "22",
+                    "label": "parks"
+                  },
+                  {
+                    "value": "146 mi",
+                    "label": "of streets"
+                  },
+                  {
+                    "value": "1887",
+                    "label": "city since"
+                  }
+                ],
+                "sample": true,
+                "text": "Replace these sample figures with ones you can back up."
+              }
+            },
+            {
+              "component": "service-areas",
+              "props": {
+                "eyebrow": "Neighborhoods",
+                "heading": "Find your district",
+                "intro": "Trash days, council members and projects by district.",
+                "count": 12,
+                "link": {
+                  "label": "All districts",
+                  "url": "/service-areas/"
+                }
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "See something broken?",
+                "heading": "Tell us and we will send someone",
+                "text": "For danger to life call 911. For everything else, use the form or the phone.",
+                "primary": {
+                  "label": "Report an issue",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "commons",
+          "name": "Commons",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "City services",
+                "heading": "How can the city help today?",
+                "text": "Start with one of the usual tasks, or search the whole site.",
+                "primary": {
+                  "label": "All services",
+                  "url": "/services/"
+                },
+                "actions": [
+                  {
+                    "label": "Report a problem",
+                    "icon": "wrench",
+                    "url": "/quote/",
+                    "text": "Streets, lights, trees"
+                  },
+                  {
+                    "label": "Get a permit",
+                    "icon": "doc",
+                    "url": "/services/",
+                    "text": "Building and business"
+                  },
+                  {
+                    "label": "What is on",
+                    "icon": "calendar",
+                    "url": "/events/",
+                    "text": "Meetings and events"
+                  }
+                ]
+              },
+              "media": {
+                "image": "municipal-park"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Services",
+                "heading": "What can we help you with?",
+                "intro": "The most asked-for city services in one place.",
+                "background": "surface",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All city services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "events-list",
+              "variant": "cards",
+              "props": {
+                "eyebrow": "Calendar",
+                "heading": "Meetings and events",
+                "count": 3,
+                "link": {
+                  "label": "Full calendar",
+                  "url": "/events/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "variant": "split-list",
+              "props": {
+                "eyebrow": "How do I…",
+                "heading": "Four things people come here for",
+                "items": [
+                  {
+                    "title": "Pay a bill",
+                    "text": "Say where and how bills can be paid today."
+                  },
+                  {
+                    "title": "Ask for a permit",
+                    "text": "Forms, fees and the usual waiting time."
+                  },
+                  {
+                    "title": "Report a problem",
+                    "text": "A pothole, a dark street light, a fallen tree."
+                  },
+                  {
+                    "title": "Speak at a meeting",
+                    "text": "How to sign up and how much time you have."
+                  }
+                ]
+              },
+              "media": {
+                "image": "municipal-street"
+              }
+            },
+            {
+              "component": "posts-list",
+              "props": {
+                "eyebrow": "News",
+                "heading": "News from the city",
+                "background": "surface",
+                "count": 3,
+                "link": {
+                  "label": "All news",
+                  "url": "/news/"
+                }
+              }
+            },
+            {
+              "component": "listing",
+              "variant": "rows",
+              "props": {
+                "eyebrow": "Documents",
+                "heading": "Agendas, budgets and forms",
+                "contentType": "document",
+                "perPage": 4,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "All documents",
+                  "url": "/documents/"
+                }
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "eyebrow": "City projects",
+                "heading": "What we are building and fixing",
+                "background": "surface",
+                "count": 3,
+                "link": {
+                  "label": "All projects",
+                  "url": "/projects/"
+                }
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "Asked at the front desk",
+                "count": 5
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "See something broken?",
+                "heading": "Tell us and we will send someone",
+                "text": "For danger to life call 911. For everything else, use the form or the phone.",
+                "primary": {
+                  "label": "Report an issue",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "riverside",
+          "name": "Riverside",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "A town on the river",
+                "heading": "Live here, work here, stay for the evening",
+                "text": "A small city with a big park, a good library and an open door.",
+                "primary": {
+                  "label": "Services for residents",
+                  "url": "/services/"
+                },
+                "secondary": {
+                  "label": "Visit us",
+                  "url": "/contact/"
+                },
+                "stats": [
+                  {
+                    "value": "18,400",
+                    "label": "residents"
+                  },
+                  {
+                    "value": "22",
+                    "label": "parks"
+                  },
+                  {
+                    "value": "146 mi",
+                    "label": "of streets"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "municipal-bridge"
+              }
+            },
+            {
+              "component": "features",
+              "props": {
+                "eyebrow": "I am a…",
+                "heading": "Find your way around",
+                "items": [
+                  {
+                    "title": "Residents",
+                    "text": "Trash days, bills, parks and schools.",
+                    "link": {
+                      "label": "Services for you",
+                      "url": "/services/"
+                    }
+                  },
+                  {
+                    "title": "Businesses",
+                    "text": "Permits, bids and zoning.",
+                    "link": {
+                      "label": "Permits",
+                      "url": "/services/"
+                    }
+                  },
+                  {
+                    "title": "Visitors",
+                    "text": "Parking, events and things to see.",
+                    "link": {
+                      "label": "Events",
+                      "url": "/events/"
+                    }
+                  }
+                ]
+              },
+              "media": {
+                "items": [
+                  "municipal-park",
+                  "municipal-street",
+                  "municipal-bridge"
+                ]
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Services",
+                "heading": "What can we help you with?",
+                "intro": "The most asked-for city services in one place.",
+                "background": "surface",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All city services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "Our city",
+                "heading": "A river town that looks after itself",
+                "text": "Introduce the city: where it is, how it is governed and what it is proud of.\n\nLink to the council, the budget and the plan for the next years.",
+                "points": [
+                  "Council meetings open to all",
+                  "Budget online",
+                  "English and Spanish"
+                ],
+                "link": {
+                  "label": "About the city",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "municipal-library"
+              }
+            },
+            {
+              "component": "events-list",
+              "variant": "cards",
+              "props": {
+                "eyebrow": "Calendar",
+                "heading": "Meetings and events",
+                "background": "surface",
+                "count": 3,
+                "link": {
+                  "label": "Full calendar",
+                  "url": "/events/"
+                }
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "eyebrow": "City projects",
+                "heading": "What we are building and fixing",
+                "count": 4,
+                "link": {
+                  "label": "All projects",
+                  "url": "/projects/"
+                }
+              }
+            },
+            {
+              "component": "posts-list",
+              "props": {
+                "eyebrow": "News",
+                "heading": "News from the city",
+                "count": 3,
+                "link": {
+                  "label": "All news",
+                  "url": "/news/"
+                }
+              }
+            },
+            {
+              "component": "service-areas",
+              "props": {
+                "eyebrow": "Neighborhoods",
+                "heading": "Find your district",
+                "intro": "Trash days, council members and projects by district.",
+                "background": "surface",
+                "count": 12,
+                "link": {
+                  "label": "All districts",
+                  "url": "/service-areas/"
+                }
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "See something broken?",
+                "heading": "Tell us and we will send someone",
+                "text": "For danger to life call 911. For everything else, use the form or the phone.",
+                "primary": {
+                  "label": "Report an issue",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              },
+              "media": {
+                "image": "municipal-bridge"
+              }
+            }
+          ]
+        },
+        {
+          "id": "mainstreet",
+          "name": "Main Street",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Downtown and beyond",
+                "heading": "A city that answers its mail",
+                "text": "News, projects and services, written so that everyone can follow.",
+                "primary": {
+                  "label": "Find a service",
+                  "url": "/services/"
+                },
+                "secondary": {
+                  "label": "Meetings",
+                  "url": "/events/"
+                },
+                "actions": [
+                  {
+                    "label": "Trash and water",
+                    "icon": "drop",
+                    "url": "/services/"
+                  },
+                  {
+                    "label": "Parks",
+                    "icon": "tree",
+                    "url": "/services/"
+                  },
+                  {
+                    "label": "Permits",
+                    "icon": "doc",
+                    "url": "/services/"
+                  }
+                ],
+                "stats": [
+                  {
+                    "value": "18,400",
+                    "label": "residents"
+                  },
+                  {
+                    "value": "22",
+                    "label": "parks"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "municipal-street",
+                "images": [
+                  "municipal-library"
+                ]
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Services",
+                "heading": "What can we help you with?",
+                "intro": "The most asked-for city services in one place.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All city services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "eyebrow": "City projects",
+                "heading": "What we are building and fixing",
+                "background": "surface",
+                "count": 3,
+                "link": {
+                  "label": "All projects",
+                  "url": "/projects/"
+                }
+              }
+            },
+            {
+              "component": "events-list",
+              "variant": "list",
+              "props": {
+                "eyebrow": "Calendar",
+                "heading": "Meetings and events",
+                "count": 4,
+                "link": {
+                  "label": "Full calendar",
+                  "url": "/events/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "eyebrow": "Good to know",
+                "heading": "City hall without the runaround",
+                "background": "dark",
+                "items": [
+                  {
+                    "icon": "globe",
+                    "title": "In your language",
+                    "text": "Pages in English and Spanish, help for others by phone."
+                  },
+                  {
+                    "icon": "clock",
+                    "title": "Office hours",
+                    "text": "List the real hours of each counter here."
+                  },
+                  {
+                    "icon": "users",
+                    "title": "Meetings are open",
+                    "text": "Come and speak, or read the minutes later."
+                  },
+                  {
+                    "icon": "doc",
+                    "title": "Records on request",
+                    "text": "Say how to ask and how long it takes."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "posts-list",
+              "props": {
+                "eyebrow": "News",
+                "heading": "News from the city",
+                "count": 4,
+                "link": {
+                  "label": "All news",
+                  "url": "/news/"
+                }
+              }
+            },
+            {
+              "component": "listing",
+              "variant": "rows",
+              "props": {
+                "eyebrow": "Documents",
+                "heading": "Agendas, budgets and forms",
+                "background": "surface",
+                "contentType": "document",
+                "perPage": 4,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "All documents",
+                  "url": "/documents/"
+                }
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "Asked at the front desk",
+                "count": 5
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "See something broken?",
+                "heading": "Tell us and we will send someone",
+                "text": "For danger to life call 911. For everything else, use the form or the phone.",
+                "primary": {
+                  "label": "Report an issue",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "What can we help you with?",
+        "description": "The most asked-for city services in one place."
+      }
+    },
+    {
+      "slug": "services",
+      "title": "Services",
+      "layouts": [
+        {
+          "id": "grid",
+          "name": "Services and process",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "What can we help you with?",
+                "intro": "The most asked-for city services in one place.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "count": 24,
+                "showLink": true
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "heading": "What happens with your report",
+                "items": [
+                  {
+                    "title": "Tell us where",
+                    "text": "An address or the nearest corner."
+                  },
+                  {
+                    "title": "It goes to the right desk",
+                    "text": "Streets, water, parks or code enforcement."
+                  },
+                  {
+                    "title": "Someone checks",
+                    "text": "Write your usual response time here."
+                  },
+                  {
+                    "title": "You hear back",
+                    "text": "If you left a phone number or an email."
+                  }
+                ],
+                "background": "surface"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Tell us and we will send someone",
+                "primary": {
+                  "label": "Report an issue",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "What can we help you with?",
+        "description": "The most asked-for city services in one place."
+      }
+    },
+    {
+      "slug": "projects",
+      "title": "City projects",
+      "layouts": [
+        {
+          "id": "portfolio",
+          "name": "Portfolio",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "What we are building and fixing",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "count": 24
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Tell us and we will send someone",
+                "primary": {
+                  "label": "Report an issue",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "What we are building and fixing",
+        "description": "Finished and current work with pictures and details."
+      }
+    },
+    {
+      "slug": "events",
+      "title": "Meetings & events",
+      "layouts": [
+        {
+          "id": "list",
+          "name": "Events by date",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Meetings and events",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "events-list",
+              "variant": "list",
+              "props": {
+                "count": 24
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Tell us and we will send someone",
+                "primary": {
+                  "label": "Report an issue",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Meetings and events",
+        "description": "Dates, times and places."
+      }
+    },
+    {
+      "slug": "documents",
+      "title": "Documents",
+      "layouts": [
+        {
+          "id": "list",
+          "name": "Documents with search",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Agendas, budgets and forms",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "listing",
+              "variant": "rows",
+              "props": {
+                "contentType": "document",
+                "perPage": 24,
+                "showSearch": true,
+                "showFilter": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Agendas, budgets and forms",
+        "description": "Files to read and download."
+      }
+    },
+    {
+      "slug": "about",
+      "title": "About",
+      "layouts": [
+        {
+          "id": "story",
+          "name": "Story and team",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "A river town that looks after itself",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "content-section",
+              "variant": "image-right",
+              "props": {
+                "heading": "Our story",
+                "text": "Introduce the city: where it is, how it is governed and what it is proud of.\n\nLink to the council, the budget and the plan for the next years.",
+                "points": [
+                  "Council meetings open to all",
+                  "Budget online",
+                  "English and Spanish"
+                ]
+              },
+              "media": {
+                "image": "municipal-street"
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "heading": "City hall without the runaround",
+                "items": [
+                  {
+                    "icon": "globe",
+                    "title": "In your language",
+                    "text": "Pages in English and Spanish, help for others by phone."
+                  },
+                  {
+                    "icon": "clock",
+                    "title": "Office hours",
+                    "text": "List the real hours of each counter here."
+                  },
+                  {
+                    "icon": "users",
+                    "title": "Meetings are open",
+                    "text": "Come and speak, or read the minutes later."
+                  },
+                  {
+                    "icon": "doc",
+                    "title": "Records on request",
+                    "text": "Say how to ask and how long it takes."
+                  }
+                ],
+                "background": "surface"
+              }
+            },
+            {
+              "component": "team",
+              "props": {
+                "heading": "Who represents you",
+                "background": "default"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Tell us and we will send someone",
+                "primary": {
+                  "label": "Report an issue",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "A river town that looks after itself",
+        "description": "Who we are and how we work."
+      }
+    },
+    {
+      "slug": "service-areas",
+      "title": "Districts",
+      "layouts": [
+        {
+          "id": "list",
+          "name": "List and map",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Find your district",
+                "intro": "Trash days, council members and projects by district.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "service-areas",
+              "variant": "columns",
+              "props": {
+                "count": 60
+              }
+            },
+            {
+              "component": "map",
+              "variant": "card"
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Districts",
+        "description": "Trash days, council members and projects by district."
+      }
+    },
+    {
+      "slug": "faq",
+      "title": "FAQ",
+      "layouts": [
+        {
+          "id": "accordion",
+          "name": "Accordion",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Asked at the front desk",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "faq",
+              "variant": "accordion",
+              "props": {
+                "count": 30
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Still have a question?",
+                "primary": {
+                  "label": "Contact us",
+                  "url": "/contact/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Questions and answers",
+        "description": "Answers to common questions."
+      }
+    },
+    {
+      "slug": "news",
+      "title": "News",
+      "layouts": [
+        {
+          "id": "cards",
+          "name": "Cards",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "News from the city",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "posts-list",
+              "variant": "cards",
+              "props": {
+                "count": 12
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "News and tips",
+        "description": "Articles and company news."
+      }
+    },
+    {
+      "slug": "careers",
+      "title": "City jobs",
+      "layouts": [
+        {
+          "id": "jobs",
+          "name": "Open jobs",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Work for the city you live in",
+                "intro": "Open positions with real hours and pay.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "listing",
+              "variant": "rows",
+              "props": {
+                "contentType": "job",
+                "perPage": 20,
+                "showSearch": false,
+                "showFilter": false
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Nothing that fits today?",
+                "primary": {
+                  "label": "Write to us",
+                  "url": "/contact/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Work for the city you live in",
+        "description": "Open positions with real hours and pay."
+      }
+    },
+    {
+      "slug": "contact",
+      "title": "Contact",
+      "layouts": [
+        {
+          "id": "split",
+          "name": "Form and details",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "split-with-info"
+            },
+            {
+              "component": "map",
+              "variant": "card"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "name": "Form, details and map",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "stacked"
+            },
+            {
+              "component": "business-info",
+              "variant": "card"
+            },
+            {
+              "component": "map",
+              "variant": "embed"
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Contact",
+        "description": "Phone, email, address and a contact form."
+      }
+    },
+    {
+      "slug": "quote",
+      "title": "Report an issue",
+      "layouts": [
+        {
+          "id": "form",
+          "name": "Form",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Tell us what needs fixing",
+                "intro": "For danger to life call 911. For everything else, use the form or the phone.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "quote-form"
+            },
+            {
+              "component": "faq",
+              "variant": "accordion",
+              "props": {
+                "heading": "Asked at the front desk",
+                "count": 5,
+                "background": "surface"
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Report an issue",
+        "description": "For danger to life call 911. For everything else, use the form or the phone."
+      }
+    }
+  ],
+  "conversionGoals": [
+    {
+      "id": "quote",
+      "label": "Report an issue",
+      "primary": true,
+      "component": "quote-form"
+    },
+    {
+      "id": "call",
+      "label": "Phone call",
+      "component": "cta"
+    },
+    {
+      "id": "contact",
+      "label": "Contact form",
+      "component": "contact-form"
+    },
+    {
+      "id": "application",
+      "label": "Job application",
+      "component": "listing"
+    }
+  ],
+  "seo": {
+    "titlePattern": "{title} | {site}",
+    "keywords": [
+      "city of {city}",
+      "{city} permits",
+      "{city} trash collection",
+      "{city} council meeting"
+    ],
+    "localLandingPages": false,
+    "urlStructure": {
+      "service": "/services/{slug}/",
+      "project": "/projects/{slug}/",
+      "service_area": "/service-areas/{slug}/"
+    }
+  },
+  "structuredData": {
+    "organization": "GovernmentOrganization",
+    "contentTypes": {
+      "service": "Service",
+      "faq": "FAQPage",
+      "project": "CreativeWork",
+      "event": "Event",
+      "job": "JobPosting"
+    }
+  },
+  "integrations": [
+    {
+      "id": "search-console",
+      "name": "Google Search Console",
+      "purpose": "Site verification meta tag",
+      "status": "available"
+    },
+    {
+      "id": "webhooks",
+      "name": "Signed webhooks (Zapier, Make, own systems)",
+      "purpose": "Send every new lead to another tool",
+      "status": "available"
+    },
+    {
+      "id": "analytics",
+      "name": "Google Analytics 4, Tag Manager, Plausible",
+      "purpose": "Visits and conversions, after consent",
+      "status": "available"
+    },
+    {
+      "id": "google-business-profile",
+      "name": "Google Business Profile",
+      "purpose": "Reviews and map listing",
+      "status": "planned"
+    },
+    {
+      "id": "granicus",
+      "name": "Granicus, CivicPlus, Legistar",
+      "purpose": "Meetings and agendas from the city system",
+      "status": "planned"
+    },
+    {
+      "id": "seeclickfix",
+      "name": "SeeClickFix, 311",
+      "purpose": "Send reports to the work order system",
+      "status": "planned"
+    }
+  ],
+  "demo": "demo/municipal.json"
+}

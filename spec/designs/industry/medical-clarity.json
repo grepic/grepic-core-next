@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "medical-clarity",
+  "version": "1.0.0",
+  "name": "Clarity",
+  "description": "Calm and legible: white, deep teal and large type, with the team and the next step always in sight.",
+  "scope": "industry",
+  "industry": "medical",
+  "homeLayout": "clarity",
+  "picture": "medical-reception",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#ffffff",
+        "surface": "#eff6f6",
+        "text": "#11302f",
+        "muted": "#4b6463",
+        "primary": "#0c6b68",
+        "onPrimary": "#ffffff",
+        "accent": "#0c6b68",
+        "onAccent": "#ffffff",
+        "border": "#d2dcdc",
+        "deep": "#0f3f3e",
+        "onDeep": "#ffffff",
+        "accentLight": "#7cafad"
+      },
+      "dark": {
+        "background": "#071c1c",
+        "surface": "#182c2c",
+        "text": "#f3f4f6",
+        "muted": "#a7afb0",
+        "primary": "#5f9d9b",
+        "onPrimary": "#111111",
+        "accent": "#0c6b68",
+        "onAccent": "#ffffff",
+        "border": "#384a4a",
+        "deep": "#041111",
+        "onDeep": "#ffffff",
+        "card": "#182c2c",
+        "accentLight": "#3d8986"
+      }
+    },
+    "font": {
+      "heading": "source-serif-4",
+      "body": "public-sans",
+      "baseSize": 18,
+      "scale": 1.28,
+      "headingWeight": 500,
+      "bodyWeight": 400,
+      "lineHeight": 1.7,
+      "headingCase": "none",
+      "letterSpacing": -0.02,
+      "display": 1.12
+    },
+    "space": {
+      "unit": 4,
+      "section": "airy",
+      "container": 1200,
+      "gutter": 30
+    },
+    "radius": {
+      "small": 6,
+      "medium": 10,
+      "large": 14,
+      "button": "rounded"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "flat",
+    "headerSurface": "light",
+    "footerSurface": "light",
+    "heroOverlay": "none",
+    "imageShape": "rounded",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "left",
+    "eyebrow": "plain",
+    "texture": "none",
+    "buttonStyle": "solid"
+  },
+  "components": {
+    "site-header": "classic",
+    "hero": "split",
+    "service-grid": "icon-list",
+    "project-portfolio": "grid",
+    "stats": "cards",
+    "testimonials": "feature",
+    "cta": "card",
+    "content-section": "image-right",
+    "features": "split-list",
+    "timeline": "vertical",
+    "faq": "accordion",
+    "listing": "rows",
+    "posts-list": "cards",
+    "team": "portraits",
+    "service-areas": "columns",
+    "quote-form": "single",
+    "contact-form": "split-with-info",
+    "certifications": "list",
+    "site-footer": "columns",
+    "entry-header": "plain"
+  }
+}

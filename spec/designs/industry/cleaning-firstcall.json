@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "cleaning-firstcall",
+  "version": "1.0.0",
+  "name": "First Call",
+  "description": "For water, fire and storm damage: red on navy, a huge phone number and a call-back form at the top.",
+  "scope": "industry",
+  "industry": "cleaning",
+  "homeLayout": "firstcall",
+  "picture": "cleaning-water",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#ffffff",
+        "surface": "#f3f5f8",
+        "text": "#0e1a2e",
+        "muted": "#4b586e",
+        "primary": "#c4161c",
+        "onPrimary": "#ffffff",
+        "accent": "#ffcf3f",
+        "onAccent": "#111111",
+        "border": "#d5d9de",
+        "deep": "#0f1f3a",
+        "onDeep": "#ffffff",
+        "accentLight": "#ffcf3f"
+      },
+      "dark": {
+        "background": "#070e1a",
+        "surface": "#181f2a",
+        "text": "#f3f4f6",
+        "muted": "#a7aab0",
+        "primary": "#d86569",
+        "onPrimary": "#111111",
+        "accent": "#ffcf3f",
+        "onAccent": "#111111",
+        "border": "#383e48",
+        "deep": "#040810",
+        "onDeep": "#ffffff",
+        "card": "#181f2a",
+        "accentLight": "#ffcf3f"
+      }
+    },
+    "font": {
+      "heading": "barlow-condensed",
+      "body": "inter",
+      "baseSize": 17,
+      "scale": 1.34,
+      "headingWeight": 700,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "uppercase",
+      "letterSpacing": 0,
+      "display": 1.4
+    },
+    "space": {
+      "unit": 4,
+      "section": "regular",
+      "container": 1300,
+      "gutter": 18
+    },
+    "radius": {
+      "small": 2,
+      "medium": 4,
+      "large": 6,
+      "button": "square"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "strong"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "elevated",
+    "headerSurface": "dark",
+    "footerSurface": "dark",
+    "heroOverlay": "brand",
+    "imageShape": "square",
+    "sectionDivider": "angle",
+    "accentBar": true,
+    "colorScheme": "light",
+    "sectionHead": "left",
+    "eyebrow": "square",
+    "texture": "none",
+    "buttonStyle": "notched"
+  },
+  "components": {
+    "site-header": "stacked-call",
+    "hero": "form",
+    "service-grid": "raised",
+    "project-portfolio": "grid",
+    "stats": "band",
+    "testimonials": "cards",
+    "cta": "band",
+    "content-section": "image-left",
+    "features": "panels",
+    "timeline": "steps",
+    "faq": "two-column",
+    "listing": "table",
+    "posts-list": "cards",
+    "team": "compact",
+    "service-areas": "panel",
+    "quote-form": "compact",
+    "contact-form": "split-with-info",
+    "certifications": "logos",
+    "site-footer": "big-cta",
+    "entry-header": "band"
+  }
+}

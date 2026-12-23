@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "education-quad",
+  "version": "1.0.0",
+  "name": "Quad",
+  "description": "The old campus: maroon and gold on white, ivy-league serif and a panel over the clock tower.",
+  "scope": "industry",
+  "industry": "education",
+  "homeLayout": "quad",
+  "picture": "education-campus",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#ffffff",
+        "surface": "#f7f3ee",
+        "text": "#251315",
+        "muted": "#635153",
+        "primary": "#7b1c2c",
+        "onPrimary": "#ffffff",
+        "accent": "#d8a93a",
+        "onAccent": "#111111",
+        "border": "#dcd6d2",
+        "deep": "#3a0f18",
+        "onDeep": "#ffffff",
+        "accentLight": "#d8a93a"
+      },
+      "dark": {
+        "background": "#1a070b",
+        "surface": "#2a181c",
+        "text": "#f3f4f6",
+        "muted": "#aea8ab",
+        "primary": "#b07780",
+        "onPrimary": "#111111",
+        "accent": "#d8a93a",
+        "onAccent": "#111111",
+        "border": "#48383c",
+        "deep": "#100407",
+        "onDeep": "#ffffff",
+        "card": "#2a181c",
+        "accentLight": "#d8a93a"
+      }
+    },
+    "font": {
+      "heading": "playfair-display",
+      "body": "source-sans-3",
+      "baseSize": 18,
+      "scale": 1.29,
+      "headingWeight": 700,
+      "bodyWeight": 400,
+      "lineHeight": 1.66,
+      "headingCase": "none",
+      "letterSpacing": -0.01,
+      "display": 1.08
+    },
+    "space": {
+      "unit": 4,
+      "section": "regular",
+      "container": 1260,
+      "gutter": 26
+    },
+    "radius": {
+      "small": 2,
+      "medium": 3,
+      "large": 4,
+      "button": "square"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "soft"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "elevated",
+    "headerSurface": "light",
+    "footerSurface": "brand",
+    "heroOverlay": "brand",
+    "imageShape": "square",
+    "sectionDivider": "none",
+    "accentBar": true,
+    "colorScheme": "light",
+    "sectionHead": "center",
+    "eyebrow": "plain",
+    "texture": "none",
+    "buttonStyle": "solid"
+  },
+  "components": {
+    "site-header": "topbar",
+    "hero": "panel",
+    "service-grid": "picture-tiles",
+    "project-portfolio": "grid",
+    "stats": "band",
+    "testimonials": "quote-large",
+    "cta": "photo",
+    "content-section": "image-left",
+    "features": "panels",
+    "timeline": "steps",
+    "faq": "accordion",
+    "listing": "rows",
+    "posts-list": "feature",
+    "team": "portraits",
+    "service-areas": "columns",
+    "quote-form": "single",
+    "contact-form": "split-with-info",
+    "certifications": "logos",
+    "site-footer": "big-cta",
+    "entry-header": "band"
+  }
+}

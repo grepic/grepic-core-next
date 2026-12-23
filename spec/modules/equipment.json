@@ -62,7 +62,8 @@
         {
           "key": "rate_day",
           "label": "Day rate",
-          "type": "number"
+          "type": "number",
+          "format": "money"
         },
         {
           "key": "rate_week",

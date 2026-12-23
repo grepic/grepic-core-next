@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "restaurant-trattoria",
+  "version": "1.0.0",
+  "name": "Trattoria",
+  "description": "A printed menu on cream paper: oxblood ink, an old serif and candlelight in the picture.",
+  "scope": "industry",
+  "industry": "restaurants",
+  "homeLayout": "trattoria",
+  "picture": "restaurant-table",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#fdf8ee",
+        "surface": "#f5ecdb",
+        "text": "#2a1a16",
+        "muted": "#6b574e",
+        "primary": "#8a1f22",
+        "onPrimary": "#ffffff",
+        "accent": "#c08a3e",
+        "onAccent": "#160c06",
+        "border": "#dbd1c1",
+        "deep": "#3a1518",
+        "onDeep": "#ffffff",
+        "accentLight": "#c08a3e"
+      },
+      "dark": {
+        "background": "#1a090b",
+        "surface": "#2a1a1c",
+        "text": "#f3f4f6",
+        "muted": "#aea9ab",
+        "primary": "#b9797a",
+        "onPrimary": "#111111",
+        "accent": "#c08a3e",
+        "onAccent": "#111111",
+        "border": "#483a3c",
+        "deep": "#100507",
+        "onDeep": "#ffffff",
+        "card": "#2a1a1c",
+        "accentLight": "#c08a3e"
+      }
+    },
+    "font": {
+      "heading": "playfair-display",
+      "body": "source-sans-3",
+      "baseSize": 18,
+      "scale": 1.32,
+      "headingWeight": 600,
+      "bodyWeight": 400,
+      "lineHeight": 1.7,
+      "headingCase": "none",
+      "letterSpacing": -0.01,
+      "display": 1.12
+    },
+    "space": {
+      "unit": 4,
+      "section": "airy",
+      "container": 1160,
+      "gutter": 34
+    },
+    "radius": {
+      "small": 0,
+      "medium": 0,
+      "large": 0,
+      "button": "square"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "flat",
+    "headerSurface": "light",
+    "footerSurface": "brand",
+    "heroOverlay": "none",
+    "imageShape": "square",
+    "sectionDivider": "line",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "center",
+    "eyebrow": "plain",
+    "texture": "none",
+    "buttonStyle": "underline"
+  },
+  "components": {
+    "site-header": "centered",
+    "hero": "centered",
+    "service-grid": "numbered",
+    "project-portfolio": "strip",
+    "stats": "split",
+    "testimonials": "quote-large",
+    "cta": "photo",
+    "content-section": "image-left",
+    "features": "pictures",
+    "timeline": "horizontal",
+    "faq": "two-column",
+    "listing": "rows",
+    "posts-list": "feature",
+    "team": "portraits",
+    "service-areas": "columns",
+    "quote-form": "single",
+    "contact-form": "split-with-info",
+    "certifications": "list",
+    "site-footer": "columns",
+    "entry-header": "plain"
+  }
+}

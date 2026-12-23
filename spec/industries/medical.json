@@ -1,0 +1,1366 @@
+{
+  "$schema": "../schemas/industry-profile.schema.json",
+  "id": "medical",
+  "version": "1.0.0",
+  "name": "Medical, Dental & Veterinary",
+  "status": "ready",
+  "description": "Family practices, dentists, animal clinics and medical centers. Calms people down, explains the visit, converts with calls and appointment requests. The form asks for no health details.",
+  "subIndustries": [
+    {
+      "id": "family-practice",
+      "name": "Family practice",
+      "schemaOrg": "MedicalClinic",
+      "services": [
+        "Checkups",
+        "Children",
+        "Same-day visits"
+      ]
+    },
+    {
+      "id": "dental",
+      "name": "Dental practice",
+      "schemaOrg": "Dentist",
+      "services": [
+        "Cleanings",
+        "Fillings",
+        "Crowns"
+      ]
+    },
+    {
+      "id": "veterinary",
+      "name": "Veterinary clinic",
+      "schemaOrg": "VeterinaryCare",
+      "services": [
+        "Vaccines",
+        "Surgery",
+        "Dental care for pets"
+      ]
+    },
+    {
+      "id": "therapy",
+      "name": "Physical therapy",
+      "schemaOrg": "MedicalClinic",
+      "services": [
+        "Back pain",
+        "Sports injuries",
+        "Recovery after surgery"
+      ]
+    }
+  ],
+  "modules": {
+    "recommended": [
+      "services",
+      "testimonials",
+      "team",
+      "certifications",
+      "faq",
+      "leads",
+      "quote-requests",
+      "seo",
+      "local-seo",
+      "redirects",
+      "media-optimization",
+      "security",
+      "search",
+      "accessibility-tools"
+    ],
+    "optional": [
+      "documents",
+      "careers",
+      "service-areas",
+      "multilingual",
+      "analytics",
+      "external-api",
+      "job-applications",
+      "projects"
+    ]
+  },
+  "fields": {
+    "service": [
+      {
+        "key": "visit_length",
+        "label": "Usual length of a visit",
+        "type": "text"
+      },
+      {
+        "key": "referral",
+        "label": "Referral needed",
+        "type": "checkbox"
+      }
+    ],
+    "team_member": [
+      {
+        "key": "languages",
+        "label": "Languages",
+        "type": "text"
+      },
+      {
+        "key": "accepting",
+        "label": "Taking new patients",
+        "type": "checkbox"
+      }
+    ]
+  },
+  "designs": [
+    "medical-clarity",
+    "medical-brightside",
+    "medical-companion",
+    "medical-summit"
+  ],
+  "navigation": [
+    {
+      "label": "Our care",
+      "page": "services"
+    },
+    {
+      "label": "About",
+      "page": "about",
+      "children": [
+        {
+          "label": "FAQ",
+          "page": "faq"
+        },
+        {
+          "label": "News",
+          "page": "news"
+        }
+      ]
+    },
+    {
+      "label": "Contact",
+      "page": "contact"
+    }
+  ],
+  "menus": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "description": "Main pages in one row, the rest under About.",
+      "items": [
+        {
+          "label": "Our care",
+          "page": "services"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "FAQ",
+              "page": "faq"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "mega",
+      "name": "Wide menu with services",
+      "description": "Services and other content open as a wide panel with live links to your content.",
+      "header": "mega",
+      "items": [
+        {
+          "label": "Our care",
+          "page": "services",
+          "source": "services"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "FAQ",
+              "page": "faq"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "short",
+      "name": "Short menu",
+      "description": "Four links for one-page and campaign sites.",
+      "items": [
+        {
+          "label": "Our care",
+          "page": "services"
+        },
+        {
+          "label": "FAQ",
+          "page": "faq"
+        },
+        {
+          "label": "About",
+          "page": "about"
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    }
+  ],
+  "chrome": {
+    "topText": "New patients welcome",
+    "ctaLabel": "Request an appointment",
+    "ctaPage": "quote",
+    "secondaryLabel": "Contact",
+    "secondaryPage": "contact",
+    "footerHeading": "We have time for you",
+    "footerText": "Everyday care, explained in words you can use."
+  },
+  "labels": {
+    "services": "Our care",
+    "moreServices": "Other care"
+  },
+  "quoteForm": {
+    "fields": [
+      "service",
+      "preferred_date"
+    ],
+    "labels": {
+      "service": "What kind of visit?",
+      "message": "Best time to call you"
+    },
+    "note": "Please do not send health details through this form. In an emergency call 911.",
+    "submitLabel": "Request an appointment",
+    "steps": [
+      "The visit",
+      "Day",
+      "About you"
+    ],
+    "heading": "Request an appointment"
+  },
+  "pages": [
+    {
+      "slug": "",
+      "title": "Home",
+      "layouts": [
+        {
+          "id": "clarity",
+          "name": "Clarity",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Family practice",
+                "heading": "Care that listens first",
+                "text": "A calm practice where appointments start on time and end when your questions are answered.",
+                "primary": {
+                  "label": "Request an appointment",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "Our care",
+                  "url": "/services/"
+                },
+                "highlights": [
+                  "Same-day visits",
+                  "Children and adults",
+                  "English and Spanish"
+                ]
+              },
+              "media": {
+                "image": "medical-reception"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Our care",
+                "heading": "How we can help",
+                "intro": "Everyday care, explained in words you can use.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All care",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "team",
+              "props": {
+                "eyebrow": "Our team",
+                "heading": "Who will see you",
+                "background": "surface",
+                "count": 4
+              }
+            },
+            {
+              "component": "features",
+              "variant": "split-list",
+              "props": {
+                "eyebrow": "What to expect",
+                "heading": "Your first visit, step by step",
+                "items": [
+                  {
+                    "title": "Arrive",
+                    "text": "Check in at the desk ten minutes early."
+                  },
+                  {
+                    "title": "Talk",
+                    "text": "Tell us what brings you in, in your own words."
+                  },
+                  {
+                    "title": "Exam",
+                    "text": "We explain each step before we do it."
+                  },
+                  {
+                    "title": "A plan",
+                    "text": "You leave with the next step written down."
+                  }
+                ]
+              },
+              "media": {
+                "image": "medical-exam"
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "eyebrow": "Your visit",
+                "heading": "Good care starts before the exam",
+                "background": "surface",
+                "items": [
+                  {
+                    "icon": "clock",
+                    "title": "Time to talk",
+                    "text": "Write how long a visit takes, so people can plan."
+                  },
+                  {
+                    "icon": "doc",
+                    "title": "Costs up front",
+                    "text": "List the insurance plans you accept and the price without one."
+                  },
+                  {
+                    "icon": "heart",
+                    "title": "Gentle with nerves",
+                    "text": "Tell us you are nervous. We go slower."
+                  },
+                  {
+                    "icon": "pin",
+                    "title": "Easy to reach",
+                    "text": "Parking, step-free entrance and bus lines nearby."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Patients",
+                "heading": "What patients say",
+                "count": 3
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "Before your visit",
+                "background": "surface",
+                "count": 5
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "New here?",
+                "heading": "We have time for you",
+                "text": "Send a day and a phone number. We call back to confirm.",
+                "primary": {
+                  "label": "Request an appointment",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "brightside",
+          "name": "Brightside",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Dental practice",
+                "heading": "A dentist you will not put off",
+                "text": "Gentle hands, clear prices and music of your choice.",
+                "primary": {
+                  "label": "Book a cleaning",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "Meet the team",
+                  "url": "/about/"
+                },
+                "actions": [
+                  {
+                    "label": "I am a new patient",
+                    "icon": "users",
+                    "url": "/faq/"
+                  },
+                  {
+                    "label": "It hurts",
+                    "icon": "bolt",
+                    "url": "/contact/"
+                  },
+                  {
+                    "label": "What does it cost?",
+                    "icon": "doc",
+                    "url": "/faq/"
+                  }
+                ],
+                "stats": [
+                  {
+                    "value": "8",
+                    "label": "people on the team"
+                  },
+                  {
+                    "value": "30 min",
+                    "label": "for a first visit"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "medical-dental",
+                "images": [
+                  "medical-waiting"
+                ]
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Our care",
+                "heading": "How we can help",
+                "intro": "Everyday care, explained in words you can use.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All care",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "props": {
+                "eyebrow": "Start here",
+                "heading": "Find what you need",
+                "background": "surface",
+                "items": [
+                  {
+                    "title": "New patients",
+                    "text": "What to bring and how the first visit goes.",
+                    "link": {
+                      "label": "First visit",
+                      "url": "/faq/"
+                    }
+                  },
+                  {
+                    "title": "Families",
+                    "text": "Care for children and parents in one place.",
+                    "link": {
+                      "label": "Our care",
+                      "url": "/services/"
+                    }
+                  },
+                  {
+                    "title": "Not sure who to see?",
+                    "text": "Call us and we will tell you.",
+                    "link": {
+                      "label": "Contact us",
+                      "url": "/contact/"
+                    }
+                  }
+                ]
+              },
+              "media": {
+                "items": [
+                  "medical-reception",
+                  "medical-waiting",
+                  "medical-exam"
+                ]
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "The practice",
+                "heading": "People you will get to know",
+                "text": "Introduce the practice: who works here, how long and what you care about.\n\nName training and licenses only with details patients can check.",
+                "points": [
+                  "The same faces each visit",
+                  "Plain language",
+                  "Help in Spanish and English"
+                ],
+                "link": {
+                  "label": "Meet the team",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "medical-waiting"
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Patients",
+                "heading": "What patients say",
+                "background": "surface",
+                "count": 3
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "eyebrow": "Appointments",
+                "heading": "How to get an appointment",
+                "items": [
+                  {
+                    "title": "Ask for a time",
+                    "text": "Send the day that suits you. Leave out health details."
+                  },
+                  {
+                    "title": "We call you",
+                    "text": "To confirm the time and answer questions."
+                  },
+                  {
+                    "title": "Your visit",
+                    "text": "Bring your ID, insurance card and a list of medicines."
+                  },
+                  {
+                    "title": "Follow-up",
+                    "text": "We tell you what happens next and when."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "Before your visit",
+                "background": "surface",
+                "count": 5
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "New here?",
+                "heading": "We have time for you",
+                "text": "Send a day and a phone number. We call back to confirm.",
+                "primary": {
+                  "label": "Request an appointment",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "companion",
+          "name": "Companion",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Animal clinic",
+                "heading": "For the ones who cannot tell us where it hurts",
+                "text": "Dogs, cats, rabbits and the people who worry about them.",
+                "highlights": [
+                  "Quiet room for cats",
+                  "Same-day visits"
+                ]
+              },
+              "media": {
+                "image": "medical-vet"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Our care",
+                "heading": "How we can help",
+                "intro": "Everyday care, explained in words you can use.",
+                "background": "surface",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All care",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "eyebrow": "Your visit",
+                "heading": "Good care starts before the exam",
+                "items": [
+                  {
+                    "icon": "clock",
+                    "title": "Time to talk",
+                    "text": "Write how long a visit takes, so people can plan."
+                  },
+                  {
+                    "icon": "doc",
+                    "title": "Costs up front",
+                    "text": "List the insurance plans you accept and the price without one."
+                  },
+                  {
+                    "icon": "heart",
+                    "title": "Gentle with nerves",
+                    "text": "Tell us you are nervous. We go slower."
+                  },
+                  {
+                    "icon": "pin",
+                    "title": "Easy to reach",
+                    "text": "Parking, step-free entrance and bus lines nearby."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "The practice",
+                "heading": "People you will get to know",
+                "text": "Introduce the practice: who works here, how long and what you care about.\n\nName training and licenses only with details patients can check.",
+                "background": "surface",
+                "points": [
+                  "The same faces each visit",
+                  "Plain language",
+                  "Help in Spanish and English"
+                ],
+                "link": {
+                  "label": "Meet the team",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "medical-vet"
+              }
+            },
+            {
+              "component": "team",
+              "props": {
+                "eyebrow": "Our team",
+                "heading": "Who will see you",
+                "count": 4
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Patients",
+                "heading": "What patients say",
+                "background": "surface",
+                "count": 3
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "eyebrow": "Appointments",
+                "heading": "How to get an appointment",
+                "items": [
+                  {
+                    "title": "Ask for a time",
+                    "text": "Send the day that suits you. Leave out health details."
+                  },
+                  {
+                    "title": "We call you",
+                    "text": "To confirm the time and answer questions."
+                  },
+                  {
+                    "title": "Your visit",
+                    "text": "Bring your ID, insurance card and a list of medicines."
+                  },
+                  {
+                    "title": "Follow-up",
+                    "text": "We tell you what happens next and when."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "posts-list",
+              "props": {
+                "eyebrow": "Health notes",
+                "heading": "Short reads from our team",
+                "background": "surface",
+                "count": 3,
+                "link": {
+                  "label": "All articles",
+                  "url": "/news/"
+                }
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "Before your visit",
+                "count": 5
+              }
+            }
+          ]
+        },
+        {
+          "id": "summit",
+          "name": "Summit",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Medical center",
+                "heading": "One building, every kind of care",
+                "text": "Family doctors, dentists and tests on the same campus.",
+                "primary": {
+                  "label": "Request an appointment",
+                  "url": "/quote/"
+                },
+                "actions": [
+                  {
+                    "label": "Find care",
+                    "icon": "stethoscope",
+                    "url": "/services/"
+                  },
+                  {
+                    "label": "Our team",
+                    "icon": "users",
+                    "url": "/about/"
+                  },
+                  {
+                    "label": "Visit us",
+                    "icon": "pin",
+                    "url": "/contact/"
+                  }
+                ]
+              },
+              "media": {
+                "image": "medical-clinic"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Our care",
+                "heading": "How we can help",
+                "intro": "Everyday care, explained in words you can use.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All care",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "stats",
+              "props": {
+                "heading": "The practice in numbers",
+                "background": "dark",
+                "items": [
+                  {
+                    "value": "8",
+                    "label": "people on the team"
+                  },
+                  {
+                    "value": "30 min",
+                    "label": "for a first visit"
+                  },
+                  {
+                    "value": "6",
+                    "label": "days a week"
+                  },
+                  {
+                    "value": "2009",
+                    "label": "caring here since"
+                  }
+                ],
+                "sample": true,
+                "text": "Replace these sample figures with ones you can back up."
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "The practice",
+                "heading": "People you will get to know",
+                "text": "Introduce the practice: who works here, how long and what you care about.\n\nName training and licenses only with details patients can check.",
+                "points": [
+                  "The same faces each visit",
+                  "Plain language",
+                  "Help in Spanish and English"
+                ],
+                "link": {
+                  "label": "Meet the team",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "medical-reception"
+              }
+            },
+            {
+              "component": "team",
+              "props": {
+                "eyebrow": "Our team",
+                "heading": "Who will see you",
+                "background": "surface",
+                "count": 4
+              }
+            },
+            {
+              "component": "features",
+              "variant": "panels",
+              "props": {
+                "eyebrow": "Start here",
+                "heading": "Find what you need",
+                "items": [
+                  {
+                    "title": "New patients",
+                    "text": "What to bring and how the first visit goes.",
+                    "link": {
+                      "label": "First visit",
+                      "url": "/faq/"
+                    }
+                  },
+                  {
+                    "title": "Families",
+                    "text": "Care for children and parents in one place.",
+                    "link": {
+                      "label": "Our care",
+                      "url": "/services/"
+                    }
+                  },
+                  {
+                    "title": "Not sure who to see?",
+                    "text": "Call us and we will tell you.",
+                    "link": {
+                      "label": "Contact us",
+                      "url": "/contact/"
+                    }
+                  }
+                ]
+              },
+              "media": {
+                "items": [
+                  "medical-reception",
+                  "medical-waiting",
+                  "medical-exam"
+                ]
+              }
+            },
+            {
+              "component": "testimonials",
+              "variant": "quote-large",
+              "props": {
+                "eyebrow": "Patients",
+                "heading": "What patients say",
+                "background": "surface",
+                "count": 1
+              }
+            },
+            {
+              "component": "posts-list",
+              "props": {
+                "eyebrow": "Health notes",
+                "heading": "Short reads from our team",
+                "count": 4,
+                "link": {
+                  "label": "All articles",
+                  "url": "/news/"
+                }
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "New here?",
+                "heading": "We have time for you",
+                "text": "Send a day and a phone number. We call back to confirm.",
+                "primary": {
+                  "label": "Request an appointment",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              },
+              "media": {
+                "image": "medical-clinic"
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "How we can help",
+        "description": "Everyday care, explained in words you can use."
+      }
+    },
+    {
+      "slug": "services",
+      "title": "Our care",
+      "layouts": [
+        {
+          "id": "grid",
+          "name": "Services and process",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "How we can help",
+                "intro": "Everyday care, explained in words you can use.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "count": 24,
+                "showLink": true
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "heading": "How to get an appointment",
+                "items": [
+                  {
+                    "title": "Ask for a time",
+                    "text": "Send the day that suits you. Leave out health details."
+                  },
+                  {
+                    "title": "We call you",
+                    "text": "To confirm the time and answer questions."
+                  },
+                  {
+                    "title": "Your visit",
+                    "text": "Bring your ID, insurance card and a list of medicines."
+                  },
+                  {
+                    "title": "Follow-up",
+                    "text": "We tell you what happens next and when."
+                  }
+                ],
+                "background": "surface"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "We have time for you",
+                "primary": {
+                  "label": "Request an appointment",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "How we can help",
+        "description": "Everyday care, explained in words you can use."
+      }
+    },
+    {
+      "slug": "about",
+      "title": "About",
+      "layouts": [
+        {
+          "id": "story",
+          "name": "Story and team",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "People you will get to know",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "content-section",
+              "variant": "image-right",
+              "props": {
+                "heading": "Our story",
+                "text": "Introduce the practice: who works here, how long and what you care about.\n\nName training and licenses only with details patients can check.",
+                "points": [
+                  "The same faces each visit",
+                  "Plain language",
+                  "Help in Spanish and English"
+                ]
+              },
+              "media": {
+                "image": "medical-dental"
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "heading": "Good care starts before the exam",
+                "items": [
+                  {
+                    "icon": "clock",
+                    "title": "Time to talk",
+                    "text": "Write how long a visit takes, so people can plan."
+                  },
+                  {
+                    "icon": "doc",
+                    "title": "Costs up front",
+                    "text": "List the insurance plans you accept and the price without one."
+                  },
+                  {
+                    "icon": "heart",
+                    "title": "Gentle with nerves",
+                    "text": "Tell us you are nervous. We go slower."
+                  },
+                  {
+                    "icon": "pin",
+                    "title": "Easy to reach",
+                    "text": "Parking, step-free entrance and bus lines nearby."
+                  }
+                ],
+                "background": "surface"
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "heading": "How to get an appointment",
+                "items": [
+                  {
+                    "title": "Ask for a time",
+                    "text": "Send the day that suits you. Leave out health details."
+                  },
+                  {
+                    "title": "We call you",
+                    "text": "To confirm the time and answer questions."
+                  },
+                  {
+                    "title": "Your visit",
+                    "text": "Bring your ID, insurance card and a list of medicines."
+                  },
+                  {
+                    "title": "Follow-up",
+                    "text": "We tell you what happens next and when."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "team",
+              "props": {
+                "heading": "Who will see you",
+                "background": "surface"
+              }
+            },
+            {
+              "component": "certifications",
+              "variant": "list",
+              "props": {
+                "heading": "Licenses and memberships"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "We have time for you",
+                "primary": {
+                  "label": "Request an appointment",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "People you will get to know",
+        "description": "Who we are and how we work."
+      }
+    },
+    {
+      "slug": "faq",
+      "title": "FAQ",
+      "layouts": [
+        {
+          "id": "accordion",
+          "name": "Accordion",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Before your visit",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "faq",
+              "variant": "accordion",
+              "props": {
+                "count": 30
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Still have a question?",
+                "primary": {
+                  "label": "Contact us",
+                  "url": "/contact/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Questions and answers",
+        "description": "Answers to common questions."
+      }
+    },
+    {
+      "slug": "news",
+      "title": "News",
+      "layouts": [
+        {
+          "id": "cards",
+          "name": "Cards",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Short reads from our team",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "posts-list",
+              "variant": "cards",
+              "props": {
+                "count": 12
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "News and tips",
+        "description": "Articles and company news."
+      }
+    },
+    {
+      "slug": "contact",
+      "title": "Contact",
+      "layouts": [
+        {
+          "id": "split",
+          "name": "Form and details",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "split-with-info"
+            },
+            {
+              "component": "map",
+              "variant": "card"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "name": "Form, details and map",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "stacked"
+            },
+            {
+              "component": "business-info",
+              "variant": "card"
+            },
+            {
+              "component": "map",
+              "variant": "embed"
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Contact",
+        "description": "Phone, email, address and a contact form."
+      }
+    },
+    {
+      "slug": "quote",
+      "title": "Request an appointment",
+      "layouts": [
+        {
+          "id": "form",
+          "name": "Form",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Ask for a time that suits you",
+                "intro": "Send a day and a phone number. We call back to confirm.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "quote-form"
+            },
+            {
+              "component": "faq",
+              "variant": "accordion",
+              "props": {
+                "heading": "Before your visit",
+                "count": 5,
+                "background": "surface"
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Request an appointment",
+        "description": "Send a day and a phone number. We call back to confirm."
+      }
+    }
+  ],
+  "conversionGoals": [
+    {
+      "id": "quote",
+      "label": "Request an appointment",
+      "primary": true,
+      "component": "quote-form"
+    },
+    {
+      "id": "call",
+      "label": "Phone call",
+      "component": "cta"
+    },
+    {
+      "id": "contact",
+      "label": "Contact form",
+      "component": "contact-form"
+    }
+  ],
+  "seo": {
+    "titlePattern": "{title} | {site} – {city}",
+    "keywords": [
+      "family doctor {city}",
+      "dentist {city}",
+      "veterinarian {city}",
+      "clinic near me"
+    ],
+    "localLandingPages": false,
+    "urlStructure": {
+      "service": "/services/{slug}/"
+    }
+  },
+  "structuredData": {
+    "organization": "MedicalClinic",
+    "contentTypes": {
+      "service": "Service",
+      "faq": "FAQPage",
+      "testimonial": "Review"
+    }
+  },
+  "integrations": [
+    {
+      "id": "search-console",
+      "name": "Google Search Console",
+      "purpose": "Site verification meta tag",
+      "status": "available"
+    },
+    {
+      "id": "webhooks",
+      "name": "Signed webhooks (Zapier, Make, own systems)",
+      "purpose": "Send every new lead to another tool",
+      "status": "available"
+    },
+    {
+      "id": "analytics",
+      "name": "Google Analytics 4, Tag Manager, Plausible",
+      "purpose": "Visits and conversions, after consent",
+      "status": "available"
+    },
+    {
+      "id": "google-business-profile",
+      "name": "Google Business Profile",
+      "purpose": "Reviews and map listing",
+      "status": "planned"
+    },
+    {
+      "id": "patient-portal",
+      "name": "Patient portal (Epic MyChart, athenahealth)",
+      "purpose": "Link to the portal; health data stays there",
+      "status": "planned"
+    },
+    {
+      "id": "nexhealth",
+      "name": "NexHealth, Zocdoc",
+      "purpose": "Online booking through a compliant provider",
+      "status": "planned"
+    }
+  ],
+  "demo": "demo/medical.json"
+}

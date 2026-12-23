@@ -1,0 +1,1472 @@
+{
+  "$schema": "../schemas/industry-profile.schema.json",
+  "id": "restaurants",
+  "version": "1.0.0",
+  "name": "Restaurants & Hospitality",
+  "status": "ready",
+  "description": "Restaurants, cafés, bars, small hotels and event venues. Makes people hungry, shows the menu with prices and allergens, converts with table requests and private events.",
+  "subIndustries": [
+    {
+      "id": "restaurant",
+      "name": "Restaurant",
+      "schemaOrg": "Restaurant",
+      "services": [
+        "Lunch",
+        "Dinner",
+        "Private dining"
+      ]
+    },
+    {
+      "id": "cafe",
+      "name": "Café and bakery",
+      "schemaOrg": "CafeOrCoffeeShop",
+      "services": [
+        "Coffee",
+        "Breakfast",
+        "Cakes"
+      ]
+    },
+    {
+      "id": "bar",
+      "name": "Bar",
+      "schemaOrg": "BarOrPub",
+      "services": [
+        "Cocktails",
+        "Wine",
+        "Live music"
+      ]
+    },
+    {
+      "id": "hotel",
+      "name": "Hotel or inn",
+      "schemaOrg": "Hotel",
+      "services": [
+        "Rooms",
+        "Breakfast",
+        "Weddings"
+      ]
+    },
+    {
+      "id": "caterer",
+      "name": "Catering",
+      "schemaOrg": "FoodEstablishment",
+      "services": [
+        "Weddings",
+        "Offices",
+        "Private parties"
+      ]
+    }
+  ],
+  "modules": {
+    "recommended": [
+      "services",
+      "restaurant-menus",
+      "events",
+      "testimonials",
+      "team",
+      "faq",
+      "leads",
+      "quote-requests",
+      "seo",
+      "local-seo",
+      "redirects",
+      "media-optimization",
+      "security",
+      "search",
+      "accessibility-tools"
+    ],
+    "optional": [
+      "certifications",
+      "careers",
+      "documents",
+      "service-areas",
+      "multilingual",
+      "analytics",
+      "external-api",
+      "job-applications",
+      "projects"
+    ]
+  },
+  "fields": {
+    "menu_item": [
+      {
+        "key": "wine_pairing",
+        "label": "Goes well with",
+        "type": "text"
+      }
+    ],
+    "service": [
+      {
+        "key": "capacity",
+        "label": "Seats up to",
+        "type": "text"
+      }
+    ]
+  },
+  "designs": [
+    "restaurant-trattoria",
+    "restaurant-ember",
+    "restaurant-counter",
+    "restaurant-terrace"
+  ],
+  "navigation": [
+    {
+      "label": "Menu",
+      "page": "menu"
+    },
+    {
+      "label": "Events & catering",
+      "page": "services"
+    },
+    {
+      "label": "Events",
+      "page": "events"
+    },
+    {
+      "label": "About",
+      "page": "about",
+      "children": [
+        {
+          "label": "FAQ",
+          "page": "faq"
+        },
+        {
+          "label": "News",
+          "page": "news"
+        }
+      ]
+    },
+    {
+      "label": "Contact",
+      "page": "contact"
+    }
+  ],
+  "menus": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "description": "Main pages in one row, the rest under About.",
+      "items": [
+        {
+          "label": "Menu",
+          "page": "menu"
+        },
+        {
+          "label": "Events & catering",
+          "page": "services"
+        },
+        {
+          "label": "Events",
+          "page": "events"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "FAQ",
+              "page": "faq"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "mega",
+      "name": "Wide menu with services",
+      "description": "Services and other content open as a wide panel with live links to your content.",
+      "header": "mega",
+      "items": [
+        {
+          "label": "Menu",
+          "page": "menu"
+        },
+        {
+          "label": "Events & catering",
+          "page": "services",
+          "source": "services"
+        },
+        {
+          "label": "Events",
+          "page": "events"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "FAQ",
+              "page": "faq"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "short",
+      "name": "Short menu",
+      "description": "Four links for one-page and campaign sites.",
+      "items": [
+        {
+          "label": "Menu",
+          "page": "menu"
+        },
+        {
+          "label": "Events & catering",
+          "page": "services"
+        },
+        {
+          "label": "About",
+          "page": "about"
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    }
+  ],
+  "chrome": {
+    "topText": "Open for lunch and dinner",
+    "ctaLabel": "Book a table",
+    "ctaPage": "quote",
+    "secondaryLabel": "Contact",
+    "secondaryPage": "contact",
+    "footerHeading": "There is a table waiting",
+    "footerText": "What we do besides putting plates on your table."
+  },
+  "labels": {
+    "services": "Events & catering",
+    "moreServices": "More from the house"
+  },
+  "quoteForm": {
+    "fields": [
+      "preferred_date",
+      "guests",
+      "service"
+    ],
+    "labels": {
+      "service": "What is the occasion?",
+      "guests": "Number of guests",
+      "message": "Time, allergies, anything else"
+    },
+    "note": "This is a request. Your table is booked once we confirm it.",
+    "submitLabel": "Ask for a table",
+    "steps": [
+      "The occasion",
+      "Day and guests",
+      "About you"
+    ],
+    "heading": "Book a table"
+  },
+  "pages": [
+    {
+      "slug": "",
+      "title": "Home",
+      "layouts": [
+        {
+          "id": "trattoria",
+          "name": "Trattoria",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Neighborhood restaurant",
+                "heading": "Slow food, good wine, no hurry",
+                "text": "Pasta rolled this morning and a wine list you can actually read.",
+                "primary": {
+                  "label": "Book a table",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "See the menu",
+                  "url": "/menu/"
+                }
+              },
+              "media": {
+                "image": "restaurant-table"
+              }
+            },
+            {
+              "component": "listing",
+              "variant": "menu",
+              "props": {
+                "eyebrow": "Menu",
+                "heading": "On the table now",
+                "contentType": "menu_item",
+                "perPage": 8,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "Full menu",
+                  "url": "/menu/"
+                }
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "Our story",
+                "heading": "A kitchen with the door open",
+                "text": "Tell guests who cooks and how the place began.\n\nWrite about one dish that has been on the menu since the first day and why it stays.",
+                "background": "surface",
+                "points": [
+                  "Everything cooked here",
+                  "A short menu that changes",
+                  "Walk-ins welcome"
+                ],
+                "link": {
+                  "label": "About us",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "restaurant-room"
+              }
+            },
+            {
+              "component": "features",
+              "props": {
+                "eyebrow": "Visit",
+                "heading": "Come for lunch, stay for dinner",
+                "items": [
+                  {
+                    "title": "Eat here",
+                    "text": "Lunch, dinner and a glass of something.",
+                    "link": {
+                      "label": "See the menu",
+                      "url": "/menu/"
+                    }
+                  },
+                  {
+                    "title": "Celebrate",
+                    "text": "The back room seats a whole family.",
+                    "link": {
+                      "label": "Private dining",
+                      "url": "/services/"
+                    }
+                  },
+                  {
+                    "title": "Find us",
+                    "text": "Hours, parking and how to get here.",
+                    "link": {
+                      "label": "Visit",
+                      "url": "/contact/"
+                    }
+                  }
+                ]
+              },
+              "media": {
+                "items": [
+                  "restaurant-table",
+                  "restaurant-room",
+                  "restaurant-terrace"
+                ]
+              }
+            },
+            {
+              "component": "testimonials",
+              "variant": "quote-large",
+              "props": {
+                "eyebrow": "Our guests",
+                "heading": "What our guests say",
+                "background": "dark",
+                "count": 1
+              }
+            },
+            {
+              "component": "events-list",
+              "variant": "cards",
+              "props": {
+                "eyebrow": "Evenings",
+                "heading": "Coming up at our place",
+                "count": 3,
+                "link": {
+                  "label": "All events",
+                  "url": "/events/"
+                }
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "eyebrow": "Bookings",
+                "heading": "How to get a table",
+                "background": "surface",
+                "items": [
+                  {
+                    "title": "Send a request",
+                    "text": "Day, time and number of guests."
+                  },
+                  {
+                    "title": "We confirm",
+                    "text": "By phone or email. Your table is booked once we reply."
+                  },
+                  {
+                    "title": "Tell us the details",
+                    "text": "Allergies, a birthday, a stroller."
+                  },
+                  {
+                    "title": "Come hungry",
+                    "text": "We hold the table for a short while if you are late."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "Before you come",
+                "count": 5
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Hungry?",
+                "heading": "There is a table waiting",
+                "text": "Send us the day and the number of guests. We confirm every booking ourselves.",
+                "primary": {
+                  "label": "Book a table",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              },
+              "media": {
+                "image": "restaurant-table"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ember",
+          "name": "Ember",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Wood-fired kitchen",
+                "heading": "Fire does the cooking",
+                "text": "An open oven, a short menu and a long bar.",
+                "primary": {
+                  "label": "Book a table",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "Menu",
+                  "url": "/menu/"
+                },
+                "stats": [
+                  {
+                    "value": "48",
+                    "label": "seats inside"
+                  },
+                  {
+                    "value": "30",
+                    "label": "on the terrace"
+                  },
+                  {
+                    "value": "12",
+                    "label": "wines by the glass"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "restaurant-pizza"
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "eyebrow": "From the kitchen",
+                "heading": "Dishes people come back for",
+                "contentType": "menu_item",
+                "perPage": 4,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "Full menu",
+                  "url": "/menu/"
+                }
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "Our story",
+                "heading": "A kitchen with the door open",
+                "text": "Tell guests who cooks and how the place began.\n\nWrite about one dish that has been on the menu since the first day and why it stays.",
+                "background": "surface",
+                "points": [
+                  "Everything cooked here",
+                  "A short menu that changes",
+                  "Walk-ins welcome"
+                ],
+                "link": {
+                  "label": "About us",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "restaurant-bar"
+              }
+            },
+            {
+              "component": "listing",
+              "variant": "menu",
+              "props": {
+                "eyebrow": "Menu",
+                "heading": "On the table now",
+                "background": "surface",
+                "contentType": "menu_item",
+                "perPage": 8,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "Full menu",
+                  "url": "/menu/"
+                }
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "More than dinner",
+                "heading": "Events, catering and good mornings",
+                "intro": "What we do besides putting plates on your table.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "Events and catering",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "testimonials",
+              "variant": "quote-large",
+              "props": {
+                "eyebrow": "Our guests",
+                "heading": "What our guests say",
+                "count": 1
+              }
+            },
+            {
+              "component": "events-list",
+              "variant": "list",
+              "props": {
+                "eyebrow": "Evenings",
+                "heading": "Coming up at our place",
+                "background": "surface",
+                "count": 4,
+                "link": {
+                  "label": "All events",
+                  "url": "/events/"
+                }
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Hungry?",
+                "heading": "There is a table waiting",
+                "text": "Send us the day and the number of guests. We confirm every booking ourselves.",
+                "primary": {
+                  "label": "Book a table",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              },
+              "media": {
+                "image": "restaurant-room"
+              }
+            }
+          ]
+        },
+        {
+          "id": "counter",
+          "name": "Counter",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Coffee, lunch and slices",
+                "heading": "Quick lunch, made properly",
+                "text": "Order at the counter, sit in the sun, be back at work by one.",
+                "primary": {
+                  "label": "See the menu",
+                  "url": "/menu/"
+                },
+                "secondary": {
+                  "label": "Find us",
+                  "url": "/contact/"
+                },
+                "actions": [
+                  {
+                    "label": "Today",
+                    "icon": "fork",
+                    "url": "/menu/"
+                  },
+                  {
+                    "label": "Catering",
+                    "icon": "truck",
+                    "url": "/services/"
+                  },
+                  {
+                    "label": "Hours",
+                    "icon": "clock",
+                    "url": "/contact/"
+                  }
+                ],
+                "stats": [
+                  {
+                    "value": "48",
+                    "label": "seats inside"
+                  },
+                  {
+                    "value": "30",
+                    "label": "on the terrace"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "restaurant-coffee",
+                "images": [
+                  "restaurant-pizza"
+                ]
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "eyebrow": "From the kitchen",
+                "heading": "Dishes people come back for",
+                "contentType": "menu_item",
+                "perPage": 6,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "Full menu",
+                  "url": "/menu/"
+                }
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "eyebrow": "The house",
+                "heading": "Small things we care about",
+                "background": "dark",
+                "items": [
+                  {
+                    "icon": "leaf",
+                    "title": "Bought nearby",
+                    "text": "Name the farms and markets you really buy from."
+                  },
+                  {
+                    "icon": "clock",
+                    "title": "Kitchen open late",
+                    "text": "Write your last order time here so nobody arrives too late."
+                  },
+                  {
+                    "icon": "users",
+                    "title": "Room for groups",
+                    "text": "Tell guests how many you can seat together."
+                  },
+                  {
+                    "icon": "heart",
+                    "title": "Allergies taken seriously",
+                    "text": "Tell us when you book and the kitchen will know."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "More than dinner",
+                "heading": "Events, catering and good mornings",
+                "intro": "What we do besides putting plates on your table.",
+                "background": "surface",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "Events and catering",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Our guests",
+                "heading": "What our guests say",
+                "count": 3
+              }
+            },
+            {
+              "component": "features",
+              "variant": "split-list",
+              "props": {
+                "eyebrow": "A day with us",
+                "heading": "What happens in the kitchen",
+                "items": [
+                  {
+                    "title": "Morning",
+                    "text": "Bread, stock and a long list of vegetables."
+                  },
+                  {
+                    "title": "Noon",
+                    "text": "A short lunch menu that changes every week."
+                  },
+                  {
+                    "title": "Evening",
+                    "text": "Candles, the full menu and no rush."
+                  },
+                  {
+                    "title": "Late",
+                    "text": "Dessert at the bar for those who stay."
+                  }
+                ]
+              },
+              "media": {
+                "image": "restaurant-coffee"
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "Before you come",
+                "background": "surface",
+                "count": 5
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Hungry?",
+                "heading": "There is a table waiting",
+                "text": "Send us the day and the number of guests. We confirm every booking ourselves.",
+                "primary": {
+                  "label": "Book a table",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "terrace",
+          "name": "Terrace",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Garden restaurant and events",
+                "heading": "Dinner under the lights",
+                "text": "A garden, a long table and a kitchen that likes a celebration.",
+                "primary": {
+                  "label": "Plan an evening",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "See the menu",
+                  "url": "/menu/"
+                },
+                "highlights": [
+                  "Garden seating",
+                  "Private events",
+                  "Seasonal menu"
+                ]
+              },
+              "media": {
+                "image": "restaurant-terrace"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "More than dinner",
+                "heading": "Events, catering and good mornings",
+                "intro": "What we do besides putting plates on your table.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "Events and catering",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "listing",
+              "props": {
+                "eyebrow": "From the kitchen",
+                "heading": "Dishes people come back for",
+                "background": "surface",
+                "contentType": "menu_item",
+                "perPage": 3,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "Full menu",
+                  "url": "/menu/"
+                }
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "Our story",
+                "heading": "A kitchen with the door open",
+                "text": "Tell guests who cooks and how the place began.\n\nWrite about one dish that has been on the menu since the first day and why it stays.",
+                "points": [
+                  "Everything cooked here",
+                  "A short menu that changes",
+                  "Walk-ins welcome"
+                ],
+                "link": {
+                  "label": "About us",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "restaurant-table"
+              }
+            },
+            {
+              "component": "events-list",
+              "variant": "cards",
+              "props": {
+                "eyebrow": "Evenings",
+                "heading": "Coming up at our place",
+                "background": "surface",
+                "count": 3,
+                "link": {
+                  "label": "All events",
+                  "url": "/events/"
+                }
+              }
+            },
+            {
+              "component": "stats",
+              "props": {
+                "heading": "The place in numbers",
+                "items": [
+                  {
+                    "value": "48",
+                    "label": "seats inside"
+                  },
+                  {
+                    "value": "30",
+                    "label": "on the terrace"
+                  },
+                  {
+                    "value": "12",
+                    "label": "wines by the glass"
+                  },
+                  {
+                    "value": "2016",
+                    "label": "open since"
+                  }
+                ],
+                "sample": true,
+                "text": "Replace these sample figures with ones you can back up."
+              },
+              "media": {
+                "image": "restaurant-terrace"
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Our guests",
+                "heading": "What our guests say",
+                "count": 3
+              }
+            },
+            {
+              "component": "posts-list",
+              "props": {
+                "eyebrow": "News",
+                "heading": "From the kitchen and the bar",
+                "background": "surface",
+                "count": 3,
+                "link": {
+                  "label": "All articles",
+                  "url": "/news/"
+                }
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Hungry?",
+                "heading": "There is a table waiting",
+                "text": "Send us the day and the number of guests. We confirm every booking ourselves.",
+                "primary": {
+                  "label": "Book a table",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Events, catering and good mornings",
+        "description": "What we do besides putting plates on your table."
+      }
+    },
+    {
+      "slug": "menu",
+      "title": "Menu",
+      "layouts": [
+        {
+          "id": "catalog",
+          "name": "Menu by section",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Dishes people come back for",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "listing",
+              "variant": "menu",
+              "props": {
+                "contentType": "menu_item",
+                "perPage": 48,
+                "showSearch": false,
+                "showFilter": false
+              }
+            },
+            {
+              "component": "content-section",
+              "variant": "centered",
+              "props": {
+                "heading": "Allergies and diets",
+                "text": "Tell us about allergies before you order. All dishes come from one kitchen, so traces are possible.",
+                "background": "surface"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "There is a table waiting",
+                "primary": {
+                  "label": "Book a table",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Dishes people come back for",
+        "description": "Dishes and drinks with prices, diets and allergens."
+      }
+    },
+    {
+      "slug": "services",
+      "title": "Events & catering",
+      "layouts": [
+        {
+          "id": "grid",
+          "name": "Services and process",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Events, catering and good mornings",
+                "intro": "What we do besides putting plates on your table.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "count": 24,
+                "showLink": true
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "heading": "How to get a table",
+                "items": [
+                  {
+                    "title": "Send a request",
+                    "text": "Day, time and number of guests."
+                  },
+                  {
+                    "title": "We confirm",
+                    "text": "By phone or email. Your table is booked once we reply."
+                  },
+                  {
+                    "title": "Tell us the details",
+                    "text": "Allergies, a birthday, a stroller."
+                  },
+                  {
+                    "title": "Come hungry",
+                    "text": "We hold the table for a short while if you are late."
+                  }
+                ],
+                "background": "surface"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "There is a table waiting",
+                "primary": {
+                  "label": "Book a table",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Events, catering and good mornings",
+        "description": "What we do besides putting plates on your table."
+      }
+    },
+    {
+      "slug": "events",
+      "title": "Events",
+      "layouts": [
+        {
+          "id": "list",
+          "name": "Events by date",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Coming up at our place",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "events-list",
+              "variant": "list",
+              "props": {
+                "count": 24
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "There is a table waiting",
+                "primary": {
+                  "label": "Book a table",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Coming up at our place",
+        "description": "Dates, times and places."
+      }
+    },
+    {
+      "slug": "about",
+      "title": "About",
+      "layouts": [
+        {
+          "id": "story",
+          "name": "Story and team",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "A kitchen with the door open",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "content-section",
+              "variant": "image-right",
+              "props": {
+                "heading": "Our story",
+                "text": "Tell guests who cooks and how the place began.\n\nWrite about one dish that has been on the menu since the first day and why it stays.",
+                "points": [
+                  "Everything cooked here",
+                  "A short menu that changes",
+                  "Walk-ins welcome"
+                ]
+              },
+              "media": {
+                "image": "restaurant-table"
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "heading": "Small things we care about",
+                "items": [
+                  {
+                    "icon": "leaf",
+                    "title": "Bought nearby",
+                    "text": "Name the farms and markets you really buy from."
+                  },
+                  {
+                    "icon": "clock",
+                    "title": "Kitchen open late",
+                    "text": "Write your last order time here so nobody arrives too late."
+                  },
+                  {
+                    "icon": "users",
+                    "title": "Room for groups",
+                    "text": "Tell guests how many you can seat together."
+                  },
+                  {
+                    "icon": "heart",
+                    "title": "Allergies taken seriously",
+                    "text": "Tell us when you book and the kitchen will know."
+                  }
+                ],
+                "background": "surface"
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "heading": "How to get a table",
+                "items": [
+                  {
+                    "title": "Send a request",
+                    "text": "Day, time and number of guests."
+                  },
+                  {
+                    "title": "We confirm",
+                    "text": "By phone or email. Your table is booked once we reply."
+                  },
+                  {
+                    "title": "Tell us the details",
+                    "text": "Allergies, a birthday, a stroller."
+                  },
+                  {
+                    "title": "Come hungry",
+                    "text": "We hold the table for a short while if you are late."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "team",
+              "props": {
+                "heading": "The team",
+                "background": "surface"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "There is a table waiting",
+                "primary": {
+                  "label": "Book a table",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "A kitchen with the door open",
+        "description": "Who we are and how we work."
+      }
+    },
+    {
+      "slug": "faq",
+      "title": "FAQ",
+      "layouts": [
+        {
+          "id": "accordion",
+          "name": "Accordion",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Before you come",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "faq",
+              "variant": "accordion",
+              "props": {
+                "count": 30
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Still have a question?",
+                "primary": {
+                  "label": "Contact us",
+                  "url": "/contact/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Questions and answers",
+        "description": "Answers to common questions."
+      }
+    },
+    {
+      "slug": "news",
+      "title": "News",
+      "layouts": [
+        {
+          "id": "cards",
+          "name": "Cards",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "From the kitchen and the bar",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "posts-list",
+              "variant": "cards",
+              "props": {
+                "count": 12
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "News and tips",
+        "description": "Articles and company news."
+      }
+    },
+    {
+      "slug": "contact",
+      "title": "Contact",
+      "layouts": [
+        {
+          "id": "split",
+          "name": "Form and details",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "split-with-info"
+            },
+            {
+              "component": "map",
+              "variant": "card"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "name": "Form, details and map",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "stacked"
+            },
+            {
+              "component": "business-info",
+              "variant": "card"
+            },
+            {
+              "component": "map",
+              "variant": "embed"
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Contact",
+        "description": "Phone, email, address and a contact form."
+      }
+    },
+    {
+      "slug": "quote",
+      "title": "Book a table",
+      "layouts": [
+        {
+          "id": "form",
+          "name": "Form",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Ask for a table",
+                "intro": "Send us the day and the number of guests. We confirm every booking ourselves.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "quote-form"
+            },
+            {
+              "component": "testimonials",
+              "variant": "cards",
+              "props": {
+                "count": 3,
+                "background": "surface"
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Book a table",
+        "description": "Send us the day and the number of guests. We confirm every booking ourselves."
+      }
+    }
+  ],
+  "conversionGoals": [
+    {
+      "id": "quote",
+      "label": "Book a table",
+      "primary": true,
+      "component": "quote-form"
+    },
+    {
+      "id": "call",
+      "label": "Phone call",
+      "component": "cta"
+    },
+    {
+      "id": "contact",
+      "label": "Contact form",
+      "component": "contact-form"
+    }
+  ],
+  "seo": {
+    "titlePattern": "{title} | {site} – {city} restaurant",
+    "keywords": [
+      "restaurant {city}",
+      "private dining {city}",
+      "catering {city}",
+      "best dinner {city}"
+    ],
+    "localLandingPages": false,
+    "urlStructure": {
+      "service": "/services/{slug}/",
+      "menu_item": "/menu/{slug}/"
+    }
+  },
+  "structuredData": {
+    "organization": "Restaurant",
+    "contentTypes": {
+      "service": "Service",
+      "faq": "FAQPage",
+      "testimonial": "Review",
+      "menu_item": "MenuItem",
+      "event": "Event"
+    }
+  },
+  "integrations": [
+    {
+      "id": "search-console",
+      "name": "Google Search Console",
+      "purpose": "Site verification meta tag",
+      "status": "available"
+    },
+    {
+      "id": "webhooks",
+      "name": "Signed webhooks (Zapier, Make, own systems)",
+      "purpose": "Send every new lead to another tool",
+      "status": "available"
+    },
+    {
+      "id": "analytics",
+      "name": "Google Analytics 4, Tag Manager, Plausible",
+      "purpose": "Visits and conversions, after consent",
+      "status": "available"
+    },
+    {
+      "id": "google-business-profile",
+      "name": "Google Business Profile",
+      "purpose": "Reviews and map listing",
+      "status": "planned"
+    },
+    {
+      "id": "opentable",
+      "name": "OpenTable, Resy, Tock",
+      "purpose": "Live table booking",
+      "status": "planned"
+    },
+    {
+      "id": "toast",
+      "name": "Toast, Square, Clover",
+      "purpose": "Menu and prices from the register",
+      "status": "planned"
+    }
+  ],
+  "demo": "demo/restaurants.json"
+}

@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "education-schoolhouse",
+  "version": "1.0.0",
+  "name": "Schoolhouse",
+  "description": "Crayons and chalk: warm yellow, leaf and tomato for a small school with a big yard.",
+  "scope": "industry",
+  "industry": "education",
+  "homeLayout": "schoolhouse",
+  "picture": "education-classroom",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#fffbef",
+        "surface": "#fdf0cd",
+        "text": "#2b2a1c",
+        "muted": "#625f48",
+        "primary": "#2c6b3f",
+        "onPrimary": "#ffffff",
+        "accent": "#f4b400",
+        "onAccent": "#111111",
+        "border": "#e2d6b6",
+        "deep": "#24452e",
+        "onDeep": "#ffffff",
+        "accentLight": "#f4b400"
+      },
+      "dark": {
+        "background": "#101f15",
+        "surface": "#212f25",
+        "text": "#f3f4f6",
+        "muted": "#aab0ae",
+        "primary": "#78a084",
+        "onPrimary": "#111111",
+        "accent": "#f4b400",
+        "onAccent": "#111111",
+        "border": "#404c44",
+        "deep": "#0a130d",
+        "onDeep": "#ffffff",
+        "card": "#212f25",
+        "accentLight": "#f4b400"
+      }
+    },
+    "font": {
+      "heading": "fraunces",
+      "body": "work-sans",
+      "baseSize": 18,
+      "scale": 1.29,
+      "headingWeight": 800,
+      "bodyWeight": 400,
+      "lineHeight": 1.65,
+      "headingCase": "none",
+      "letterSpacing": -0.03,
+      "display": 1.16
+    },
+    "space": {
+      "unit": 4,
+      "section": "regular",
+      "container": 1200,
+      "gutter": 24
+    },
+    "radius": {
+      "small": 14,
+      "medium": 20,
+      "large": 28,
+      "button": "pill"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "filled",
+    "headerSurface": "light",
+    "footerSurface": "brand",
+    "heroOverlay": "none",
+    "imageShape": "rounded",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "left",
+    "eyebrow": "square",
+    "texture": "dots",
+    "buttonStyle": "solid"
+  },
+  "components": {
+    "site-header": "classic",
+    "hero": "split",
+    "service-grid": "raised",
+    "project-portfolio": "grid",
+    "stats": "band",
+    "testimonials": "wall",
+    "cta": "card",
+    "content-section": "image-left",
+    "features": "icons",
+    "timeline": "vertical",
+    "faq": "accordion",
+    "listing": "rows",
+    "posts-list": "list",
+    "team": "cards",
+    "service-areas": "panel",
+    "quote-form": "single",
+    "contact-form": "split-with-info",
+    "certifications": "logos",
+    "site-footer": "columns",
+    "entry-header": "plain"
+  }
+}

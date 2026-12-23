@@ -301,6 +301,360 @@
       "file": "automotive-after.webp",
       "alt": "The same car panel after painting",
       "industry": "automotive"
+    },
+    {
+      "id": "realestate-villa",
+      "file": "realestate-villa.webp",
+      "alt": "Modern villa with a pool and lit windows in the evening",
+      "industry": "real-estate"
+    },
+    {
+      "id": "realestate-living",
+      "file": "realestate-living.webp",
+      "alt": "Living room with a sofa, plants and a large window",
+      "industry": "real-estate"
+    },
+    {
+      "id": "realestate-apartments",
+      "file": "realestate-apartments.webp",
+      "alt": "Apartment towers with lit windows at dusk",
+      "industry": "real-estate"
+    },
+    {
+      "id": "realestate-street",
+      "file": "realestate-street.webp",
+      "alt": "Row of family houses on a quiet street",
+      "industry": "real-estate"
+    },
+    {
+      "id": "realestate-keys",
+      "file": "realestate-keys.webp",
+      "alt": "House keys on a wooden table",
+      "industry": "real-estate"
+    },
+    {
+      "id": "restaurant-table",
+      "file": "restaurant-table.webp",
+      "alt": "Set table with wine glasses and candles",
+      "industry": "restaurants"
+    },
+    {
+      "id": "restaurant-room",
+      "file": "restaurant-room.webp",
+      "alt": "Restaurant dining room with wooden tables and lamps",
+      "industry": "restaurants"
+    },
+    {
+      "id": "restaurant-pizza",
+      "file": "restaurant-pizza.webp",
+      "alt": "Pizza in front of a wood-fired oven",
+      "industry": "restaurants"
+    },
+    {
+      "id": "restaurant-bar",
+      "file": "restaurant-bar.webp",
+      "alt": "Bar with bottles on lit shelves",
+      "industry": "restaurants"
+    },
+    {
+      "id": "restaurant-coffee",
+      "file": "restaurant-coffee.webp",
+      "alt": "Cup of coffee and pastries on a counter",
+      "industry": "restaurants"
+    },
+    {
+      "id": "restaurant-terrace",
+      "file": "restaurant-terrace.webp",
+      "alt": "Restaurant terrace with string lights in the evening",
+      "industry": "restaurants"
+    },
+    {
+      "id": "agriculture-farm",
+      "file": "agriculture-farm.webp",
+      "alt": "Red barn and silo on a green farm",
+      "industry": "agriculture"
+    },
+    {
+      "id": "agriculture-tractor",
+      "file": "agriculture-tractor.webp",
+      "alt": "Tractor working in a field",
+      "industry": "agriculture"
+    },
+    {
+      "id": "agriculture-wheat",
+      "file": "agriculture-wheat.webp",
+      "alt": "Wheat field with a red barn on the horizon",
+      "industry": "agriculture"
+    },
+    {
+      "id": "agriculture-greenhouse",
+      "file": "agriculture-greenhouse.webp",
+      "alt": "Rows of plants in a greenhouse",
+      "industry": "agriculture"
+    },
+    {
+      "id": "agriculture-market",
+      "file": "agriculture-market.webp",
+      "alt": "Crates of vegetables at a farm stand",
+      "industry": "agriculture"
+    },
+    {
+      "id": "agriculture-pasture",
+      "file": "agriculture-pasture.webp",
+      "alt": "Hay bales on a pasture",
+      "industry": "agriculture"
+    },
+    {
+      "id": "medical-reception",
+      "file": "medical-reception.webp",
+      "alt": "Bright reception desk in a medical practice",
+      "industry": "medical"
+    },
+    {
+      "id": "medical-exam",
+      "file": "medical-exam.webp",
+      "alt": "Exam room with a blue exam table",
+      "industry": "medical"
+    },
+    {
+      "id": "medical-dental",
+      "file": "medical-dental.webp",
+      "alt": "Dental chair in a bright room",
+      "industry": "medical"
+    },
+    {
+      "id": "cleaning-office",
+      "file": "cleaning-office.webp",
+      "alt": "Spotless open office at night",
+      "industry": "cleaning"
+    },
+    {
+      "id": "cleaning-supplies",
+      "file": "cleaning-supplies.webp",
+      "alt": "Spray bottles, cloths and a sponge on a white counter",
+      "industry": "cleaning"
+    },
+    {
+      "id": "professional-desk",
+      "file": "professional-desk.webp",
+      "alt": "Desk with a laptop, books and papers",
+      "industry": "professional"
+    },
+    {
+      "id": "professional-law",
+      "file": "professional-law.webp",
+      "alt": "Law library with a wooden desk and brass scales",
+      "industry": "professional"
+    },
+    {
+      "id": "outdoor-camp",
+      "file": "outdoor-camp.webp",
+      "alt": "Lit tents and a campfire below the mountains",
+      "industry": "outdoor"
+    },
+    {
+      "id": "outdoor-cabin",
+      "file": "outdoor-cabin.webp",
+      "alt": "Wooden cabin with lit windows and a fire outside",
+      "industry": "outdoor"
+    },
+    {
+      "id": "municipal-hall",
+      "file": "municipal-hall.webp",
+      "alt": "City hall with columns and a dome",
+      "industry": "municipal"
+    },
+    {
+      "id": "municipal-street",
+      "file": "municipal-street.webp",
+      "alt": "Main street with trees and stores in the evening",
+      "industry": "municipal"
+    },
+    {
+      "id": "municipal-bridge",
+      "file": "municipal-bridge.webp",
+      "alt": "Stone bridge over a river at sunset",
+      "industry": "municipal"
+    },
+    {
+      "id": "education-lab",
+      "file": "education-lab.webp",
+      "alt": "Glass flasks and a microscope in a lab",
+      "industry": "education"
+    },
+    {
+      "id": "education-graduation",
+      "file": "education-graduation.webp",
+      "alt": "Graduation cap on a stack of books",
+      "industry": "education"
+    },
+    {
+      "id": "nonprofit-supper",
+      "file": "nonprofit-supper.webp",
+      "alt": "People at a long table under string lights",
+      "industry": "nonprofit"
+    },
+    {
+      "id": "medical-clinic",
+      "file": "medical-clinic.webp",
+      "alt": "Modern clinic building with a green cross",
+      "industry": "medical"
+    },
+    {
+      "id": "medical-vet",
+      "file": "medical-vet.webp",
+      "alt": "Animal clinic exam table with a dog",
+      "industry": "medical"
+    },
+    {
+      "id": "medical-waiting",
+      "file": "medical-waiting.webp",
+      "alt": "Waiting room with chairs and toys",
+      "industry": "medical"
+    },
+    {
+      "id": "cleaning-windows",
+      "file": "cleaning-windows.webp",
+      "alt": "Window cleaner on a glass front",
+      "industry": "cleaning"
+    },
+    {
+      "id": "cleaning-water",
+      "file": "cleaning-water.webp",
+      "alt": "Dryers and a pump in a flooded room",
+      "industry": "cleaning"
+    },
+    {
+      "id": "cleaning-before",
+      "file": "cleaning-before.webp",
+      "alt": "Dull, stained floor before cleaning",
+      "industry": "cleaning"
+    },
+    {
+      "id": "cleaning-after",
+      "file": "cleaning-after.webp",
+      "alt": "The same floor, clean and shining",
+      "industry": "cleaning"
+    },
+    {
+      "id": "professional-meeting",
+      "file": "professional-meeting.webp",
+      "alt": "Meeting room with a long table and a city view",
+      "industry": "professional"
+    },
+    {
+      "id": "professional-lobby",
+      "file": "professional-lobby.webp",
+      "alt": "Office lobby with a reception desk",
+      "industry": "professional"
+    },
+    {
+      "id": "professional-charts",
+      "file": "professional-charts.webp",
+      "alt": "Printed charts, a calculator and a laptop on a table",
+      "industry": "professional"
+    },
+    {
+      "id": "outdoor-kayak",
+      "file": "outdoor-kayak.webp",
+      "alt": "Two people paddling kayaks on a mountain lake",
+      "industry": "outdoor"
+    },
+    {
+      "id": "outdoor-trail",
+      "file": "outdoor-trail.webp",
+      "alt": "Hiker on a trail through a meadow toward the mountains",
+      "industry": "outdoor"
+    },
+    {
+      "id": "outdoor-bikes",
+      "file": "outdoor-bikes.webp",
+      "alt": "Bikes at a rack beside a path",
+      "industry": "outdoor"
+    },
+    {
+      "id": "retail-shop",
+      "file": "retail-shop.webp",
+      "alt": "Store interior with clothes rails and shelves",
+      "industry": "retail"
+    },
+    {
+      "id": "retail-storefront",
+      "file": "retail-storefront.webp",
+      "alt": "Row of small stores with lit windows",
+      "industry": "retail"
+    },
+    {
+      "id": "retail-products",
+      "file": "retail-products.webp",
+      "alt": "Bottles, a candle and soap on stone stands",
+      "industry": "retail"
+    },
+    {
+      "id": "retail-bags",
+      "file": "retail-bags.webp",
+      "alt": "Shopping bags and a wrapped gift",
+      "industry": "retail"
+    },
+    {
+      "id": "retail-counter",
+      "file": "retail-counter.webp",
+      "alt": "Store counter with shelves behind it",
+      "industry": "retail"
+    },
+    {
+      "id": "municipal-park",
+      "file": "municipal-park.webp",
+      "alt": "Two people walking on a path in a park",
+      "industry": "municipal"
+    },
+    {
+      "id": "municipal-library",
+      "file": "municipal-library.webp",
+      "alt": "Public library with reading tables",
+      "industry": "municipal"
+    },
+    {
+      "id": "education-campus",
+      "file": "education-campus.webp",
+      "alt": "Brick campus building with a clock tower",
+      "industry": "education"
+    },
+    {
+      "id": "education-lecture",
+      "file": "education-lecture.webp",
+      "alt": "Lecture hall with students and a screen",
+      "industry": "education"
+    },
+    {
+      "id": "education-classroom",
+      "file": "education-classroom.webp",
+      "alt": "Classroom with colorful chairs and a chalkboard",
+      "industry": "education"
+    },
+    {
+      "id": "nonprofit-pantry",
+      "file": "nonprofit-pantry.webp",
+      "alt": "Volunteers sorting food in a pantry",
+      "industry": "nonprofit"
+    },
+    {
+      "id": "nonprofit-planting",
+      "file": "nonprofit-planting.webp",
+      "alt": "People planting young trees on a meadow",
+      "industry": "nonprofit"
+    },
+    {
+      "id": "nonprofit-garden",
+      "file": "nonprofit-garden.webp",
+      "alt": "Raised beds in a community garden",
+      "industry": "nonprofit"
+    },
+    {
+      "id": "nonprofit-supplies",
+      "file": "nonprofit-supplies.webp",
+      "alt": "School backpacks, books and an apple",
+      "industry": "nonprofit"
     }
   ]
 }

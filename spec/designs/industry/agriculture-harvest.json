@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "agriculture-harvest",
+  "version": "1.0.0",
+  "name": "Harvest",
+  "description": "Big fields, big letters: wheat gold and black earth for grain, feed and custom work.",
+  "scope": "industry",
+  "industry": "agriculture",
+  "homeLayout": "harvest",
+  "picture": "agriculture-wheat",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#ffffff",
+        "surface": "#f6f2e6",
+        "text": "#1b1709",
+        "muted": "#5a533f",
+        "primary": "#6e5200",
+        "onPrimary": "#ffffff",
+        "accent": "#f0bd3a",
+        "onAccent": "#111111",
+        "border": "#dad6c9",
+        "deep": "#1d1808",
+        "onDeep": "#ffffff",
+        "accentLight": "#f0bd3a"
+      },
+      "dark": {
+        "background": "#0d0b04",
+        "surface": "#1e1c16",
+        "text": "#f3f4f6",
+        "muted": "#a9a9a9",
+        "primary": "#9a864c",
+        "onPrimary": "#111111",
+        "accent": "#f0bd3a",
+        "onAccent": "#111111",
+        "border": "#3e3c37",
+        "deep": "#080702",
+        "onDeep": "#ffffff",
+        "card": "#1e1c16",
+        "accentLight": "#f0bd3a"
+      }
+    },
+    "font": {
+      "heading": "oswald",
+      "body": "inter",
+      "baseSize": 17,
+      "scale": 1.33,
+      "headingWeight": 600,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "uppercase",
+      "letterSpacing": 0.005,
+      "display": 1.45
+    },
+    "space": {
+      "unit": 4,
+      "section": "regular",
+      "container": 1340,
+      "gutter": 16
+    },
+    "radius": {
+      "small": 0,
+      "medium": 0,
+      "large": 0,
+      "button": "square"
+    },
+    "border": {
+      "width": 2,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "filled",
+    "headerSurface": "dark",
+    "footerSurface": "dark",
+    "heroOverlay": "scrim",
+    "imageShape": "square",
+    "sectionDivider": "none",
+    "accentBar": true,
+    "colorScheme": "light",
+    "sectionHead": "left",
+    "eyebrow": "square",
+    "texture": "stripes",
+    "buttonStyle": "notched"
+  },
+  "components": {
+    "site-header": "stacked-call",
+    "hero": "full-bleed",
+    "service-grid": "picture-tiles",
+    "project-portfolio": "mosaic",
+    "stats": "photo",
+    "testimonials": "cards",
+    "cta": "band",
+    "content-section": "overlap",
+    "features": "icons",
+    "timeline": "steps",
+    "faq": "two-column",
+    "listing": "table",
+    "posts-list": "cards",
+    "team": "compact",
+    "service-areas": "panel",
+    "quote-form": "compact",
+    "contact-form": "split-with-info",
+    "certifications": "logos",
+    "site-footer": "big-cta",
+    "entry-header": "photo"
+  }
+}

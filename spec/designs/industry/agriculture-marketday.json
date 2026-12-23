@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "agriculture-marketday",
+  "version": "1.0.0",
+  "name": "Market Day",
+  "description": "A stall on Saturday: tomato, sky blue and paper labels, with this week’s goods at the top.",
+  "scope": "industry",
+  "industry": "agriculture",
+  "homeLayout": "marketday",
+  "picture": "agriculture-market",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#fffcf5",
+        "surface": "#eaf3f7",
+        "text": "#1f2d33",
+        "muted": "#52636b",
+        "primary": "#b5321f",
+        "onPrimary": "#ffffff",
+        "accent": "#f6c445",
+        "onAccent": "#111111",
+        "border": "#d0d9de",
+        "deep": "#1e4353",
+        "onDeep": "#ffffff",
+        "accentLight": "#f6c445"
+      },
+      "dark": {
+        "background": "#0d1e25",
+        "surface": "#1e2e34",
+        "text": "#f3f4f6",
+        "muted": "#a9b0b3",
+        "primary": "#d18074",
+        "onPrimary": "#111111",
+        "accent": "#f6c445",
+        "onAccent": "#111111",
+        "border": "#3e4b50",
+        "deep": "#081216",
+        "onDeep": "#ffffff",
+        "card": "#1e2e34",
+        "accentLight": "#f6c445"
+      }
+    },
+    "font": {
+      "heading": "fraunces",
+      "body": "work-sans",
+      "baseSize": 17,
+      "scale": 1.3,
+      "headingWeight": 750,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "none",
+      "letterSpacing": -0.025,
+      "display": 1.18
+    },
+    "space": {
+      "unit": 4,
+      "section": "regular",
+      "container": 1260,
+      "gutter": 22
+    },
+    "radius": {
+      "small": 6,
+      "medium": 10,
+      "large": 14,
+      "button": "rounded"
+    },
+    "border": {
+      "width": 2,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "hard"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "outlined",
+    "headerSurface": "light",
+    "footerSurface": "brand",
+    "heroOverlay": "brand",
+    "imageShape": "square",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "center",
+    "eyebrow": "square",
+    "texture": "none",
+    "buttonStyle": "solid"
+  },
+  "components": {
+    "site-header": "topbar",
+    "hero": "actions",
+    "service-grid": "cards",
+    "project-portfolio": "grid",
+    "stats": "band",
+    "testimonials": "wall",
+    "cta": "panel",
+    "content-section": "image-left",
+    "features": "panels",
+    "timeline": "horizontal",
+    "faq": "two-column",
+    "listing": "grid",
+    "posts-list": "feature",
+    "team": "cards",
+    "service-areas": "chips",
+    "quote-form": "single",
+    "contact-form": "split-with-info",
+    "certifications": "logos",
+    "site-footer": "directory",
+    "entry-header": "band"
+  }
+}

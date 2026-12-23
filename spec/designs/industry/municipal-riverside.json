@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "municipal-riverside",
+  "version": "1.0.0",
+  "name": "Riverside",
+  "description": "The town as a place to live: river teal and brick, a large evening picture and stories from the streets.",
+  "scope": "industry",
+  "industry": "municipal",
+  "homeLayout": "riverside",
+  "picture": "municipal-bridge",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#fcfaf6",
+        "surface": "#eef1ec",
+        "text": "#17292b",
+        "muted": "#526465",
+        "primary": "#1d5f63",
+        "onPrimary": "#ffffff",
+        "accent": "#d9663a",
+        "onAccent": "#170600",
+        "border": "#d2d7d3",
+        "deep": "#153a3d",
+        "onDeep": "#ffffff",
+        "accentLight": "#e18865"
+      },
+      "dark": {
+        "background": "#091a1b",
+        "surface": "#1a2a2b",
+        "text": "#f3f4f6",
+        "muted": "#a8aeb0",
+        "primary": "#6e999b",
+        "onPrimary": "#111111",
+        "accent": "#d9663a",
+        "onAccent": "#111111",
+        "border": "#3a4849",
+        "deep": "#051010",
+        "onDeep": "#ffffff",
+        "card": "#1a2a2b",
+        "accentLight": "#d9663a"
+      }
+    },
+    "font": {
+      "heading": "newsreader",
+      "body": "work-sans",
+      "baseSize": 18,
+      "scale": 1.34,
+      "headingWeight": 550,
+      "bodyWeight": 400,
+      "lineHeight": 1.65,
+      "headingCase": "none",
+      "letterSpacing": -0.02,
+      "display": 1.25
+    },
+    "space": {
+      "unit": 4,
+      "section": "airy",
+      "container": 1320,
+      "gutter": 26
+    },
+    "radius": {
+      "small": 4,
+      "medium": 8,
+      "large": 12,
+      "button": "rounded"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "flat",
+    "headerSurface": "light",
+    "footerSurface": "brand",
+    "heroOverlay": "scrim",
+    "imageShape": "square",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "split",
+    "eyebrow": "bar",
+    "texture": "none",
+    "buttonStyle": "arrow"
+  },
+  "components": {
+    "site-header": "overlay",
+    "hero": "full-bleed",
+    "service-grid": "cards",
+    "project-portfolio": "feature",
+    "stats": "photo",
+    "testimonials": "feature",
+    "cta": "photo",
+    "content-section": "wide",
+    "features": "pictures",
+    "timeline": "horizontal",
+    "faq": "split",
+    "listing": "grid",
+    "posts-list": "feature",
+    "team": "cards",
+    "service-areas": "panel",
+    "quote-form": "single",
+    "contact-form": "split-with-info",
+    "certifications": "logos",
+    "site-footer": "split-panel",
+    "entry-header": "photo"
+  }
+}

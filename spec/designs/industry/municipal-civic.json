@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "municipal-civic",
+  "version": "1.0.0",
+  "name": "Civic",
+  "description": "City hall in stone and navy: a formal serif, a search-first header and the four most used links under the picture.",
+  "scope": "industry",
+  "industry": "municipal",
+  "homeLayout": "civic",
+  "picture": "municipal-hall",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#ffffff",
+        "surface": "#f1f3f7",
+        "text": "#0f1d35",
+        "muted": "#4a586f",
+        "primary": "#1a3f7a",
+        "onPrimary": "#ffffff",
+        "accent": "#c9a24a",
+        "onAccent": "#111111",
+        "border": "#d4d7de",
+        "deep": "#10264a",
+        "onDeep": "#ffffff",
+        "accentLight": "#c9a24a"
+      },
+      "dark": {
+        "background": "#071121",
+        "surface": "#182231",
+        "text": "#f3f4f6",
+        "muted": "#a7abb2",
+        "primary": "#768caf",
+        "onPrimary": "#111111",
+        "accent": "#c9a24a",
+        "onAccent": "#111111",
+        "border": "#38414e",
+        "deep": "#040a14",
+        "onDeep": "#ffffff",
+        "card": "#182231",
+        "accentLight": "#c9a24a"
+      }
+    },
+    "font": {
+      "heading": "source-serif-4",
+      "body": "public-sans",
+      "baseSize": 17,
+      "scale": 1.28,
+      "headingWeight": 650,
+      "bodyWeight": 400,
+      "lineHeight": 1.65,
+      "headingCase": "none",
+      "letterSpacing": -0.015,
+      "display": 1.06
+    },
+    "space": {
+      "unit": 4,
+      "section": "regular",
+      "container": 1280,
+      "gutter": 24
+    },
+    "radius": {
+      "small": 2,
+      "medium": 3,
+      "large": 4,
+      "button": "square"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "outlined",
+    "headerSurface": "light",
+    "footerSurface": "dark",
+    "heroOverlay": "brand",
+    "imageShape": "square",
+    "sectionDivider": "none",
+    "accentBar": true,
+    "colorScheme": "light",
+    "sectionHead": "left",
+    "eyebrow": "plain",
+    "texture": "none",
+    "buttonStyle": "solid"
+  },
+  "components": {
+    "site-header": "topbar",
+    "hero": "panel",
+    "service-grid": "icon-list",
+    "project-portfolio": "grid",
+    "stats": "band",
+    "testimonials": "cards",
+    "cta": "band",
+    "content-section": "image-right",
+    "features": "panels",
+    "timeline": "steps",
+    "faq": "accordion",
+    "listing": "rows",
+    "posts-list": "cards",
+    "team": "portraits",
+    "service-areas": "columns",
+    "quote-form": "single",
+    "contact-form": "split-with-info",
+    "certifications": "list",
+    "site-footer": "directory",
+    "entry-header": "band"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "education-brightcampus",
+  "version": "1.0.0",
+  "name": "Bright Campus",
+  "description": "The community college: cobalt, orange and friendly tiles that lead to programs, dates and costs.",
+  "scope": "industry",
+  "industry": "education",
+  "homeLayout": "brightcampus",
+  "picture": "education-lecture",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#ffffff",
+        "surface": "#eef3ff",
+        "text": "#0e1a40",
+        "muted": "#4d5a82",
+        "primary": "#1f47d6",
+        "onPrimary": "#ffffff",
+        "accent": "#ff9b42",
+        "onAccent": "#111111",
+        "border": "#d1d7e6",
+        "deep": "#111f55",
+        "onDeep": "#ffffff",
+        "accentLight": "#ff9b42"
+      },
+      "dark": {
+        "background": "#080e26",
+        "surface": "#191f35",
+        "text": "#f3f4f6",
+        "muted": "#a8aab3",
+        "primary": "#6b86e4",
+        "onPrimary": "#111111",
+        "accent": "#ff9b42",
+        "onAccent": "#111111",
+        "border": "#393e51",
+        "deep": "#050817",
+        "onDeep": "#ffffff",
+        "card": "#191f35",
+        "accentLight": "#ff9b42"
+      }
+    },
+    "font": {
+      "heading": "sora",
+      "body": "dm-sans",
+      "baseSize": 16,
+      "scale": 1.28,
+      "headingWeight": 700,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "none",
+      "letterSpacing": -0.035,
+      "display": 1.12
+    },
+    "space": {
+      "unit": 4,
+      "section": "regular",
+      "container": 1340,
+      "gutter": 18
+    },
+    "radius": {
+      "small": 10,
+      "medium": 16,
+      "large": 24,
+      "button": "pill"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": true
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "filled",
+    "headerSurface": "light",
+    "footerSurface": "light",
+    "heroOverlay": "none",
+    "imageShape": "rounded",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "split",
+    "eyebrow": "pill",
+    "texture": "none",
+    "buttonStyle": "arrow"
+  },
+  "components": {
+    "site-header": "split-cta",
+    "hero": "bento",
+    "service-grid": "cards",
+    "project-portfolio": "strip",
+    "stats": "cards",
+    "testimonials": "cards",
+    "cta": "panel",
+    "content-section": "overlap",
+    "features": "pictures",
+    "timeline": "steps",
+    "faq": "split",
+    "listing": "rows",
+    "posts-list": "cards",
+    "team": "cards",
+    "service-areas": "chips",
+    "quote-form": "steps",
+    "contact-form": "split-with-info",
+    "certifications": "logos",
+    "site-footer": "split-panel",
+    "entry-header": "band"
+  }
+}

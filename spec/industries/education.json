@@ -1,0 +1,1677 @@
+{
+  "$schema": "../schemas/industry-profile.schema.json",
+  "id": "education",
+  "version": "1.0.0",
+  "name": "Education & Universities",
+  "status": "ready",
+  "description": "Colleges, private schools and training centers. Shows programs, costs and people, converts with information requests and open days.",
+  "subIndustries": [
+    {
+      "id": "university",
+      "name": "College or university",
+      "schemaOrg": "CollegeOrUniversity",
+      "services": [
+        "Degrees",
+        "Research",
+        "Evening classes"
+      ]
+    },
+    {
+      "id": "k12",
+      "name": "School (K-12)",
+      "schemaOrg": "School",
+      "services": [
+        "Elementary school",
+        "Middle school",
+        "After-school"
+      ]
+    },
+    {
+      "id": "training-center",
+      "name": "Training center",
+      "schemaOrg": "EducationalOrganization",
+      "services": [
+        "Certificates",
+        "Workshops",
+        "Company training"
+      ]
+    },
+    {
+      "id": "preschool",
+      "name": "Preschool and child care",
+      "schemaOrg": "Preschool",
+      "services": [
+        "Toddlers",
+        "Kindergarten",
+        "Summer camp"
+      ]
+    }
+  ],
+  "modules": {
+    "recommended": [
+      "services",
+      "events",
+      "documents",
+      "careers",
+      "job-applications",
+      "projects",
+      "testimonials",
+      "team",
+      "certifications",
+      "faq",
+      "leads",
+      "quote-requests",
+      "seo",
+      "local-seo",
+      "redirects",
+      "media-optimization",
+      "security",
+      "search",
+      "accessibility-tools"
+    ],
+    "optional": [
+      "equipment",
+      "service-areas",
+      "multilingual",
+      "analytics",
+      "external-api"
+    ]
+  },
+  "fields": {
+    "service": [
+      {
+        "key": "degree",
+        "label": "Degree or certificate",
+        "type": "text"
+      },
+      {
+        "key": "credits",
+        "label": "Credits",
+        "type": "number"
+      },
+      {
+        "key": "format",
+        "label": "Format",
+        "type": "select",
+        "options": {
+          "campus": "On campus",
+          "online": "Online",
+          "evening": "In the evening"
+        }
+      },
+      {
+        "key": "tuition",
+        "label": "Tuition",
+        "type": "text"
+      }
+    ],
+    "team_member": [
+      {
+        "key": "department",
+        "label": "Department",
+        "type": "text"
+      }
+    ]
+  },
+  "designs": [
+    "education-quad",
+    "education-brightcampus",
+    "education-labwork",
+    "education-schoolhouse"
+  ],
+  "navigation": [
+    {
+      "label": "Programs",
+      "page": "services"
+    },
+    {
+      "label": "Research & projects",
+      "page": "projects"
+    },
+    {
+      "label": "Calendar",
+      "page": "events"
+    },
+    {
+      "label": "About",
+      "page": "about",
+      "children": [
+        {
+          "label": "Documents",
+          "page": "documents"
+        },
+        {
+          "label": "News",
+          "page": "news"
+        },
+        {
+          "label": "Jobs",
+          "page": "careers"
+        },
+        {
+          "label": "FAQ",
+          "page": "faq"
+        }
+      ]
+    },
+    {
+      "label": "Contact",
+      "page": "contact"
+    }
+  ],
+  "menus": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "description": "Main pages in one row, the rest under About.",
+      "items": [
+        {
+          "label": "Programs",
+          "page": "services"
+        },
+        {
+          "label": "Research & projects",
+          "page": "projects"
+        },
+        {
+          "label": "Calendar",
+          "page": "events"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "Documents",
+              "page": "documents"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            },
+            {
+              "label": "Jobs",
+              "page": "careers"
+            },
+            {
+              "label": "FAQ",
+              "page": "faq"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "mega",
+      "name": "Wide menu with services",
+      "description": "Services and other content open as a wide panel with live links to your content.",
+      "header": "mega",
+      "items": [
+        {
+          "label": "Programs",
+          "page": "services",
+          "source": "services"
+        },
+        {
+          "label": "Research & projects",
+          "page": "projects",
+          "source": "projects"
+        },
+        {
+          "label": "Calendar",
+          "page": "events"
+        },
+        {
+          "label": "About",
+          "page": "about",
+          "children": [
+            {
+              "label": "Documents",
+              "page": "documents"
+            },
+            {
+              "label": "News",
+              "page": "news"
+            },
+            {
+              "label": "Jobs",
+              "page": "careers"
+            },
+            {
+              "label": "FAQ",
+              "page": "faq"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    },
+    {
+      "id": "short",
+      "name": "Short menu",
+      "description": "Four links for one-page and campaign sites.",
+      "items": [
+        {
+          "label": "Programs",
+          "page": "services"
+        },
+        {
+          "label": "Research & projects",
+          "page": "projects"
+        },
+        {
+          "label": "About",
+          "page": "about"
+        },
+        {
+          "label": "Contact",
+          "page": "contact"
+        }
+      ]
+    }
+  ],
+  "chrome": {
+    "topText": "Applications are open",
+    "ctaLabel": "Request information",
+    "ctaPage": "quote",
+    "secondaryLabel": "Jobs",
+    "secondaryPage": "careers",
+    "footerHeading": "Come and see a class",
+    "footerText": "Degrees, evening classes and summer weeks."
+  },
+  "labels": {
+    "services": "Programs",
+    "moreServices": "More programs"
+  },
+  "quoteForm": {
+    "fields": [
+      "service",
+      "timeline"
+    ],
+    "labels": {
+      "service": "Which program?",
+      "timeline": "When would you like to start?",
+      "message": "What would you like to know?"
+    },
+    "timelines": [
+      "Next semester",
+      "Next year",
+      "Just looking around"
+    ],
+    "note": "Under 18? Please ask a parent or guardian to send this form.",
+    "submitLabel": "Send my request",
+    "steps": [
+      "Your plans",
+      "Start date",
+      "About you"
+    ],
+    "heading": "Request information"
+  },
+  "pages": [
+    {
+      "slug": "",
+      "title": "Home",
+      "layouts": [
+        {
+          "id": "quad",
+          "name": "Quad",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "College",
+                "heading": "Learn it here, use it anywhere",
+                "text": "A hundred-year-old campus with new ideas in every building.",
+                "primary": {
+                  "label": "Request information",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "Programs",
+                  "url": "/services/"
+                },
+                "actions": [
+                  {
+                    "label": "Visit campus",
+                    "icon": "pin",
+                    "url": "/events/"
+                  },
+                  {
+                    "label": "Apply now",
+                    "icon": "doc",
+                    "url": "/quote/"
+                  },
+                  {
+                    "label": "Costs and aid",
+                    "icon": "award",
+                    "url": "/faq/"
+                  }
+                ]
+              },
+              "media": {
+                "image": "education-campus"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Programs",
+                "heading": "Find what you want to be good at",
+                "intro": "Degrees, evening classes and summer weeks.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All programs",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "stats",
+              "props": {
+                "heading": "The school in numbers",
+                "background": "dark",
+                "items": [
+                  {
+                    "value": "4,200",
+                    "label": "students"
+                  },
+                  {
+                    "value": "62",
+                    "label": "programs"
+                  },
+                  {
+                    "value": "19:1",
+                    "label": "students per teacher"
+                  },
+                  {
+                    "value": "1924",
+                    "label": "teaching since"
+                  }
+                ],
+                "sample": true,
+                "text": "Replace these sample figures with ones you can back up."
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "About the school",
+                "heading": "A hundred years of raised hands",
+                "text": "Say what the school stands for and who it was founded for.\n\nName the accreditation with the body that granted it and a link to check it.",
+                "points": [
+                  "Small classes",
+                  "Advisers for every student",
+                  "A campus you can cross in ten minutes"
+                ],
+                "link": {
+                  "label": "About the school",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "education-lecture"
+              }
+            },
+            {
+              "component": "events-list",
+              "variant": "list",
+              "props": {
+                "eyebrow": "Calendar",
+                "heading": "Open days and deadlines",
+                "background": "surface",
+                "count": 4,
+                "link": {
+                  "label": "Full calendar",
+                  "url": "/events/"
+                }
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "eyebrow": "Research and projects",
+                "heading": "What our students are working on",
+                "count": 3,
+                "link": {
+                  "label": "All projects",
+                  "url": "/projects/"
+                }
+              }
+            },
+            {
+              "component": "testimonials",
+              "variant": "quote-large",
+              "props": {
+                "eyebrow": "Students",
+                "heading": "In their own words",
+                "background": "surface",
+                "count": 1
+              }
+            },
+            {
+              "component": "posts-list",
+              "props": {
+                "eyebrow": "News",
+                "heading": "Around campus",
+                "count": 4,
+                "link": {
+                  "label": "All news",
+                  "url": "/news/"
+                }
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Curious?",
+                "heading": "Come and see a class",
+                "text": "Tell us what interests you. An adviser will write back.",
+                "primary": {
+                  "label": "Request information",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              },
+              "media": {
+                "image": "education-campus"
+              }
+            }
+          ]
+        },
+        {
+          "id": "brightcampus",
+          "name": "Bright Campus",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Community college",
+                "heading": "Start where you are",
+                "text": "Day, evening and weekend classes for a first job or the next one.",
+                "primary": {
+                  "label": "Find a program",
+                  "url": "/services/"
+                },
+                "secondary": {
+                  "label": "Talk to an adviser",
+                  "url": "/quote/"
+                },
+                "actions": [
+                  {
+                    "label": "Costs and aid",
+                    "icon": "award",
+                    "url": "/faq/"
+                  },
+                  {
+                    "label": "Dates and forms",
+                    "icon": "calendar",
+                    "url": "/documents/"
+                  },
+                  {
+                    "label": "Visit us",
+                    "icon": "pin",
+                    "url": "/contact/"
+                  }
+                ],
+                "stats": [
+                  {
+                    "value": "4,200",
+                    "label": "students"
+                  },
+                  {
+                    "value": "62",
+                    "label": "programs"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "education-lecture",
+                "images": [
+                  "education-graduation"
+                ]
+              }
+            },
+            {
+              "component": "features",
+              "props": {
+                "eyebrow": "Start here",
+                "heading": "Who are you?",
+                "items": [
+                  {
+                    "title": "Future students",
+                    "text": "Programs, costs and how to apply.",
+                    "link": {
+                      "label": "See programs",
+                      "url": "/services/"
+                    }
+                  },
+                  {
+                    "title": "Current students",
+                    "text": "Dates, forms and people who help.",
+                    "link": {
+                      "label": "Dates and forms",
+                      "url": "/documents/"
+                    }
+                  },
+                  {
+                    "title": "Parents and partners",
+                    "text": "Visit, support or work with us.",
+                    "link": {
+                      "label": "Write to us",
+                      "url": "/contact/"
+                    }
+                  }
+                ]
+              },
+              "media": {
+                "items": [
+                  "education-campus",
+                  "education-lecture",
+                  "education-graduation"
+                ]
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Programs",
+                "heading": "Find what you want to be good at",
+                "intro": "Degrees, evening classes and summer weeks.",
+                "background": "surface",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All programs",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "eyebrow": "Admissions",
+                "heading": "How to apply",
+                "items": [
+                  {
+                    "title": "Request information",
+                    "text": "We send what fits your plans."
+                  },
+                  {
+                    "title": "Talk to an adviser",
+                    "text": "About programs, credits and costs."
+                  },
+                  {
+                    "title": "Send your application",
+                    "text": "Before the date on the calendar."
+                  },
+                  {
+                    "title": "Get an answer",
+                    "text": "By mail and email."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "eyebrow": "Why here",
+                "heading": "A place that knows your name",
+                "background": "dark",
+                "items": [
+                  {
+                    "icon": "users",
+                    "title": "Classes of twenty",
+                    "text": "Use your real average here."
+                  },
+                  {
+                    "icon": "award",
+                    "title": "Help with costs",
+                    "text": "Explain scholarships and deadlines in plain words."
+                  },
+                  {
+                    "icon": "home",
+                    "title": "Rooms on campus",
+                    "text": "Say who can get one and how."
+                  },
+                  {
+                    "icon": "target",
+                    "title": "Work after graduation",
+                    "text": "Show numbers only with their source."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "events-list",
+              "variant": "cards",
+              "props": {
+                "eyebrow": "Calendar",
+                "heading": "Open days and deadlines",
+                "count": 3,
+                "link": {
+                  "label": "Full calendar",
+                  "url": "/events/"
+                }
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Students",
+                "heading": "In their own words",
+                "background": "surface",
+                "count": 3
+              }
+            },
+            {
+              "component": "listing",
+              "variant": "rows",
+              "props": {
+                "eyebrow": "Documents",
+                "heading": "Calendars, forms and handbooks",
+                "contentType": "document",
+                "perPage": 4,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "All documents",
+                  "url": "/documents/"
+                }
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "Before you apply",
+                "background": "surface",
+                "count": 5
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Curious?",
+                "heading": "Come and see a class",
+                "text": "Tell us what interests you. An adviser will write back.",
+                "primary": {
+                  "label": "Request information",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "labwork",
+          "name": "Labwork",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Science and technology",
+                "heading": "Questions welcome after hours",
+                "text": "An institute where students get a key to the lab in their first year.",
+                "primary": {
+                  "label": "Explore programs",
+                  "url": "/services/"
+                },
+                "secondary": {
+                  "label": "Our research",
+                  "url": "/projects/"
+                },
+                "stats": [
+                  {
+                    "value": "4,200",
+                    "label": "students"
+                  },
+                  {
+                    "value": "62",
+                    "label": "programs"
+                  },
+                  {
+                    "value": "19:1",
+                    "label": "students per teacher"
+                  },
+                  {
+                    "value": "1924",
+                    "label": "teaching since"
+                  }
+                ],
+                "sample": true
+              },
+              "media": {
+                "image": "education-lab"
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "eyebrow": "Research and projects",
+                "heading": "What our students are working on",
+                "count": 4,
+                "link": {
+                  "label": "All projects",
+                  "url": "/projects/"
+                }
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "eyebrow": "Programs",
+                "heading": "Find what you want to be good at",
+                "intro": "Degrees, evening classes and summer weeks.",
+                "count": 6,
+                "showLink": true,
+                "link": {
+                  "label": "All programs",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "About the school",
+                "heading": "A hundred years of raised hands",
+                "text": "Say what the school stands for and who it was founded for.\n\nName the accreditation with the body that granted it and a link to check it.",
+                "background": "surface",
+                "points": [
+                  "Small classes",
+                  "Advisers for every student",
+                  "A campus you can cross in ten minutes"
+                ],
+                "link": {
+                  "label": "About the school",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "education-lab"
+              }
+            },
+            {
+              "component": "stats",
+              "props": {
+                "heading": "The school in numbers",
+                "items": [
+                  {
+                    "value": "4,200",
+                    "label": "students"
+                  },
+                  {
+                    "value": "62",
+                    "label": "programs"
+                  },
+                  {
+                    "value": "19:1",
+                    "label": "students per teacher"
+                  },
+                  {
+                    "value": "1924",
+                    "label": "teaching since"
+                  }
+                ],
+                "sample": true,
+                "text": "Replace these sample figures with ones you can back up."
+              }
+            },
+            {
+              "component": "team",
+              "props": {
+                "eyebrow": "Faculty",
+                "heading": "People you will learn from",
+                "background": "surface",
+                "count": 4
+              }
+            },
+            {
+              "component": "events-list",
+              "variant": "list",
+              "props": {
+                "eyebrow": "Calendar",
+                "heading": "Open days and deadlines",
+                "count": 4,
+                "link": {
+                  "label": "Full calendar",
+                  "url": "/events/"
+                }
+              }
+            },
+            {
+              "component": "posts-list",
+              "props": {
+                "eyebrow": "News",
+                "heading": "Around campus",
+                "count": 3,
+                "link": {
+                  "label": "All news",
+                  "url": "/news/"
+                }
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Curious?",
+                "heading": "Come and see a class",
+                "text": "Tell us what interests you. An adviser will write back.",
+                "primary": {
+                  "label": "Request information",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              },
+              "media": {
+                "image": "education-campus"
+              }
+            }
+          ]
+        },
+        {
+          "id": "schoolhouse",
+          "name": "Schoolhouse",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Private school, grades K to 8",
+                "heading": "Muddy shoes, sharp pencils",
+                "text": "A small school with a big yard, music every day and teachers who stay.",
+                "primary": {
+                  "label": "Visit the school",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "How we teach",
+                  "url": "/about/"
+                },
+                "highlights": [
+                  "Classes of sixteen",
+                  "Lunch cooked here",
+                  "After-school until six"
+                ]
+              },
+              "media": {
+                "image": "education-classroom"
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "eyebrow": "Why here",
+                "heading": "A place that knows your name",
+                "background": "surface",
+                "items": [
+                  {
+                    "icon": "users",
+                    "title": "Classes of twenty",
+                    "text": "Use your real average here."
+                  },
+                  {
+                    "icon": "award",
+                    "title": "Help with costs",
+                    "text": "Explain scholarships and deadlines in plain words."
+                  },
+                  {
+                    "icon": "home",
+                    "title": "Rooms on campus",
+                    "text": "Say who can get one and how."
+                  },
+                  {
+                    "icon": "target",
+                    "title": "Work after graduation",
+                    "text": "Show numbers only with their source."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "content-section",
+              "props": {
+                "eyebrow": "About the school",
+                "heading": "A hundred years of raised hands",
+                "text": "Say what the school stands for and who it was founded for.\n\nName the accreditation with the body that granted it and a link to check it.",
+                "points": [
+                  "Small classes",
+                  "Advisers for every student",
+                  "A campus you can cross in ten minutes"
+                ],
+                "link": {
+                  "label": "About the school",
+                  "url": "/about/"
+                }
+              },
+              "media": {
+                "image": "education-classroom"
+              }
+            },
+            {
+              "component": "features",
+              "variant": "split-list",
+              "props": {
+                "eyebrow": "How to join",
+                "heading": "From first question to first class",
+                "background": "surface",
+                "items": [
+                  {
+                    "title": "Ask",
+                    "text": "Tell us what you would like to study."
+                  },
+                  {
+                    "title": "Look around first",
+                    "text": "Walk around, sit in on a class, eat in the cafeteria."
+                  },
+                  {
+                    "title": "Apply",
+                    "text": "One form, your grades and a short letter."
+                  },
+                  {
+                    "title": "Begin",
+                    "text": "With a week to find your way around."
+                  }
+                ]
+              },
+              "media": {
+                "image": "education-graduation"
+              }
+            },
+            {
+              "component": "events-list",
+              "variant": "cards",
+              "props": {
+                "eyebrow": "Calendar",
+                "heading": "Open days and deadlines",
+                "count": 3,
+                "link": {
+                  "label": "Full calendar",
+                  "url": "/events/"
+                }
+              }
+            },
+            {
+              "component": "team",
+              "props": {
+                "eyebrow": "Faculty",
+                "heading": "People you will learn from",
+                "background": "surface",
+                "count": 4
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "eyebrow": "Students",
+                "heading": "In their own words",
+                "count": 3
+              }
+            },
+            {
+              "component": "listing",
+              "variant": "rows",
+              "props": {
+                "eyebrow": "Documents",
+                "heading": "Calendars, forms and handbooks",
+                "background": "surface",
+                "contentType": "document",
+                "perPage": 4,
+                "showSearch": false,
+                "showFilter": false,
+                "link": {
+                  "label": "All documents",
+                  "url": "/documents/"
+                }
+              }
+            },
+            {
+              "component": "faq",
+              "props": {
+                "eyebrow": "Questions",
+                "heading": "Before you apply",
+                "count": 5
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "eyebrow": "Curious?",
+                "heading": "Come and see a class",
+                "text": "Tell us what interests you. An adviser will write back.",
+                "primary": {
+                  "label": "Request information",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Find what you want to be good at",
+        "description": "Degrees, evening classes and summer weeks."
+      }
+    },
+    {
+      "slug": "services",
+      "title": "Programs",
+      "layouts": [
+        {
+          "id": "grid",
+          "name": "Services and process",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Find what you want to be good at",
+                "intro": "Degrees, evening classes and summer weeks.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "count": 24,
+                "showLink": true
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "heading": "How to apply",
+                "items": [
+                  {
+                    "title": "Request information",
+                    "text": "We send what fits your plans."
+                  },
+                  {
+                    "title": "Talk to an adviser",
+                    "text": "About programs, credits and costs."
+                  },
+                  {
+                    "title": "Send your application",
+                    "text": "Before the date on the calendar."
+                  },
+                  {
+                    "title": "Get an answer",
+                    "text": "By mail and email."
+                  }
+                ],
+                "background": "surface"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Come and see a class",
+                "primary": {
+                  "label": "Request information",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Find what you want to be good at",
+        "description": "Degrees, evening classes and summer weeks."
+      }
+    },
+    {
+      "slug": "projects",
+      "title": "Research & projects",
+      "layouts": [
+        {
+          "id": "portfolio",
+          "name": "Portfolio",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "What our students are working on",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "count": 24
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Come and see a class",
+                "primary": {
+                  "label": "Request information",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "What our students are working on",
+        "description": "Finished and current work with pictures and details."
+      }
+    },
+    {
+      "slug": "events",
+      "title": "Calendar",
+      "layouts": [
+        {
+          "id": "list",
+          "name": "Events by date",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Open days and deadlines",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "events-list",
+              "variant": "list",
+              "props": {
+                "count": 24
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Come and see a class",
+                "primary": {
+                  "label": "Request information",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Open days and deadlines",
+        "description": "Dates, times and places."
+      }
+    },
+    {
+      "slug": "documents",
+      "title": "Documents",
+      "layouts": [
+        {
+          "id": "list",
+          "name": "Documents with search",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Calendars, forms and handbooks",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "listing",
+              "variant": "rows",
+              "props": {
+                "contentType": "document",
+                "perPage": 24,
+                "showSearch": true,
+                "showFilter": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Calendars, forms and handbooks",
+        "description": "Files to read and download."
+      }
+    },
+    {
+      "slug": "about",
+      "title": "About",
+      "layouts": [
+        {
+          "id": "story",
+          "name": "Story and team",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "A hundred years of raised hands",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "content-section",
+              "variant": "image-right",
+              "props": {
+                "heading": "Our story",
+                "text": "Say what the school stands for and who it was founded for.\n\nName the accreditation with the body that granted it and a link to check it.",
+                "points": [
+                  "Small classes",
+                  "Advisers for every student",
+                  "A campus you can cross in ten minutes"
+                ]
+              },
+              "media": {
+                "image": "education-lecture"
+              }
+            },
+            {
+              "component": "features",
+              "variant": "icons",
+              "props": {
+                "heading": "A place that knows your name",
+                "items": [
+                  {
+                    "icon": "users",
+                    "title": "Classes of twenty",
+                    "text": "Use your real average here."
+                  },
+                  {
+                    "icon": "award",
+                    "title": "Help with costs",
+                    "text": "Explain scholarships and deadlines in plain words."
+                  },
+                  {
+                    "icon": "home",
+                    "title": "Rooms on campus",
+                    "text": "Say who can get one and how."
+                  },
+                  {
+                    "icon": "target",
+                    "title": "Work after graduation",
+                    "text": "Show numbers only with their source."
+                  }
+                ],
+                "background": "surface"
+              }
+            },
+            {
+              "component": "timeline",
+              "props": {
+                "heading": "How to apply",
+                "items": [
+                  {
+                    "title": "Request information",
+                    "text": "We send what fits your plans."
+                  },
+                  {
+                    "title": "Talk to an adviser",
+                    "text": "About programs, credits and costs."
+                  },
+                  {
+                    "title": "Send your application",
+                    "text": "Before the date on the calendar."
+                  },
+                  {
+                    "title": "Get an answer",
+                    "text": "By mail and email."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "team",
+              "props": {
+                "heading": "People you will learn from",
+                "background": "surface"
+              }
+            },
+            {
+              "component": "certifications",
+              "variant": "list",
+              "props": {
+                "heading": "Accreditation"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Come and see a class",
+                "primary": {
+                  "label": "Request information",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "A hundred years of raised hands",
+        "description": "Who we are and how we work."
+      }
+    },
+    {
+      "slug": "faq",
+      "title": "FAQ",
+      "layouts": [
+        {
+          "id": "accordion",
+          "name": "Accordion",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Before you apply",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "faq",
+              "variant": "accordion",
+              "props": {
+                "count": 30
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Still have a question?",
+                "primary": {
+                  "label": "Contact us",
+                  "url": "/contact/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Questions and answers",
+        "description": "Answers to common questions."
+      }
+    },
+    {
+      "slug": "news",
+      "title": "News",
+      "layouts": [
+        {
+          "id": "cards",
+          "name": "Cards",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Around campus",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "posts-list",
+              "variant": "cards",
+              "props": {
+                "count": 12
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "News and tips",
+        "description": "Articles and company news."
+      }
+    },
+    {
+      "slug": "careers",
+      "title": "Jobs",
+      "layouts": [
+        {
+          "id": "jobs",
+          "name": "Open jobs",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Teach or work with us",
+                "intro": "Open positions on campus.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "listing",
+              "variant": "rows",
+              "props": {
+                "contentType": "job",
+                "perPage": 20,
+                "showSearch": false,
+                "showFilter": false
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Nothing that fits today?",
+                "primary": {
+                  "label": "Write to us",
+                  "url": "/contact/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Teach or work with us",
+        "description": "Open positions on campus."
+      }
+    },
+    {
+      "slug": "contact",
+      "title": "Contact",
+      "layouts": [
+        {
+          "id": "split",
+          "name": "Form and details",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "split-with-info"
+            },
+            {
+              "component": "map",
+              "variant": "card"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "name": "Form, details and map",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "stacked"
+            },
+            {
+              "component": "business-info",
+              "variant": "card"
+            },
+            {
+              "component": "map",
+              "variant": "embed"
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Contact",
+        "description": "Phone, email, address and a contact form."
+      }
+    },
+    {
+      "slug": "quote",
+      "title": "Request information",
+      "layouts": [
+        {
+          "id": "form",
+          "name": "Form",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Ask us about studying here",
+                "intro": "Tell us what interests you. An adviser will write back.",
+                "background": "dark"
+              }
+            },
+            {
+              "component": "quote-form"
+            },
+            {
+              "component": "testimonials",
+              "variant": "cards",
+              "props": {
+                "count": 3,
+                "background": "surface"
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Request information",
+        "description": "Tell us what interests you. An adviser will write back."
+      }
+    }
+  ],
+  "conversionGoals": [
+    {
+      "id": "quote",
+      "label": "Request information",
+      "primary": true,
+      "component": "quote-form"
+    },
+    {
+      "id": "call",
+      "label": "Phone call",
+      "component": "cta"
+    },
+    {
+      "id": "contact",
+      "label": "Contact form",
+      "component": "contact-form"
+    },
+    {
+      "id": "application",
+      "label": "Job application",
+      "component": "listing"
+    }
+  ],
+  "seo": {
+    "titlePattern": "{title} | {site}",
+    "keywords": [
+      "college in {city}",
+      "evening classes {city}",
+      "private school {city}",
+      "degree programs {city}"
+    ],
+    "localLandingPages": false,
+    "urlStructure": {
+      "service": "/services/{slug}/",
+      "project": "/projects/{slug}/"
+    }
+  },
+  "structuredData": {
+    "organization": "EducationalOrganization",
+    "contentTypes": {
+      "service": "Service",
+      "faq": "FAQPage",
+      "project": "CreativeWork",
+      "testimonial": "Review",
+      "event": "Event",
+      "job": "JobPosting"
+    }
+  },
+  "integrations": [
+    {
+      "id": "search-console",
+      "name": "Google Search Console",
+      "purpose": "Site verification meta tag",
+      "status": "available"
+    },
+    {
+      "id": "webhooks",
+      "name": "Signed webhooks (Zapier, Make, own systems)",
+      "purpose": "Send every new lead to another tool",
+      "status": "available"
+    },
+    {
+      "id": "analytics",
+      "name": "Google Analytics 4, Tag Manager, Plausible",
+      "purpose": "Visits and conversions, after consent",
+      "status": "available"
+    },
+    {
+      "id": "google-business-profile",
+      "name": "Google Business Profile",
+      "purpose": "Reviews and map listing",
+      "status": "planned"
+    },
+    {
+      "id": "slate",
+      "name": "Slate, Salesforce Education",
+      "purpose": "Send requests to admissions",
+      "status": "planned"
+    },
+    {
+      "id": "sis",
+      "name": "Banner, Workday, PowerSchool",
+      "purpose": "Programs and dates from the student system",
+      "status": "planned"
+    }
+  ],
+  "demo": "demo/education.json"
+}

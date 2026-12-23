@@ -1,0 +1,121 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "professional-partner",
+  "version": "1.0.0",
+  "name": "Partner",
+  "description": "Friendly finance: indigo and coral in a tidy mosaic, made for insurance and planning.",
+  "scope": "industry",
+  "industry": "professional",
+  "homeLayout": "partner",
+  "picture": "professional-lobby",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#f7f7fc",
+        "surface": "#ffffff",
+        "text": "#1b1b3a",
+        "muted": "#5a5a7a",
+        "primary": "#4338ca",
+        "onPrimary": "#ffffff",
+        "accent": "#ff8f70",
+        "onAccent": "#1a0803",
+        "border": "#e1e1e5",
+        "deep": "#211f52",
+        "onDeep": "#ffffff",
+        "accentLight": "#ff8f70",
+        "card": "#ffffff"
+      },
+      "dark": {
+        "background": "#0f0e25",
+        "surface": "#201f34",
+        "text": "#f3f4f6",
+        "muted": "#aaaab3",
+        "primary": "#8780dd",
+        "onPrimary": "#111111",
+        "accent": "#ff8f70",
+        "onAccent": "#111111",
+        "border": "#3f3e50",
+        "deep": "#090816",
+        "onDeep": "#ffffff",
+        "card": "#201f34",
+        "accentLight": "#ff8f70"
+      }
+    },
+    "font": {
+      "heading": "plus-jakarta-sans",
+      "body": "dm-sans",
+      "baseSize": 16,
+      "scale": 1.27,
+      "headingWeight": 750,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "none",
+      "letterSpacing": -0.035,
+      "display": 1.12
+    },
+    "space": {
+      "unit": 4,
+      "section": "regular",
+      "container": 1320,
+      "gutter": 18
+    },
+    "radius": {
+      "small": 10,
+      "medium": 18,
+      "large": 26,
+      "button": "rounded"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "soft"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": true
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "elevated",
+    "headerSurface": "light",
+    "footerSurface": "brand",
+    "heroOverlay": "none",
+    "imageShape": "rounded",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "center",
+    "eyebrow": "pill",
+    "texture": "none",
+    "buttonStyle": "arrow"
+  },
+  "components": {
+    "site-header": "split-cta",
+    "hero": "bento",
+    "service-grid": "cards",
+    "project-portfolio": "grid",
+    "stats": "cards",
+    "testimonials": "cards",
+    "cta": "panel",
+    "content-section": "overlap",
+    "features": "icons",
+    "timeline": "steps",
+    "faq": "accordion",
+    "listing": "grid",
+    "posts-list": "cards",
+    "team": "cards",
+    "service-areas": "chips",
+    "quote-form": "steps",
+    "contact-form": "split-with-info",
+    "certifications": "logos",
+    "site-footer": "split-panel",
+    "entry-header": "band"
+  }
+}

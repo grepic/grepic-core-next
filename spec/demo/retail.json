@@ -1,0 +1,421 @@
+{
+  "version": "1.0.0",
+  "industry": "retail",
+  "notice": "Demo content for previews. Every item is marked as demo and the site shows a notice until it is removed. Sample reviews, certificates and figures are placeholders, not real claims.",
+  "items": [
+    {
+      "type": "service",
+      "title": "Gift wrapping",
+      "order": 1,
+      "content": "Paper, ribbon and a card in your words.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Paper, ribbon and a card in your words.",
+      "fields": {
+        "summary": "Paper, ribbon and a card in your words.",
+        "icon": "bag"
+      },
+      "terms": {
+        "service_category": [
+          "In the store"
+        ]
+      },
+      "media": "retail-bags"
+    },
+    {
+      "type": "service",
+      "title": "Orders for pickup",
+      "order": 2,
+      "content": "Call or write, we put it aside with your name on it.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Call or write, we put it aside with your name on it.",
+      "fields": {
+        "summary": "Call or write, we put it aside with your name on it.",
+        "icon": "box"
+      },
+      "terms": {
+        "service_category": [
+          "Orders"
+        ]
+      },
+      "media": "retail-counter"
+    },
+    {
+      "type": "service",
+      "title": "Alterations",
+      "order": 3,
+      "content": "Hems, buttons and a better fit within a week.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Hems, buttons and a better fit within a week.",
+      "fields": {
+        "summary": "Hems, buttons and a better fit within a week.",
+        "icon": "ruler"
+      },
+      "terms": {
+        "service_category": [
+          "In the store"
+        ]
+      },
+      "media": "retail-shop"
+    },
+    {
+      "type": "service",
+      "title": "Local delivery",
+      "order": 4,
+      "content": "In town, in the afternoon.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "In town, in the afternoon.",
+      "fields": {
+        "summary": "In town, in the afternoon.",
+        "icon": "truck"
+      },
+      "terms": {
+        "service_category": [
+          "Orders"
+        ]
+      },
+      "media": "retail-storefront"
+    },
+    {
+      "type": "service",
+      "title": "Shopping by appointment",
+      "order": 5,
+      "content": "The store for yourself before opening time.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "The store for yourself before opening time.",
+      "fields": {
+        "summary": "The store for yourself before opening time.",
+        "icon": "calendar"
+      },
+      "terms": {
+        "service_category": [
+          "In the store"
+        ]
+      },
+      "media": "retail-shop"
+    },
+    {
+      "type": "service",
+      "title": "Company gifts",
+      "order": 6,
+      "content": "Ten boxes or three hundred, packed by hand.\n\nThis is sample text. Describe what the service includes, how long it takes and what a customer should have ready.",
+      "excerpt": "Ten boxes or three hundred, packed by hand.",
+      "fields": {
+        "summary": "Ten boxes or three hundred, packed by hand.",
+        "icon": "users"
+      },
+      "terms": {
+        "service_category": [
+          "Orders"
+        ]
+      },
+      "media": "retail-products"
+    },
+    {
+      "type": "product",
+      "title": "Sample: soy candle",
+      "content": "A sample entry. Replace it with your own.",
+      "excerpt": "A sample entry. Replace it with your own.",
+      "fields": {
+        "availability": "InStock",
+        "price": "24",
+        "sku": "S-101",
+        "material": "Soy wax, cotton wick"
+      },
+      "terms": {
+        "product_category": [
+          "Home goods"
+        ]
+      },
+      "media": "retail-products"
+    },
+    {
+      "type": "product",
+      "title": "Sample: linen shirt",
+      "content": "A sample entry. Replace it with your own.",
+      "excerpt": "A sample entry. Replace it with your own.",
+      "fields": {
+        "availability": "InStock",
+        "price": "89",
+        "sku": "S-204",
+        "material": "Linen"
+      },
+      "terms": {
+        "product_category": [
+          "Clothes"
+        ]
+      },
+      "media": "retail-shop"
+    },
+    {
+      "type": "product",
+      "title": "Sample: gift box for two",
+      "content": "A sample entry. Replace it with your own.",
+      "excerpt": "A sample entry. Replace it with your own.",
+      "fields": {
+        "availability": "InStock",
+        "price": "48",
+        "sku": "S-310",
+        "material": "Soap, tea, chocolate"
+      },
+      "terms": {
+        "product_category": [
+          "Gifts"
+        ]
+      },
+      "media": "retail-bags"
+    },
+    {
+      "type": "product",
+      "title": "Sample: stoneware vase",
+      "content": "A sample entry. Replace it with your own.",
+      "excerpt": "A sample entry. Replace it with your own.",
+      "fields": {
+        "availability": "PreOrder",
+        "price": "36",
+        "sku": "S-118",
+        "material": "Stoneware"
+      },
+      "terms": {
+        "product_category": [
+          "Home goods"
+        ]
+      },
+      "media": "retail-counter"
+    },
+    {
+      "type": "product",
+      "title": "Sample: wool blanket",
+      "content": "A sample entry. Replace it with your own.",
+      "excerpt": "A sample entry. Replace it with your own.",
+      "fields": {
+        "availability": "InStock",
+        "price": "129",
+        "sku": "S-122",
+        "material": "Wool"
+      },
+      "terms": {
+        "product_category": [
+          "Home goods"
+        ]
+      },
+      "media": "retail-storefront"
+    },
+    {
+      "type": "product",
+      "title": "Sample: olive soap, set of three",
+      "content": "A sample entry. Replace it with your own.",
+      "excerpt": "A sample entry. Replace it with your own.",
+      "fields": {
+        "availability": "OutOfStock",
+        "price": "18",
+        "sku": "S-105",
+        "material": "Olive oil"
+      },
+      "terms": {
+        "product_category": [
+          "Home goods"
+        ]
+      },
+      "media": "retail-products"
+    },
+    {
+      "type": "event",
+      "title": "Sample event: late Thursday",
+      "content": "A sample event. Replace it with a real one and say who it is for.",
+      "fields": {
+        "start": "+7 days 18:00",
+        "venue": "The store"
+      },
+      "media": "retail-storefront"
+    },
+    {
+      "type": "event",
+      "title": "Sample event: candle workshop",
+      "content": "A sample event. Replace it with a real one and say who it is for.",
+      "fields": {
+        "start": "+20 days 17:00",
+        "venue": "Upstairs"
+      },
+      "media": "retail-products"
+    },
+    {
+      "type": "event",
+      "title": "Sample event: sample sale",
+      "content": "A sample event. Replace it with a real one and say who it is for.",
+      "fields": {
+        "start": "+45 days 10:00",
+        "venue": "The store"
+      },
+      "media": "retail-shop"
+    },
+    {
+      "type": "testimonial",
+      "title": "Sample review 1",
+      "content": "This is a sample review that shows the layout. Replace it with words from a real customer who agreed to be quoted.",
+      "fields": {
+        "author_name": "Sample customer 1",
+        "author_role": "Replace before launch",
+        "rating": "5",
+        "source": "direct",
+        "consent": "1"
+      }
+    },
+    {
+      "type": "testimonial",
+      "title": "Sample review 2",
+      "content": "A short sample. Real reviews work best when they name the job and the result.",
+      "fields": {
+        "author_name": "Sample customer 2",
+        "author_role": "Replace before launch",
+        "rating": "5",
+        "source": "direct",
+        "consent": "1"
+      }
+    },
+    {
+      "type": "testimonial",
+      "title": "Sample review 3",
+      "content": "Sample text in the length of a typical review, so you can see how the design handles two or three sentences. Replace it before launch.",
+      "fields": {
+        "author_name": "Sample customer 3",
+        "author_role": "Replace before launch",
+        "rating": "5",
+        "source": "direct",
+        "consent": "1"
+      }
+    },
+    {
+      "type": "testimonial",
+      "title": "Sample review 4",
+      "content": "One more sample review for the wall layout.",
+      "fields": {
+        "author_name": "Sample customer 4",
+        "author_role": "Replace before launch",
+        "rating": "5",
+        "source": "direct",
+        "consent": "1"
+      }
+    },
+    {
+      "type": "certification",
+      "title": "Sample: local business association",
+      "content": "Replace with your real document.",
+      "fields": {
+        "issuer": "Replace with the issuer",
+        "number": "SAMPLE"
+      }
+    },
+    {
+      "type": "certification",
+      "title": "Sample: fair trade label",
+      "content": "Replace with your real document.",
+      "fields": {
+        "issuer": "Replace with the issuer",
+        "number": "SAMPLE"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: owner",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Owner"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: operations lead",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Operations"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: customer contact",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Customer contact"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample: crew lead",
+      "content": "Two sentences about the person.",
+      "fields": {
+        "role": "Crew lead"
+      }
+    },
+    {
+      "type": "faq",
+      "title": "Can you check if something is in stock?",
+      "order": 1,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "How long do you hold an item?",
+      "order": 2,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "Can I return a gift?",
+      "order": 3,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "Do you ship?",
+      "order": 4,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "Do you sell gift cards?",
+      "order": 5,
+      "content": "A sample answer. Write two or three plain sentences: what you do, what it costs or how long it takes, and what the customer should do next.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "post",
+      "title": "How to wash wool without fear",
+      "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
+      "excerpt": "A sample article that shows the layout. Replace it with your own.",
+      "media": "retail-shop"
+    },
+    {
+      "type": "post",
+      "title": "A visit to the candle maker",
+      "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
+      "excerpt": "A sample article that shows the layout. Replace it with your own.",
+      "media": "retail-products"
+    },
+    {
+      "type": "post",
+      "title": "Five gifts under $30",
+      "content": "<p>A sample article that shows the layout. Replace it with your own news, tips or project stories.</p>",
+      "excerpt": "A sample article that shows the layout. Replace it with your own.",
+      "media": "retail-bags"
+    }
+  ]
+}

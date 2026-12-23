@@ -3,13 +3,80 @@
   "id": "restaurant-menus",
   "version": "1.0.0",
   "name": "Restaurant menus",
-  "description": "Menus with dishes, allergens, diets and prices.",
+  "description": "Menu with dishes and drinks: price, diet, allergens and calories, in sections the kitchen names. The menu only: no online orders.",
   "category": "content",
-  "status": "planned",
+  "status": "stable",
   "phase": 3,
   "platforms": {
-    "wordpress": "planned",
+    "wordpress": "implemented",
     "drupal": "planned",
     "next": "planned"
-  }
+  },
+  "contentTypes": [
+    {
+      "id": "menu_item",
+      "label": "Menu",
+      "singular": "Dish",
+      "slug": "menu",
+      "public": true,
+      "archive": true,
+      "icon": "food",
+      "schemaOrg": "MenuItem",
+      "supports": [
+        "title",
+        "editor",
+        "excerpt",
+        "thumbnail",
+        "page-attributes",
+        "revisions"
+      ],
+      "fields": [
+        {
+          "key": "price",
+          "label": "Price",
+          "type": "number",
+          "format": "money"
+        },
+        {
+          "key": "diet",
+          "label": "Diet",
+          "type": "select",
+          "options": {
+            "vegetarian": "Vegetarian",
+            "vegan": "Vegan",
+            "gluten-free": "Gluten-free"
+          },
+          "help": "Only what the kitchen can guarantee."
+        },
+        {
+          "key": "allergens",
+          "label": "Contains",
+          "type": "text",
+          "help": "For example: milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soy, sesame."
+        },
+        {
+          "key": "calories",
+          "label": "Calories",
+          "type": "number"
+        },
+        {
+          "key": "spicy",
+          "label": "Spicy",
+          "type": "checkbox"
+        }
+      ]
+    }
+  ],
+  "taxonomies": [
+    {
+      "id": "menu_section",
+      "label": "Menu sections",
+      "singular": "Menu section",
+      "contentTypes": [
+        "menu_item"
+      ],
+      "hierarchical": true,
+      "slug": "menu-section"
+    }
+  ]
 }

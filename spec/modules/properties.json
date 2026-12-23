@@ -41,17 +41,8 @@
         {
           "key": "price",
           "label": "Price",
-          "type": "number"
-        },
-        {
-          "key": "address",
-          "label": "Address",
-          "type": "text"
-        },
-        {
-          "key": "city",
-          "label": "City",
-          "type": "text"
+          "type": "number",
+          "format": "money"
         },
         {
           "key": "beds",
@@ -67,6 +58,16 @@
           "key": "area_sqft",
           "label": "Area (sq ft)",
           "type": "number"
+        },
+        {
+          "key": "address",
+          "label": "Address",
+          "type": "text"
+        },
+        {
+          "key": "city",
+          "label": "City",
+          "type": "text"
         },
         {
           "key": "status",

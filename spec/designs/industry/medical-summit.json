@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "medical-summit",
+  "version": "1.0.0",
+  "name": "Summit",
+  "description": "A medical center on one page: navy and sky, a wide building picture and doors to every department.",
+  "scope": "industry",
+  "industry": "medical",
+  "homeLayout": "summit",
+  "picture": "medical-clinic",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#ffffff",
+        "surface": "#eef4fa",
+        "text": "#0b2038",
+        "muted": "#48607a",
+        "primary": "#0e5a9c",
+        "onPrimary": "#ffffff",
+        "accent": "#4fc3f7",
+        "onAccent": "#111111",
+        "border": "#d0d8e1",
+        "deep": "#0a2747",
+        "onDeep": "#ffffff",
+        "accentLight": "#4fc3f7"
+      },
+      "dark": {
+        "background": "#041220",
+        "surface": "#162330",
+        "text": "#f3f4f6",
+        "muted": "#a7acb2",
+        "primary": "#5b8fbc",
+        "onPrimary": "#111111",
+        "accent": "#4fc3f7",
+        "onAccent": "#111111",
+        "border": "#37424d",
+        "deep": "#020b13",
+        "onDeep": "#ffffff",
+        "card": "#162330",
+        "accentLight": "#4fc3f7"
+      }
+    },
+    "font": {
+      "heading": "manrope",
+      "body": "inter",
+      "baseSize": 16,
+      "scale": 1.27,
+      "headingWeight": 750,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "none",
+      "letterSpacing": -0.03,
+      "display": 1.1
+    },
+    "space": {
+      "unit": 4,
+      "section": "regular",
+      "container": 1340,
+      "gutter": 20
+    },
+    "radius": {
+      "small": 4,
+      "medium": 6,
+      "large": 10,
+      "button": "rounded"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "outlined",
+    "headerSurface": "light",
+    "footerSurface": "dark",
+    "heroOverlay": "brand",
+    "imageShape": "square",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "split",
+    "eyebrow": "mono",
+    "texture": "none",
+    "buttonStyle": "arrow"
+  },
+  "components": {
+    "site-header": "mega",
+    "hero": "panel",
+    "service-grid": "tiles",
+    "project-portfolio": "list",
+    "stats": "split",
+    "testimonials": "quote-large",
+    "cta": "split",
+    "content-section": "wide",
+    "features": "panels",
+    "timeline": "vertical",
+    "faq": "two-column",
+    "listing": "table",
+    "posts-list": "feature",
+    "team": "compact",
+    "service-areas": "columns",
+    "quote-form": "steps",
+    "contact-form": "split-with-info",
+    "certifications": "list",
+    "site-footer": "directory",
+    "entry-header": "band"
+  }
+}

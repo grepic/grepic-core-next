@@ -1,0 +1,120 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "retail-popup",
+  "version": "1.0.0",
+  "name": "Pop-Up",
+  "description": "Gift wrap for a website: hot pink, sky and lime, big round pictures and a wink.",
+  "scope": "industry",
+  "industry": "retail",
+  "homeLayout": "popup",
+  "picture": "retail-bags",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#fffdfb",
+        "surface": "#fdeaf3",
+        "text": "#2b1030",
+        "muted": "#6b4a6e",
+        "primary": "#b81a6b",
+        "onPrimary": "#ffffff",
+        "accent": "#c6f04a",
+        "onAccent": "#111111",
+        "border": "#e2ceda",
+        "deep": "#3a1040",
+        "onDeep": "#ffffff",
+        "accentLight": "#c6f04a"
+      },
+      "dark": {
+        "background": "#1a071d",
+        "surface": "#2a182d",
+        "text": "#f3f4f6",
+        "muted": "#aea8b1",
+        "primary": "#cf639a",
+        "onPrimary": "#111111",
+        "accent": "#c6f04a",
+        "onAccent": "#111111",
+        "border": "#48384a",
+        "deep": "#100411",
+        "onDeep": "#ffffff",
+        "card": "#2a182d",
+        "accentLight": "#c6f04a"
+      }
+    },
+    "font": {
+      "heading": "outfit",
+      "body": "dm-sans",
+      "baseSize": 17,
+      "scale": 1.32,
+      "headingWeight": 700,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "none",
+      "letterSpacing": -0.04,
+      "display": 1.32
+    },
+    "space": {
+      "unit": 4,
+      "section": "regular",
+      "container": 1320,
+      "gutter": 18
+    },
+    "radius": {
+      "small": 20,
+      "medium": 30,
+      "large": 44,
+      "button": "pill"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 180,
+      "easing": "standard",
+      "hoverLift": true
+    },
+    "breakpoints": {
+      "tablet": 768,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "filled",
+    "headerSurface": "light",
+    "footerSurface": "brand",
+    "heroOverlay": "none",
+    "imageShape": "rounded",
+    "sectionDivider": "none",
+    "accentBar": false,
+    "colorScheme": "light",
+    "sectionHead": "center",
+    "eyebrow": "pill",
+    "texture": "dots",
+    "buttonStyle": "arrow"
+  },
+  "components": {
+    "site-header": "boxed",
+    "hero": "bento",
+    "service-grid": "bento",
+    "project-portfolio": "feature",
+    "stats": "cards",
+    "testimonials": "wall",
+    "cta": "panel",
+    "content-section": "overlap",
+    "features": "pictures",
+    "timeline": "steps",
+    "faq": "accordion",
+    "listing": "spec-cards",
+    "posts-list": "list",
+    "team": "cards",
+    "service-areas": "chips",
+    "quote-form": "steps",
+    "contact-form": "split-with-info",
+    "certifications": "logos",
+    "site-footer": "big-cta",
+    "entry-header": "band"
+  }
+}
