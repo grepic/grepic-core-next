@@ -1,0 +1,65 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "events",
+  "version": "1.0.0",
+  "name": "Events",
+  "description": "Events with start and end time, venue and registration link, listed by upcoming date.",
+  "category": "content",
+  "status": "stable",
+  "phase": 1,
+  "platforms": {
+    "wordpress": "implemented",
+    "drupal": "planned",
+    "next": "planned"
+  },
+  "contentTypes": [
+    {
+      "id": "event",
+      "label": "Events",
+      "singular": "Event",
+      "slug": "events",
+      "public": true,
+      "archive": true,
+      "supports": [
+        "title",
+        "editor",
+        "excerpt",
+        "thumbnail",
+        "revisions"
+      ],
+      "fields": [
+        {
+          "key": "start",
+          "label": "Starts",
+          "type": "datetime",
+          "required": true
+        },
+        {
+          "key": "end",
+          "label": "Ends",
+          "type": "datetime"
+        },
+        {
+          "key": "venue",
+          "label": "Venue",
+          "type": "text"
+        },
+        {
+          "key": "address",
+          "label": "Address",
+          "type": "text"
+        },
+        {
+          "key": "registration_url",
+          "label": "Registration link",
+          "type": "url"
+        }
+      ],
+      "schemaOrg": "Event",
+      "icon": "calendar-alt"
+    }
+  ],
+  "components": [
+    "events-list"
+  ]
+}

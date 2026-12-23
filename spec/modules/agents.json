@@ -1,0 +1,56 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "agents",
+  "version": "1.0.0",
+  "name": "Agents",
+  "description": "Real estate agents with title, licence, phone and email.",
+  "category": "content",
+  "status": "stable",
+  "phase": 1,
+  "platforms": {
+    "wordpress": "implemented",
+    "drupal": "planned",
+    "next": "planned"
+  },
+  "contentTypes": [
+    {
+      "id": "agent",
+      "label": "Agents",
+      "singular": "Agent",
+      "slug": "agents",
+      "public": true,
+      "archive": true,
+      "supports": [
+        "title",
+        "editor",
+        "excerpt",
+        "thumbnail",
+        "revisions"
+      ],
+      "fields": [
+        {
+          "key": "title",
+          "label": "Title",
+          "type": "text"
+        },
+        {
+          "key": "license",
+          "label": "Licence number",
+          "type": "text"
+        },
+        {
+          "key": "phone",
+          "label": "Phone",
+          "type": "tel"
+        },
+        {
+          "key": "email",
+          "label": "Email",
+          "type": "email"
+        }
+      ],
+      "schemaOrg": "RealEstateAgent",
+      "icon": "businessperson"
+    }
+  ]
+}

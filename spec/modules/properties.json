@@ -1,0 +1,99 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "properties",
+  "version": "1.0.0",
+  "name": "Properties",
+  "description": "Property listings for sale or rent with price, address, beds, baths, area and status.",
+  "category": "content",
+  "status": "stable",
+  "phase": 1,
+  "platforms": {
+    "wordpress": "implemented",
+    "drupal": "planned",
+    "next": "planned"
+  },
+  "contentTypes": [
+    {
+      "id": "property",
+      "label": "Properties",
+      "singular": "Property",
+      "slug": "properties",
+      "public": true,
+      "archive": true,
+      "supports": [
+        "title",
+        "editor",
+        "excerpt",
+        "thumbnail",
+        "revisions"
+      ],
+      "fields": [
+        {
+          "key": "listing_type",
+          "label": "Listing",
+          "type": "select",
+          "options": {
+            "sale": "For sale",
+            "rent": "For rent",
+            "lease": "For lease"
+          }
+        },
+        {
+          "key": "price",
+          "label": "Price",
+          "type": "number"
+        },
+        {
+          "key": "address",
+          "label": "Address",
+          "type": "text"
+        },
+        {
+          "key": "city",
+          "label": "City",
+          "type": "text"
+        },
+        {
+          "key": "beds",
+          "label": "Bedrooms",
+          "type": "number"
+        },
+        {
+          "key": "baths",
+          "label": "Bathrooms",
+          "type": "number"
+        },
+        {
+          "key": "area_sqft",
+          "label": "Area (sq ft)",
+          "type": "number"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "type": "select",
+          "options": {
+            "available": "Available",
+            "pending": "Pending",
+            "sold": "Sold",
+            "leased": "Leased"
+          }
+        }
+      ],
+      "schemaOrg": "Accommodation",
+      "icon": "building"
+    }
+  ],
+  "taxonomies": [
+    {
+      "id": "property_type",
+      "label": "Property types",
+      "singular": "Property type",
+      "contentTypes": [
+        "property"
+      ],
+      "hierarchical": true,
+      "slug": "property-type"
+    }
+  ]
+}

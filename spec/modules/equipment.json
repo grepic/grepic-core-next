@@ -1,0 +1,94 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "equipment",
+  "version": "1.0.0",
+  "name": "Equipment",
+  "description": "Equipment catalogue for rental or sale: make, model, year, capacity, day and week rates and spec sheets.",
+  "category": "content",
+  "status": "stable",
+  "phase": 1,
+  "platforms": {
+    "wordpress": "implemented",
+    "drupal": "planned",
+    "next": "planned"
+  },
+  "contentTypes": [
+    {
+      "id": "equipment",
+      "label": "Equipment",
+      "singular": "Equipment item",
+      "slug": "equipment",
+      "public": true,
+      "archive": true,
+      "supports": [
+        "title",
+        "editor",
+        "excerpt",
+        "thumbnail",
+        "revisions"
+      ],
+      "fields": [
+        {
+          "key": "make",
+          "label": "Make",
+          "type": "text"
+        },
+        {
+          "key": "model",
+          "label": "Model",
+          "type": "text"
+        },
+        {
+          "key": "year",
+          "label": "Year",
+          "type": "number"
+        },
+        {
+          "key": "capacity",
+          "label": "Capacity",
+          "type": "text"
+        },
+        {
+          "key": "availability",
+          "label": "Availability",
+          "type": "select",
+          "options": {
+            "rent": "For rent",
+            "sale": "For sale",
+            "both": "Rent or buy",
+            "service": "Used on our jobs"
+          }
+        },
+        {
+          "key": "rate_day",
+          "label": "Day rate",
+          "type": "number"
+        },
+        {
+          "key": "rate_week",
+          "label": "Week rate",
+          "type": "number"
+        },
+        {
+          "key": "spec_sheet",
+          "label": "Spec sheet",
+          "type": "attachment"
+        }
+      ],
+      "schemaOrg": "Product",
+      "icon": "hammer"
+    }
+  ],
+  "taxonomies": [
+    {
+      "id": "equipment_category",
+      "label": "Equipment categories",
+      "singular": "Equipment category",
+      "contentTypes": [
+        "equipment"
+      ],
+      "hierarchical": true,
+      "slug": "equipment-category"
+    }
+  ]
+}

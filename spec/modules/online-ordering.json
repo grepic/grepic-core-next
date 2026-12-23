@@ -1,0 +1,15 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "online-ordering",
+  "version": "1.0.0",
+  "name": "Online ordering",
+  "description": "Food ordering for pickup or delivery, or links to delivery platforms.",
+  "category": "commerce",
+  "status": "planned",
+  "phase": 3,
+  "platforms": {
+    "wordpress": "planned",
+    "drupal": "planned",
+    "next": "planned"
+  }
+}

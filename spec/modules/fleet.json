@@ -1,0 +1,73 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "fleet",
+  "version": "1.0.0",
+  "name": "Fleet",
+  "description": "Vehicles and trucks with type, capacity, count and features for transport and logistics companies.",
+  "category": "content",
+  "status": "stable",
+  "phase": 1,
+  "platforms": {
+    "wordpress": "implemented",
+    "drupal": "planned",
+    "next": "planned"
+  },
+  "contentTypes": [
+    {
+      "id": "vehicle",
+      "label": "Fleet",
+      "singular": "Vehicle",
+      "slug": "fleet",
+      "public": true,
+      "archive": true,
+      "supports": [
+        "title",
+        "editor",
+        "excerpt",
+        "thumbnail",
+        "revisions"
+      ],
+      "fields": [
+        {
+          "key": "vehicle_type",
+          "label": "Vehicle type",
+          "type": "text"
+        },
+        {
+          "key": "capacity",
+          "label": "Capacity",
+          "type": "text"
+        },
+        {
+          "key": "count",
+          "label": "How many we run",
+          "type": "number"
+        },
+        {
+          "key": "year",
+          "label": "Model year",
+          "type": "number"
+        },
+        {
+          "key": "features",
+          "label": "Features",
+          "type": "textarea"
+        }
+      ],
+      "schemaOrg": "Vehicle",
+      "icon": "car"
+    }
+  ],
+  "taxonomies": [
+    {
+      "id": "vehicle_class",
+      "label": "Vehicle classes",
+      "singular": "Vehicle class",
+      "contentTypes": [
+        "vehicle"
+      ],
+      "hierarchical": true,
+      "slug": "vehicle-class"
+    }
+  ]
+}

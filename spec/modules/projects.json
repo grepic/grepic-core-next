@@ -1,0 +1,94 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "projects",
+  "version": "1.0.0",
+  "name": "Projects",
+  "description": "Portfolio of finished work with location, completion date, before and after photos and a gallery.",
+  "category": "content",
+  "status": "stable",
+  "phase": 1,
+  "platforms": {
+    "wordpress": "implemented",
+    "drupal": "planned",
+    "next": "planned"
+  },
+  "contentTypes": [
+    {
+      "id": "project",
+      "label": "Projects",
+      "singular": "Project",
+      "slug": "projects",
+      "public": true,
+      "archive": true,
+      "supports": [
+        "title",
+        "editor",
+        "excerpt",
+        "thumbnail",
+        "revisions"
+      ],
+      "fields": [
+        {
+          "key": "location",
+          "label": "Location",
+          "type": "text"
+        },
+        {
+          "key": "completed",
+          "label": "Completed on",
+          "type": "date"
+        },
+        {
+          "key": "project_value",
+          "label": "Project size or value",
+          "type": "text",
+          "help": "Only figures the client agreed to publish."
+        },
+        {
+          "key": "client",
+          "label": "Client",
+          "type": "text",
+          "help": "Leave empty unless the client agreed to be named."
+        },
+        {
+          "key": "duration",
+          "label": "Duration",
+          "type": "text"
+        },
+        {
+          "key": "before_image",
+          "label": "Before photo",
+          "type": "attachment"
+        },
+        {
+          "key": "after_image",
+          "label": "After photo",
+          "type": "attachment"
+        },
+        {
+          "key": "gallery",
+          "label": "Gallery",
+          "type": "attachments"
+        }
+      ],
+      "schemaOrg": "CreativeWork",
+      "icon": "portfolio"
+    }
+  ],
+  "taxonomies": [
+    {
+      "id": "project_type",
+      "label": "Project types",
+      "singular": "Project type",
+      "contentTypes": [
+        "project"
+      ],
+      "hierarchical": true,
+      "slug": "project-type"
+    }
+  ],
+  "components": [
+    "project-portfolio",
+    "before-after"
+  ]
+}

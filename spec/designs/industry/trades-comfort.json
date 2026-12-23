@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "trades-comfort",
+  "version": "1.0.0",
+  "name": "Comfort",
+  "description": "Fresh sky blue and warm orange with soft cards for heating, cooling and home comfort companies.",
+  "scope": "industry",
+  "industry": "trades",
+  "extends": "clean",
+  "tokens": {
+    "color": {
+      "light": {
+        "primary": "#0369a1",
+        "accent": "#c2410c"
+      }
+    },
+    "font": {
+      "heading": "jost"
+    }
+  },
+  "components": {
+    "service-grid": "cards",
+    "testimonials": "cards"
+  }
+}

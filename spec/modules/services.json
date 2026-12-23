@@ -1,0 +1,104 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "services",
+  "version": "1.0.0",
+  "name": "Services",
+  "description": "Service catalogue: each service has its own page, summary, starting price and icon, grouped by category.",
+  "category": "content",
+  "status": "stable",
+  "phase": 1,
+  "platforms": {
+    "wordpress": "implemented",
+    "drupal": "planned",
+    "next": "planned"
+  },
+  "contentTypes": [
+    {
+      "id": "service",
+      "label": "Services",
+      "singular": "Service",
+      "slug": "services",
+      "public": true,
+      "archive": true,
+      "supports": [
+        "title",
+        "editor",
+        "excerpt",
+        "thumbnail",
+        "revisions",
+        "page-attributes"
+      ],
+      "fields": [
+        {
+          "key": "summary",
+          "label": "Short summary",
+          "type": "textarea",
+          "help": "One or two sentences shown on cards."
+        },
+        {
+          "key": "price_from",
+          "label": "Price from",
+          "type": "number"
+        },
+        {
+          "key": "price_unit",
+          "label": "Price unit",
+          "type": "text",
+          "help": "For example: per hour, per project."
+        },
+        {
+          "key": "duration",
+          "label": "Typical duration",
+          "type": "text"
+        },
+        {
+          "key": "icon",
+          "label": "Icon",
+          "type": "select",
+          "options": {
+            "wrench": "Wrench",
+            "hammer": "Hammer",
+            "bolt": "Bolt",
+            "drop": "Drop",
+            "flame": "Flame",
+            "snow": "Snowflake",
+            "home": "House",
+            "truck": "Truck",
+            "shield": "Shield",
+            "leaf": "Leaf",
+            "gear": "Gear",
+            "phone": "Phone",
+            "star": "Star",
+            "check": "Check",
+            "clock": "Clock",
+            "ruler": "Ruler",
+            "hardhat": "Hard hat",
+            "paint": "Paint roller"
+          }
+        },
+        {
+          "key": "emergency",
+          "label": "Available as emergency service",
+          "type": "checkbox"
+        }
+      ],
+      "schemaOrg": "Service",
+      "icon": "hammer"
+    }
+  ],
+  "taxonomies": [
+    {
+      "id": "service_category",
+      "label": "Service categories",
+      "singular": "Service category",
+      "contentTypes": [
+        "service"
+      ],
+      "hierarchical": true,
+      "slug": "service-category"
+    }
+  ],
+  "components": [
+    "service-grid"
+  ]
+}

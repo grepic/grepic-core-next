@@ -1,0 +1,65 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "certifications",
+  "version": "1.0.0",
+  "name": "Certifications",
+  "description": "Licences, insurance, memberships and awards with issuer, number, expiry and a verification link; expired items hide themselves.",
+  "category": "engagement",
+  "status": "stable",
+  "phase": 1,
+  "platforms": {
+    "wordpress": "implemented",
+    "drupal": "planned",
+    "next": "planned"
+  },
+  "contentTypes": [
+    {
+      "id": "certification",
+      "label": "Certifications",
+      "singular": "Certification",
+      "slug": "certifications",
+      "public": false,
+      "archive": false,
+      "supports": [
+        "title",
+        "editor",
+        "thumbnail",
+        "revisions"
+      ],
+      "fields": [
+        {
+          "key": "issuer",
+          "label": "Issued by",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "number",
+          "label": "Number",
+          "type": "text"
+        },
+        {
+          "key": "valid_until",
+          "label": "Valid until",
+          "type": "date",
+          "help": "Hidden from the site after this date."
+        },
+        {
+          "key": "verify_url",
+          "label": "Where to verify it",
+          "type": "url"
+        },
+        {
+          "key": "logo",
+          "label": "Logo",
+          "type": "attachment"
+        }
+      ],
+      "schemaOrg": "EducationalOccupationalCredential",
+      "icon": "awards"
+    }
+  ],
+  "components": [
+    "certifications"
+  ]
+}

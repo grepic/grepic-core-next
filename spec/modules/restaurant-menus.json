@@ -1,0 +1,15 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "restaurant-menus",
+  "version": "1.0.0",
+  "name": "Restaurant menus",
+  "description": "Menus with dishes, allergens, diets and prices.",
+  "category": "content",
+  "status": "planned",
+  "phase": 3,
+  "platforms": {
+    "wordpress": "planned",
+    "drupal": "planned",
+    "next": "planned"
+  }
+}

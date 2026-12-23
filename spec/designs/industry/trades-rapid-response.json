@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "trades-rapid-response",
+  "version": "1.0.0",
+  "name": "Rapid Response",
+  "description": "Emergency red, call button in the header and an emergency strip for 24/7 plumbing, HVAC and electrical.",
+  "scope": "industry",
+  "industry": "trades",
+  "extends": "solid",
+  "tokens": {
+    "color": {
+      "light": {
+        "primary": "#b91c1c",
+        "accent": "#111827",
+        "onAccent": "#fecaca"
+      },
+      "dark": {
+        "primary": "#f87171",
+        "accent": "#fca5a5"
+      }
+    }
+  },
+  "style": {
+    "headerSurface": "brand",
+    "sectionDivider": "none"
+  },
+  "components": {
+    "hero": "split",
+    "service-grid": "icon-list"
+  }
+}

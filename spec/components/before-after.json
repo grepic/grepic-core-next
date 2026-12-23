@@ -1,0 +1,71 @@
+{
+  "$schema": "../schemas/component.schema.json",
+  "id": "before-after",
+  "version": "1.0.0",
+  "name": "Before and after",
+  "description": "Before and after pictures, as a slider or side by side.",
+  "category": "media",
+  "variants": [
+    {
+      "id": "slider",
+      "name": "Slider",
+      "description": "Range control reveals the after picture",
+      "script": true
+    },
+    {
+      "id": "side-by-side",
+      "name": "Side by side"
+    }
+  ],
+  "props": {
+    "type": "object",
+    "properties": {
+      "heading": {
+        "type": "string",
+        "maxLength": 160
+      },
+      "intro": {
+        "type": "string",
+        "maxLength": 600
+      },
+      "background": {
+        "type": "string",
+        "enum": [
+          "default",
+          "surface",
+          "primary",
+          "dark"
+        ],
+        "default": "default"
+      },
+      "anchor": {
+        "type": "string",
+        "pattern": "^([a-z][a-z0-9-]{0,40})?$"
+      },
+      "before": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "after": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "project": {
+        "type": "integer",
+        "minimum": 0,
+        "description": "Project id: use its before and after photos"
+      },
+      "caption": {
+        "type": "string",
+        "maxLength": 200
+      }
+    }
+  },
+  "source": {
+    "kind": "none"
+  },
+  "a11y": [
+    "Slider is a native range input with a label",
+    "Both pictures keep alt text"
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "careers",
+  "version": "1.0.0",
+  "name": "Careers",
+  "description": "Job openings with employment type, pay range, closing date and JobPosting structured data.",
+  "category": "content",
+  "status": "stable",
+  "phase": 1,
+  "platforms": {
+    "wordpress": "implemented",
+    "drupal": "planned",
+    "next": "planned"
+  },
+  "contentTypes": [
+    {
+      "id": "job",
+      "label": "Careers",
+      "singular": "Job",
+      "slug": "careers",
+      "public": true,
+      "archive": true,
+      "supports": [
+        "title",
+        "editor",
+        "excerpt",
+        "thumbnail",
+        "revisions"
+      ],
+      "fields": [
+        {
+          "key": "employment_type",
+          "label": "Employment type",
+          "type": "select",
+          "options": {
+            "FULL_TIME": "Full time",
+            "PART_TIME": "Part time",
+            "CONTRACTOR": "Contractor",
+            "TEMPORARY": "Temporary",
+            "INTERN": "Internship",
+            "SEASONAL": "Seasonal"
+          }
+        },
+        {
+          "key": "location",
+          "label": "Location",
+          "type": "text"
+        },
+        {
+          "key": "remote",
+          "label": "Remote possible",
+          "type": "checkbox"
+        },
+        {
+          "key": "salary_min",
+          "label": "Pay from",
+          "type": "number"
+        },
+        {
+          "key": "salary_max",
+          "label": "Pay to",
+          "type": "number"
+        },
+        {
+          "key": "salary_unit",
+          "label": "Pay per",
+          "type": "select",
+          "options": {
+            "HOUR": "Hour",
+            "WEEK": "Week",
+            "MONTH": "Month",
+            "YEAR": "Year"
+          }
+        },
+        {
+          "key": "closing_date",
+          "label": "Applications close",
+          "type": "date",
+          "help": "Hidden from the list after this date."
+        },
+        {
+          "key": "apply_url",
+          "label": "Apply link or email",
+          "type": "text"
+        }
+      ],
+      "schemaOrg": "JobPosting",
+      "icon": "id"
+    }
+  ]
+}

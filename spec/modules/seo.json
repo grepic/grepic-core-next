@@ -1,0 +1,38 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "seo",
+  "version": "1.0.0",
+  "name": "SEO basics",
+  "description": "Editable title and description, canonical link, Open Graph tags, noindex switch, search engine verification and default titles from a pattern.",
+  "category": "seo",
+  "status": "stable",
+  "phase": 1,
+  "platforms": {
+    "wordpress": "implemented",
+    "drupal": "planned",
+    "next": "planned"
+  },
+  "settings": {
+    "type": "object",
+    "properties": {
+      "titlePattern": {
+        "type": "string",
+        "default": "{title} | {site}"
+      },
+      "defaultDescription": {
+        "type": "string",
+        "maxLength": 300,
+        "default": ""
+      },
+      "verification": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9_\\-]{0,100}$",
+        "default": ""
+      },
+      "noindexSite": {
+        "type": "boolean",
+        "default": false
+      }
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "testimonials",
+  "version": "1.0.0",
+  "name": "Testimonials",
+  "description": "Client testimonials that appear only after the client gave consent; rating and source are recorded, nothing is generated.",
+  "category": "engagement",
+  "status": "stable",
+  "phase": 1,
+  "platforms": {
+    "wordpress": "implemented",
+    "drupal": "planned",
+    "next": "planned"
+  },
+  "contentTypes": [
+    {
+      "id": "testimonial",
+      "label": "Testimonials",
+      "singular": "Testimonial",
+      "slug": "testimonials",
+      "public": false,
+      "archive": false,
+      "supports": [
+        "title",
+        "editor",
+        "thumbnail",
+        "revisions"
+      ],
+      "fields": [
+        {
+          "key": "author_name",
+          "label": "Client name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "author_role",
+          "label": "Role or location",
+          "type": "text"
+        },
+        {
+          "key": "company",
+          "label": "Company",
+          "type": "text"
+        },
+        {
+          "key": "rating",
+          "label": "Rating (1 to 5)",
+          "type": "number"
+        },
+        {
+          "key": "source",
+          "label": "Where it was given",
+          "type": "select",
+          "options": {
+            "direct": "Directly to us",
+            "google": "Google",
+            "facebook": "Facebook",
+            "other": "Other"
+          }
+        },
+        {
+          "key": "source_url",
+          "label": "Link to the original",
+          "type": "url"
+        },
+        {
+          "key": "consent",
+          "label": "The client agreed to publish this",
+          "type": "checkbox",
+          "required": true,
+          "help": "Testimonials without consent are never shown."
+        },
+        {
+          "key": "given_on",
+          "label": "Given on",
+          "type": "date"
+        }
+      ],
+      "schemaOrg": "Review",
+      "icon": "format-quote"
+    }
+  ],
+  "components": [
+    "testimonials"
+  ]
+}

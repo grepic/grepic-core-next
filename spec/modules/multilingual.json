@@ -1,0 +1,15 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "multilingual",
+  "version": "1.0.0",
+  "name": "Multilingual content",
+  "description": "Translated content and language switching.",
+  "category": "platform",
+  "status": "planned",
+  "phase": 3,
+  "platforms": {
+    "wordpress": "planned",
+    "drupal": "planned",
+    "next": "planned"
+  }
+}

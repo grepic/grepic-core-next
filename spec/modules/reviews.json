@@ -1,0 +1,15 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "reviews",
+  "version": "1.0.0",
+  "name": "Reviews",
+  "description": "Import and display of verified third-party reviews (for example Google Business Profile).",
+  "category": "engagement",
+  "status": "planned",
+  "phase": 2,
+  "platforms": {
+    "wordpress": "planned",
+    "drupal": "planned",
+    "next": "planned"
+  }
+}

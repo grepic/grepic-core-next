@@ -1,0 +1,94 @@
+{
+  "$schema": "../schemas/component.schema.json",
+  "id": "cta",
+  "version": "1.0.0",
+  "name": "Call to action",
+  "description": "A short pitch with one or two buttons.",
+  "category": "conversion",
+  "variants": [
+    {
+      "id": "band",
+      "name": "Full-width band"
+    },
+    {
+      "id": "card",
+      "name": "Card"
+    },
+    {
+      "id": "split",
+      "name": "Text and buttons side by side"
+    }
+  ],
+  "props": {
+    "type": "object",
+    "properties": {
+      "heading": {
+        "type": "string",
+        "maxLength": 160
+      },
+      "intro": {
+        "type": "string",
+        "maxLength": 600
+      },
+      "background": {
+        "type": "string",
+        "enum": [
+          "default",
+          "surface",
+          "primary",
+          "dark"
+        ],
+        "default": "default"
+      },
+      "anchor": {
+        "type": "string",
+        "pattern": "^([a-z][a-z0-9-]{0,40})?$"
+      },
+      "text": {
+        "type": "string",
+        "maxLength": 300
+      },
+      "primary": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "label": {
+            "type": "string",
+            "maxLength": 60
+          },
+          "url": {
+            "type": "string",
+            "maxLength": 500
+          }
+        }
+      },
+      "secondary": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "label": {
+            "type": "string",
+            "maxLength": 60
+          },
+          "url": {
+            "type": "string",
+            "maxLength": 500
+          }
+        }
+      },
+      "showPhone": {
+        "type": "boolean",
+        "default": false
+      }
+    },
+    "required": [
+      "heading"
+    ]
+  },
+  "source": {
+    "kind": "none"
+  },
+  "a11y": [
+    "Buttons are links with descriptive text"
+  ]
+}

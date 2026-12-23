@@ -1,0 +1,98 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "industrial",
+  "version": "1.0.0",
+  "name": "Industrial",
+  "description": "Dark by default, technical type, angled pictures, filled tiles and a mega menu. For industrial, heavy equipment and logistics.",
+  "scope": "global",
+  "family": "grid",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#f4f4f5",
+        "surface": "#ffffff",
+        "text": "#18181b",
+        "muted": "#52525b",
+        "primary": "#b93c0a",
+        "onPrimary": "#ffffff",
+        "accent": "#18181b",
+        "onAccent": "#facc15",
+        "border": "#d4d4d8"
+      },
+      "dark": {
+        "background": "#0c0c0e",
+        "surface": "#17171a",
+        "text": "#fafafa",
+        "muted": "#a1a1aa",
+        "primary": "#fb923c",
+        "onPrimary": "#0c0c0e",
+        "accent": "#facc15",
+        "onAccent": "#0c0c0e",
+        "border": "#2a2a30"
+      }
+    },
+    "font": {
+      "heading": "space-grotesk",
+      "body": "ibm-plex-sans",
+      "baseSize": 16,
+      "scale": 1.3,
+      "headingWeight": 700,
+      "bodyWeight": 400,
+      "lineHeight": 1.6,
+      "headingCase": "none",
+      "letterSpacing": 0
+    },
+    "space": {
+      "unit": 4,
+      "section": "compact",
+      "container": 1320,
+      "gutter": 20
+    },
+    "radius": {
+      "small": 0,
+      "medium": 2,
+      "large": 4,
+      "button": "square"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "strong"
+    },
+    "motion": {
+      "duration": 140,
+      "easing": "snappy",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 760,
+      "desktop": 1140
+    }
+  },
+  "style": {
+    "card": "filled",
+    "headerSurface": "dark",
+    "footerSurface": "dark",
+    "heroOverlay": "brand",
+    "imageShape": "angled",
+    "sectionDivider": "angle",
+    "accentBar": true,
+    "colorScheme": "dark"
+  },
+  "components": {
+    "site-header": "mega",
+    "hero": "full-bleed",
+    "service-grid": "tiles",
+    "project-portfolio": "grid",
+    "testimonials": "cards",
+    "stats": "cards",
+    "cta": "band",
+    "faq": "accordion",
+    "contact-form": "split-with-info",
+    "site-footer": "big-cta",
+    "team": "compact",
+    "content-section": "image-left"
+  }
+}

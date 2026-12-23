@@ -1,0 +1,15 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "payments",
+  "version": "1.0.0",
+  "name": "Payments",
+  "description": "Online payments through a payment provider with a compliant setup.",
+  "category": "commerce",
+  "status": "planned",
+  "phase": 3,
+  "platforms": {
+    "wordpress": "planned",
+    "drupal": "planned",
+    "next": "planned"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "job-applications",
+  "version": "1.0.0",
+  "name": "Job applications",
+  "description": "Online job applications with CV upload, linked to a job opening.",
+  "category": "leads",
+  "status": "planned",
+  "phase": 2,
+  "platforms": {
+    "wordpress": "planned",
+    "drupal": "planned",
+    "next": "planned"
+  }
+}

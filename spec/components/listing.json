@@ -1,0 +1,84 @@
+{
+  "$schema": "../schemas/component.schema.json",
+  "id": "listing",
+  "version": "1.0.0",
+  "name": "Catalogue with search and filters",
+  "description": "Searchable, filterable catalogue for any listing module: equipment, fleet, products, properties, documents, careers.",
+  "category": "listing",
+  "variants": [
+    {
+      "id": "grid",
+      "name": "Grid of cards"
+    },
+    {
+      "id": "table",
+      "name": "Table"
+    }
+  ],
+  "props": {
+    "type": "object",
+    "properties": {
+      "heading": {
+        "type": "string",
+        "maxLength": 160
+      },
+      "intro": {
+        "type": "string",
+        "maxLength": 600
+      },
+      "background": {
+        "type": "string",
+        "enum": [
+          "default",
+          "surface",
+          "primary",
+          "dark"
+        ],
+        "default": "default"
+      },
+      "anchor": {
+        "type": "string",
+        "pattern": "^([a-z][a-z0-9-]{0,40})?$"
+      },
+      "contentType": {
+        "type": "string",
+        "enum": [
+          "equipment",
+          "vehicle",
+          "product",
+          "property",
+          "document",
+          "job",
+          "service",
+          "project",
+          "agent",
+          "event"
+        ]
+      },
+      "perPage": {
+        "type": "integer",
+        "minimum": 3,
+        "maximum": 48,
+        "default": 12
+      },
+      "showSearch": {
+        "type": "boolean",
+        "default": true
+      },
+      "showFilter": {
+        "type": "boolean",
+        "default": true
+      }
+    },
+    "required": [
+      "contentType"
+    ]
+  },
+  "source": {
+    "kind": "contentType"
+  },
+  "a11y": [
+    "Filters are a GET form with labels, results update on submit",
+    "Result count is announced"
+  ]
+}

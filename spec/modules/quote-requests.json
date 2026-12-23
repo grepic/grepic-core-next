@@ -1,0 +1,22 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "quote-requests",
+  "version": "1.0.0",
+  "name": "Quote requests",
+  "description": "Quote request form with service, project address, budget and timeline, saved as leads.",
+  "category": "leads",
+  "status": "stable",
+  "phase": 1,
+  "platforms": {
+    "wordpress": "implemented",
+    "drupal": "planned",
+    "next": "planned"
+  },
+  "requires": [
+    "leads@^1.0",
+    "services@^1.0"
+  ],
+  "components": [
+    "quote-form"
+  ]
+}

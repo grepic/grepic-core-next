@@ -1,0 +1,57 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "documents",
+  "version": "1.0.0",
+  "name": "Documents",
+  "description": "Document library: brochures, forms, warranties and spec sheets as files with a date and category.",
+  "category": "content",
+  "status": "stable",
+  "phase": 1,
+  "platforms": {
+    "wordpress": "implemented",
+    "drupal": "planned",
+    "next": "planned"
+  },
+  "contentTypes": [
+    {
+      "id": "document",
+      "label": "Documents",
+      "singular": "Document",
+      "slug": "documents",
+      "public": true,
+      "archive": true,
+      "supports": [
+        "title",
+        "excerpt",
+        "revisions"
+      ],
+      "fields": [
+        {
+          "key": "file",
+          "label": "File",
+          "type": "attachment",
+          "required": true
+        },
+        {
+          "key": "doc_date",
+          "label": "Document date",
+          "type": "date"
+        }
+      ],
+      "schemaOrg": "DigitalDocument",
+      "icon": "media-document"
+    }
+  ],
+  "taxonomies": [
+    {
+      "id": "document_category",
+      "label": "Document categories",
+      "singular": "Document category",
+      "contentTypes": [
+        "document"
+      ],
+      "hierarchical": true,
+      "slug": "document-category"
+    }
+  ]
+}

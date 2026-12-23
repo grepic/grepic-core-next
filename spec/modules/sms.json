@@ -1,0 +1,15 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "sms",
+  "version": "1.0.0",
+  "name": "SMS integrations",
+  "description": "Text message alerts for new leads through an SMS provider.",
+  "category": "integration",
+  "status": "planned",
+  "phase": 3,
+  "platforms": {
+    "wordpress": "planned",
+    "drupal": "planned",
+    "next": "planned"
+  }
+}

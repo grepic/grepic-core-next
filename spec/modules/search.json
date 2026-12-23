@@ -1,0 +1,15 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "search",
+  "version": "1.0.0",
+  "name": "Advanced search",
+  "description": "Site search across all content types with filters, synonyms and search analytics.",
+  "category": "platform",
+  "status": "planned",
+  "phase": 2,
+  "platforms": {
+    "wordpress": "planned",
+    "drupal": "planned",
+    "next": "planned"
+  }
+}

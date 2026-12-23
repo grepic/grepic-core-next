@@ -1,0 +1,15 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "email-notifications",
+  "version": "1.0.0",
+  "name": "Email notifications",
+  "description": "Configurable email templates and notification rules beyond lead alerts.",
+  "category": "integration",
+  "status": "planned",
+  "phase": 3,
+  "platforms": {
+    "wordpress": "planned",
+    "drupal": "planned",
+    "next": "planned"
+  }
+}

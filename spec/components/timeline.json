@@ -1,0 +1,76 @@
+{
+  "$schema": "../schemas/component.schema.json",
+  "id": "timeline",
+  "version": "1.0.0",
+  "name": "Timeline",
+  "description": "Milestones or process steps in order.",
+  "category": "content",
+  "variants": [
+    {
+      "id": "vertical",
+      "name": "Vertical"
+    },
+    {
+      "id": "horizontal",
+      "name": "Horizontal steps"
+    }
+  ],
+  "props": {
+    "type": "object",
+    "properties": {
+      "heading": {
+        "type": "string",
+        "maxLength": 160
+      },
+      "intro": {
+        "type": "string",
+        "maxLength": 600
+      },
+      "background": {
+        "type": "string",
+        "enum": [
+          "default",
+          "surface",
+          "primary",
+          "dark"
+        ],
+        "default": "default"
+      },
+      "anchor": {
+        "type": "string",
+        "pattern": "^([a-z][a-z0-9-]{0,40})?$"
+      },
+      "items": {
+        "type": "array",
+        "maxItems": 20,
+        "items": {
+          "type": "object",
+          "required": [
+            "title"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string",
+              "maxLength": 40
+            },
+            "title": {
+              "type": "string",
+              "maxLength": 100
+            },
+            "text": {
+              "type": "string",
+              "maxLength": 400
+            }
+          }
+        }
+      }
+    }
+  },
+  "source": {
+    "kind": "none"
+  },
+  "a11y": [
+    "Ordered list"
+  ]
+}

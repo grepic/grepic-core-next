@@ -1,0 +1,36 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "security",
+  "version": "1.0.0",
+  "name": "Security hardening",
+  "description": "Security headers, XML-RPC off, user enumeration blocked and failed logins limited per address.",
+  "category": "platform",
+  "status": "stable",
+  "phase": 1,
+  "platforms": {
+    "wordpress": "implemented",
+    "drupal": "planned",
+    "next": "planned"
+  },
+  "settings": {
+    "type": "object",
+    "properties": {
+      "disableXmlrpc": {
+        "type": "boolean",
+        "default": true
+      },
+      "loginAttempts": {
+        "type": "integer",
+        "minimum": 3,
+        "maximum": 20,
+        "default": 5
+      },
+      "lockoutMinutes": {
+        "type": "integer",
+        "minimum": 5,
+        "maximum": 1440,
+        "default": 15
+      }
+    }
+  }
+}

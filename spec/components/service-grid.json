@@ -1,0 +1,95 @@
+{
+  "$schema": "../schemas/component.schema.json",
+  "id": "service-grid",
+  "version": "1.0.0",
+  "name": "Service grid",
+  "description": "Lists services from the Services module.",
+  "category": "listing",
+  "variants": [
+    {
+      "id": "cards",
+      "name": "Cards with pictures"
+    },
+    {
+      "id": "icon-list",
+      "name": "Icon list"
+    },
+    {
+      "id": "tiles",
+      "name": "Coloured tiles"
+    },
+    {
+      "id": "numbered",
+      "name": "Numbered list"
+    }
+  ],
+  "props": {
+    "type": "object",
+    "properties": {
+      "heading": {
+        "type": "string",
+        "maxLength": 160
+      },
+      "intro": {
+        "type": "string",
+        "maxLength": 600
+      },
+      "background": {
+        "type": "string",
+        "enum": [
+          "default",
+          "surface",
+          "primary",
+          "dark"
+        ],
+        "default": "default"
+      },
+      "anchor": {
+        "type": "string",
+        "pattern": "^([a-z][a-z0-9-]{0,40})?$"
+      },
+      "count": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 24,
+        "default": 6
+      },
+      "category": {
+        "type": "string",
+        "maxLength": 80,
+        "description": "Term slug to limit the list"
+      },
+      "showLink": {
+        "type": "boolean",
+        "default": true
+      },
+      "link": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "label": {
+            "type": "string",
+            "maxLength": 60
+          },
+          "url": {
+            "type": "string",
+            "maxLength": 500
+          }
+        }
+      }
+    }
+  },
+  "requires": [
+    "services"
+  ],
+  "source": {
+    "kind": "contentType",
+    "contentType": "service",
+    "taxonomy": "service_category"
+  },
+  "a11y": [
+    "Items are a real list (ul/ol)",
+    "Headings follow the page outline",
+    "Images need alt text; decorative images are hidden"
+  ]
+}

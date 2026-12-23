@@ -1,0 +1,60 @@
+{
+  "$schema": "../schemas/component.schema.json",
+  "id": "site-footer",
+  "version": "1.0.0",
+  "name": "Footer",
+  "description": "Business details, footer menu, opening hours, licences and social links.",
+  "category": "navigation",
+  "variants": [
+    {
+      "id": "columns",
+      "name": "Columns"
+    },
+    {
+      "id": "compact",
+      "name": "Compact"
+    },
+    {
+      "id": "big-cta",
+      "name": "Call to action above the footer"
+    }
+  ],
+  "props": {
+    "type": "object",
+    "properties": {
+      "ctaHeading": {
+        "type": "string",
+        "maxLength": 120
+      },
+      "cta": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "label": {
+            "type": "string",
+            "maxLength": 60
+          },
+          "url": {
+            "type": "string",
+            "maxLength": 500
+          }
+        }
+      },
+      "showHours": {
+        "type": "boolean",
+        "default": true
+      },
+      "showLicenses": {
+        "type": "boolean",
+        "default": true
+      }
+    }
+  },
+  "source": {
+    "kind": "business"
+  },
+  "a11y": [
+    "Footer is a contentinfo landmark",
+    "Social links have text labels"
+  ]
+}

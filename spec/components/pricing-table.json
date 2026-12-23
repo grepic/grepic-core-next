@@ -1,0 +1,105 @@
+{
+  "$schema": "../schemas/component.schema.json",
+  "id": "pricing-table",
+  "version": "1.0.0",
+  "name": "Pricing table",
+  "description": "Plans or packages with price and features.",
+  "category": "conversion",
+  "variants": [
+    {
+      "id": "columns",
+      "name": "Columns"
+    },
+    {
+      "id": "list",
+      "name": "List"
+    }
+  ],
+  "props": {
+    "type": "object",
+    "properties": {
+      "heading": {
+        "type": "string",
+        "maxLength": 160
+      },
+      "intro": {
+        "type": "string",
+        "maxLength": 600
+      },
+      "background": {
+        "type": "string",
+        "enum": [
+          "default",
+          "surface",
+          "primary",
+          "dark"
+        ],
+        "default": "default"
+      },
+      "anchor": {
+        "type": "string",
+        "pattern": "^([a-z][a-z0-9-]{0,40})?$"
+      },
+      "plans": {
+        "type": "array",
+        "maxItems": 6,
+        "items": {
+          "type": "object",
+          "required": [
+            "name"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "name": {
+              "type": "string",
+              "maxLength": 60
+            },
+            "price": {
+              "type": "string",
+              "maxLength": 40
+            },
+            "period": {
+              "type": "string",
+              "maxLength": 40
+            },
+            "features": {
+              "type": "array",
+              "maxItems": 12,
+              "items": {
+                "type": "string",
+                "maxLength": 120
+              }
+            },
+            "featured": {
+              "type": "boolean"
+            },
+            "link": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "label": {
+                  "type": "string",
+                  "maxLength": 60
+                },
+                "url": {
+                  "type": "string",
+                  "maxLength": 500
+                }
+              }
+            }
+          }
+        }
+      },
+      "note": {
+        "type": "string",
+        "maxLength": 300
+      }
+    }
+  },
+  "source": {
+    "kind": "none"
+  },
+  "a11y": [
+    "Featured plan is announced in text, not by colour only"
+  ]
+}

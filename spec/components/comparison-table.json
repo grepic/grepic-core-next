@@ -1,0 +1,86 @@
+{
+  "$schema": "../schemas/component.schema.json",
+  "id": "comparison-table",
+  "version": "1.0.0",
+  "name": "Comparison table",
+  "description": "Rows and columns to compare options, as an accessible table.",
+  "category": "data",
+  "variants": [
+    {
+      "id": "table",
+      "name": "Table"
+    },
+    {
+      "id": "cards",
+      "name": "Cards on small screens"
+    }
+  ],
+  "props": {
+    "type": "object",
+    "properties": {
+      "heading": {
+        "type": "string",
+        "maxLength": 160
+      },
+      "intro": {
+        "type": "string",
+        "maxLength": 600
+      },
+      "background": {
+        "type": "string",
+        "enum": [
+          "default",
+          "surface",
+          "primary",
+          "dark"
+        ],
+        "default": "default"
+      },
+      "anchor": {
+        "type": "string",
+        "pattern": "^([a-z][a-z0-9-]{0,40})?$"
+      },
+      "columns": {
+        "type": "array",
+        "minItems": 1,
+        "maxItems": 5,
+        "items": {
+          "type": "string",
+          "maxLength": 60
+        }
+      },
+      "rows": {
+        "type": "array",
+        "maxItems": 30,
+        "items": {
+          "type": "object",
+          "required": [
+            "label",
+            "values"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string",
+              "maxLength": 80
+            },
+            "values": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "maxLength": 120
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "source": {
+    "kind": "none"
+  },
+  "a11y": [
+    "Real table with th scope",
+    "Caption names the table"
+  ]
+}

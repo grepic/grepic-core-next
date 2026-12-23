@@ -1,0 +1,67 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "service-areas",
+  "version": "1.0.0",
+  "name": "Service areas",
+  "description": "Cities and regions the business serves, each with its own landing page and postal codes.",
+  "category": "seo",
+  "status": "stable",
+  "phase": 1,
+  "platforms": {
+    "wordpress": "implemented",
+    "drupal": "planned",
+    "next": "planned"
+  },
+  "contentTypes": [
+    {
+      "id": "service_area",
+      "label": "Service areas",
+      "singular": "Service area",
+      "slug": "service-areas",
+      "public": true,
+      "archive": true,
+      "supports": [
+        "title",
+        "editor",
+        "excerpt",
+        "thumbnail",
+        "revisions",
+        "page-attributes"
+      ],
+      "fields": [
+        {
+          "key": "city",
+          "label": "City",
+          "type": "text",
+          "required": true
+        },
+        {
+          "key": "region",
+          "label": "State or region",
+          "type": "text"
+        },
+        {
+          "key": "postal_codes",
+          "label": "Postal codes",
+          "type": "textarea",
+          "help": "Comma separated."
+        },
+        {
+          "key": "radius",
+          "label": "Radius in miles",
+          "type": "number"
+        },
+        {
+          "key": "travel_note",
+          "label": "Travel note",
+          "type": "text"
+        }
+      ],
+      "schemaOrg": "Place",
+      "icon": "location"
+    }
+  ],
+  "components": [
+    "service-areas"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "faq",
+  "version": "1.0.0",
+  "name": "FAQ",
+  "description": "Questions and answers grouped by topic, with FAQPage structured data.",
+  "category": "content",
+  "status": "stable",
+  "phase": 1,
+  "platforms": {
+    "wordpress": "implemented",
+    "drupal": "planned",
+    "next": "planned"
+  },
+  "contentTypes": [
+    {
+      "id": "faq",
+      "label": "FAQ",
+      "singular": "Question",
+      "slug": "faq",
+      "public": true,
+      "archive": true,
+      "supports": [
+        "title",
+        "editor",
+        "revisions",
+        "page-attributes"
+      ],
+      "fields": [],
+      "schemaOrg": "Question",
+      "icon": "editor-help"
+    }
+  ],
+  "taxonomies": [
+    {
+      "id": "faq_topic",
+      "label": "FAQ topics",
+      "singular": "FAQ topic",
+      "contentTypes": [
+        "faq"
+      ],
+      "hierarchical": true,
+      "slug": "faq-topic"
+    }
+  ],
+  "components": [
+    "faq"
+  ]
+}

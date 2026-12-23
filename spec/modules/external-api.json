@@ -1,0 +1,15 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "external-api",
+  "version": "1.0.0",
+  "name": "External API integrations",
+  "description": "Connections to third-party APIs through a common, secure layer.",
+  "category": "integration",
+  "status": "planned",
+  "phase": 3,
+  "platforms": {
+    "wordpress": "planned",
+    "drupal": "planned",
+    "next": "planned"
+  }
+}

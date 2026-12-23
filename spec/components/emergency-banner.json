@@ -1,0 +1,39 @@
+{
+  "$schema": "../schemas/component.schema.json",
+  "id": "emergency-banner",
+  "version": "1.0.0",
+  "name": "Emergency service banner",
+  "description": "Tells visitors the business answers emergencies and shows the emergency number as a tap-to-call link.",
+  "category": "conversion",
+  "variants": [
+    {
+      "id": "strip",
+      "name": "Thin strip"
+    },
+    {
+      "id": "bold",
+      "name": "Bold block"
+    }
+  ],
+  "props": {
+    "type": "object",
+    "properties": {
+      "text": {
+        "type": "string",
+        "maxLength": 160,
+        "default": "24/7 emergency service"
+      },
+      "phone": {
+        "type": "string",
+        "maxLength": 30,
+        "description": "Empty = business emergency phone, then main phone."
+      }
+    }
+  },
+  "source": {
+    "kind": "business"
+  },
+  "a11y": [
+    "Phone number is a tel: link with visible text"
+  ]
+}

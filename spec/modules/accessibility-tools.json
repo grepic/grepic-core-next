@@ -1,0 +1,15 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "accessibility-tools",
+  "version": "1.0.0",
+  "name": "Accessibility tools",
+  "description": "Content accessibility checker and site-wide accessibility report.",
+  "category": "platform",
+  "status": "planned",
+  "phase": 2,
+  "platforms": {
+    "wordpress": "planned",
+    "drupal": "planned",
+    "next": "planned"
+  }
+}

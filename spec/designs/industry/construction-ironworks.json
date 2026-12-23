@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "construction-ironworks",
+  "version": "1.0.0",
+  "name": "Ironworks",
+  "description": "Dark steel with hi-vis yellow accents and a mega menu for commercial and industrial builders.",
+  "scope": "industry",
+  "industry": "construction",
+  "extends": "industrial",
+  "tokens": {
+    "color": {
+      "dark": {
+        "primary": "#facc15",
+        "onPrimary": "#0c0c0e",
+        "accent": "#fb923c"
+      }
+    }
+  },
+  "components": {
+    "service-grid": "tiles",
+    "testimonials": "quote-large"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "$schema": "../schemas/component.schema.json",
+  "id": "quote-form",
+  "version": "1.0.0",
+  "name": "Quote request form",
+  "description": "Quote request with service, address, budget and timeline, saved as a lead.",
+  "category": "conversion",
+  "variants": [
+    {
+      "id": "single",
+      "name": "One form"
+    },
+    {
+      "id": "compact",
+      "name": "Compact with fewer fields"
+    }
+  ],
+  "props": {
+    "type": "object",
+    "properties": {
+      "heading": {
+        "type": "string",
+        "maxLength": 160
+      },
+      "intro": {
+        "type": "string",
+        "maxLength": 600
+      },
+      "background": {
+        "type": "string",
+        "enum": [
+          "default",
+          "surface",
+          "primary",
+          "dark"
+        ],
+        "default": "default"
+      },
+      "anchor": {
+        "type": "string",
+        "pattern": "^([a-z][a-z0-9-]{0,40})?$"
+      },
+      "submitLabel": {
+        "type": "string",
+        "maxLength": 40
+      },
+      "consentText": {
+        "type": "string",
+        "maxLength": 300
+      },
+      "showInfo": {
+        "type": "boolean",
+        "default": true
+      },
+      "budgets": {
+        "type": "array",
+        "maxItems": 8,
+        "items": {
+          "type": "string",
+          "maxLength": 40
+        }
+      },
+      "timelines": {
+        "type": "array",
+        "maxItems": 8,
+        "items": {
+          "type": "string",
+          "maxLength": 40
+        }
+      }
+    }
+  },
+  "requires": [
+    "quote-requests"
+  ],
+  "source": {
+    "kind": "contentType",
+    "contentType": "service"
+  },
+  "a11y": [
+    "Every field has a visible label",
+    "Errors are listed and linked to fields"
+  ]
+}

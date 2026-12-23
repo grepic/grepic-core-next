@@ -1,0 +1,22 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "local-seo",
+  "version": "1.0.0",
+  "name": "Local SEO",
+  "description": "LocalBusiness structured data from the business profile: name, address, phone, opening hours, service areas and the industry's schema.org type.",
+  "category": "seo",
+  "status": "stable",
+  "phase": 1,
+  "platforms": {
+    "wordpress": "implemented",
+    "drupal": "planned",
+    "next": "planned"
+  },
+  "requires": [
+    "seo@^1.0"
+  ],
+  "components": [
+    "business-info",
+    "map"
+  ]
+}

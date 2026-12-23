@@ -1,0 +1,695 @@
+{
+  "$schema": "../schemas/industry-profile.schema.json",
+  "id": "construction",
+  "version": "1.0.0",
+  "name": "Construction & General Contractors",
+  "status": "ready",
+  "description": "General contractors, home builders, remodellers and roofers. Sells trust and finished work, converts with quote requests.",
+  "subIndustries": [
+    {
+      "id": "general-contractor",
+      "name": "General contractor",
+      "schemaOrg": "GeneralContractor",
+      "services": [
+        "New construction",
+        "Renovations",
+        "Additions",
+        "Commercial build-outs"
+      ]
+    },
+    {
+      "id": "home-builder",
+      "name": "Custom home builder",
+      "schemaOrg": "HomeAndConstructionBusiness",
+      "services": [
+        "Custom homes",
+        "Design-build",
+        "Lot consultation"
+      ]
+    },
+    {
+      "id": "remodeling",
+      "name": "Remodelling",
+      "schemaOrg": "HomeAndConstructionBusiness",
+      "services": [
+        "Kitchens",
+        "Bathrooms",
+        "Basements"
+      ]
+    },
+    {
+      "id": "roofing",
+      "name": "Roofing",
+      "schemaOrg": "RoofingContractor",
+      "services": [
+        "Roof replacement",
+        "Roof repair",
+        "Inspections",
+        "Gutters"
+      ]
+    }
+  ],
+  "modules": {
+    "recommended": [
+      "services",
+      "projects",
+      "testimonials",
+      "team",
+      "certifications",
+      "faq",
+      "service-areas",
+      "leads",
+      "quote-requests",
+      "seo",
+      "local-seo",
+      "security"
+    ],
+    "optional": [
+      "careers",
+      "equipment",
+      "documents",
+      "events"
+    ]
+  },
+  "fields": {
+    "project": [
+      {
+        "key": "square_feet",
+        "label": "Area (sq ft)",
+        "type": "number"
+      },
+      {
+        "key": "permit_number",
+        "label": "Permit number (if public)",
+        "type": "text"
+      }
+    ],
+    "service": [
+      {
+        "key": "warranty",
+        "label": "Warranty",
+        "type": "text"
+      }
+    ]
+  },
+  "designs": [
+    "construction-foundation",
+    "construction-blueprint",
+    "construction-ironworks",
+    "construction-heritage"
+  ],
+  "navigation": [
+    {
+      "label": "Services",
+      "page": "services"
+    },
+    {
+      "label": "Projects",
+      "page": "projects"
+    },
+    {
+      "label": "About",
+      "page": "about",
+      "children": [
+        {
+          "label": "Service areas",
+          "page": "service-areas"
+        },
+        {
+          "label": "FAQ",
+          "page": "faq"
+        },
+        {
+          "label": "News",
+          "page": "news"
+        }
+      ]
+    },
+    {
+      "label": "Contact",
+      "page": "contact"
+    },
+    {
+      "label": "Get a quote",
+      "page": "quote"
+    }
+  ],
+  "pages": [
+    {
+      "slug": "",
+      "title": "Home",
+      "layouts": [
+        {
+          "id": "showcase",
+          "name": "Showcase: work first",
+          "sections": [
+            {
+              "component": "hero",
+              "props": {
+                "eyebrow": "Licensed general contractor",
+                "heading": "We build it right the first time",
+                "text": "Residential and commercial construction, renovations and additions, on schedule and on budget.",
+                "primary": {
+                  "label": "Get a free quote",
+                  "url": "/quote/"
+                },
+                "secondary": {
+                  "label": "See our projects",
+                  "url": "/projects/"
+                }
+              }
+            },
+            {
+              "component": "stats",
+              "props": {
+                "items": []
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "heading": "What we build",
+                "count": 6,
+                "link": {
+                  "label": "All services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "heading": "Recent projects",
+                "count": 6,
+                "background": "surface",
+                "link": {
+                  "label": "All projects",
+                  "url": "/projects/"
+                }
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "heading": "What clients say"
+              }
+            },
+            {
+              "component": "certifications",
+              "variant": "logos",
+              "props": {
+                "heading": "Licensed, bonded and insured",
+                "background": "surface"
+              }
+            },
+            {
+              "component": "cta",
+              "props": {
+                "heading": "Ready to start your project?",
+                "text": "Tell us what you have in mind. We reply within one business day.",
+                "primary": {
+                  "label": "Request a quote",
+                  "url": "/quote/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "lead-first",
+          "name": "Lead first: quote form on top",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "split",
+              "props": {
+                "heading": "Free estimates for your next project",
+                "text": "Tell us about the job and get a written estimate.",
+                "primary": {
+                  "label": "Call us",
+                  "url": "/contact/"
+                }
+              }
+            },
+            {
+              "component": "quote-form",
+              "variant": "compact",
+              "props": {
+                "heading": "Request a quote"
+              }
+            },
+            {
+              "component": "service-grid",
+              "variant": "icon-list",
+              "props": {
+                "heading": "Services",
+                "count": 8
+              }
+            },
+            {
+              "component": "testimonials",
+              "variant": "quote-large"
+            },
+            {
+              "component": "faq",
+              "variant": "accordion",
+              "props": {
+                "heading": "Questions before you hire",
+                "count": 5
+              }
+            },
+            {
+              "component": "cta",
+              "variant": "band",
+              "props": {
+                "heading": "Talk to a builder today",
+                "primary": {
+                  "label": "Contact us",
+                  "url": "/contact/"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "General contractor",
+        "description": "Residential and commercial construction, renovations and additions."
+      }
+    },
+    {
+      "slug": "services",
+      "title": "Services",
+      "layouts": [
+        {
+          "id": "grid",
+          "name": "Grid",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Our services",
+                "intro": "From the first sketch to the final walkthrough."
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "count": 24,
+                "showLink": true
+              }
+            },
+            {
+              "component": "cta",
+              "variant": "band",
+              "props": {
+                "heading": "Not sure what you need?",
+                "primary": {
+                  "label": "Ask us",
+                  "url": "/contact/"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Construction services",
+        "description": "Construction, renovation and remodelling services."
+      }
+    },
+    {
+      "slug": "projects",
+      "title": "Projects",
+      "layouts": [
+        {
+          "id": "portfolio",
+          "name": "Portfolio",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Our projects",
+                "intro": "A selection of finished work."
+              }
+            },
+            {
+              "component": "project-portfolio",
+              "props": {
+                "count": 24
+              }
+            },
+            {
+              "component": "cta",
+              "variant": "band",
+              "props": {
+                "heading": "Have a project like this?",
+                "primary": {
+                  "label": "Get a quote",
+                  "url": "/quote/"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Projects",
+        "description": "Finished construction projects with photos."
+      }
+    },
+    {
+      "slug": "about",
+      "title": "About",
+      "layouts": [
+        {
+          "id": "story",
+          "name": "Story and team",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "About us"
+              }
+            },
+            {
+              "component": "content-section",
+              "variant": "image-right",
+              "props": {
+                "heading": "Built on our word",
+                "text": "Tell your story here: when the company started, who leads it and how you work."
+              }
+            },
+            {
+              "component": "stats",
+              "variant": "band",
+              "props": {
+                "items": []
+              }
+            },
+            {
+              "component": "timeline",
+              "variant": "vertical",
+              "props": {
+                "heading": "How a project runs",
+                "items": [
+                  {
+                    "label": "1",
+                    "title": "Site visit",
+                    "text": "We look at the site and listen to what you want."
+                  },
+                  {
+                    "label": "2",
+                    "title": "Written estimate",
+                    "text": "You get a clear scope, price and schedule."
+                  },
+                  {
+                    "label": "3",
+                    "title": "Build",
+                    "text": "One project lead keeps you updated every week."
+                  },
+                  {
+                    "label": "4",
+                    "title": "Walkthrough",
+                    "text": "We finish the punch list together."
+                  }
+                ]
+              }
+            },
+            {
+              "component": "team",
+              "variant": "cards",
+              "props": {
+                "heading": "Our team"
+              }
+            },
+            {
+              "component": "certifications",
+              "variant": "list",
+              "props": {
+                "heading": "Licences and insurance"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "service-areas",
+      "title": "Service areas",
+      "layouts": [
+        {
+          "id": "list",
+          "name": "List",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Where we work"
+              }
+            },
+            {
+              "component": "service-areas",
+              "variant": "columns"
+            },
+            {
+              "component": "map",
+              "variant": "card"
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Service areas",
+        "description": "Cities and counties we serve."
+      }
+    },
+    {
+      "slug": "faq",
+      "title": "FAQ",
+      "layouts": [
+        {
+          "id": "accordion",
+          "name": "Accordion",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Frequently asked questions"
+              }
+            },
+            {
+              "component": "faq",
+              "variant": "accordion",
+              "props": {
+                "count": 20
+              }
+            },
+            {
+              "component": "cta",
+              "variant": "band",
+              "props": {
+                "heading": "Still have a question?",
+                "primary": {
+                  "label": "Contact us",
+                  "url": "/contact/"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "news",
+      "title": "News",
+      "layouts": [
+        {
+          "id": "cards",
+          "name": "Cards",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "News and tips"
+              }
+            },
+            {
+              "component": "posts-list",
+              "variant": "cards",
+              "props": {
+                "count": 9
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "contact",
+      "title": "Contact",
+      "layouts": [
+        {
+          "id": "split",
+          "name": "Form and details",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us",
+                "intro": "Tell us about your project and we will get back to you."
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "split-with-info"
+            },
+            {
+              "component": "map",
+              "variant": "card"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "name": "Form, details and map",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us"
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "stacked"
+            },
+            {
+              "component": "business-info",
+              "variant": "card"
+            },
+            {
+              "component": "map",
+              "variant": "embed"
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Contact",
+        "description": "Call, email or send us a message."
+      }
+    },
+    {
+      "slug": "quote",
+      "title": "Get a quote",
+      "layouts": [
+        {
+          "id": "form",
+          "name": "Form",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Request a free quote",
+                "intro": "The more you tell us, the more accurate the estimate."
+              }
+            },
+            {
+              "component": "quote-form",
+              "variant": "single"
+            },
+            {
+              "component": "testimonials",
+              "variant": "cards",
+              "props": {
+                "count": 3
+              }
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Request a quote",
+        "description": "Get a written estimate for your project."
+      }
+    }
+  ],
+  "conversionGoals": [
+    {
+      "id": "quote",
+      "label": "Quote request",
+      "primary": true,
+      "component": "quote-form"
+    },
+    {
+      "id": "call",
+      "label": "Phone call",
+      "component": "cta"
+    },
+    {
+      "id": "contact",
+      "label": "Contact form",
+      "component": "contact-form"
+    }
+  ],
+  "seo": {
+    "titlePattern": "{title} | {site} \u2013 {city} contractor",
+    "keywords": [
+      "general contractor",
+      "construction company",
+      "home renovation",
+      "{city} contractor"
+    ],
+    "localLandingPages": true,
+    "urlStructure": {
+      "service": "/services/{slug}/",
+      "project": "/projects/{slug}/",
+      "service_area": "/service-areas/{slug}/"
+    }
+  },
+  "structuredData": {
+    "organization": "GeneralContractor",
+    "contentTypes": {
+      "service": "Service",
+      "project": "CreativeWork",
+      "testimonial": "Review",
+      "faq": "FAQPage"
+    }
+  },
+  "integrations": [
+    {
+      "id": "google-business-profile",
+      "name": "Google Business Profile",
+      "purpose": "Reviews and map listing",
+      "status": "planned"
+    },
+    {
+      "id": "search-console",
+      "name": "Google Search Console",
+      "purpose": "Site verification meta tag",
+      "status": "available"
+    },
+    {
+      "id": "crm",
+      "name": "CRM hand-off (HubSpot, Jobber, Buildertrend)",
+      "purpose": "Send leads to the sales tool",
+      "status": "planned"
+    }
+  ],
+  "demo": "demo/construction.json"
+}

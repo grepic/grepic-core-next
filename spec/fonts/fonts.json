@@ -1,0 +1,141 @@
+{
+  "description": "Bundled open fonts (SIL Open Font License, see each .LICENSE.txt). Latin subset, variable weight.",
+  "fonts": [
+    {
+      "id": "bodoni-moda",
+      "family": "Bodoni Moda",
+      "fallback": "serif",
+      "weights": "100 900",
+      "file": "bodoni-moda.woff2",
+      "license": "bodoni-moda.LICENSE.txt"
+    },
+    {
+      "id": "bricolage-grotesque",
+      "family": "Bricolage Grotesque",
+      "fallback": "sans-serif",
+      "weights": "100 900",
+      "file": "bricolage-grotesque.woff2",
+      "license": "bricolage-grotesque.LICENSE.txt"
+    },
+    {
+      "id": "cormorant-garamond",
+      "family": "Cormorant Garamond",
+      "fallback": "serif",
+      "weights": "100 900",
+      "file": "cormorant-garamond.woff2",
+      "license": "cormorant-garamond.LICENSE.txt"
+    },
+    {
+      "id": "dm-sans",
+      "family": "DM Sans",
+      "fallback": "sans-serif",
+      "weights": "100 900",
+      "file": "dm-sans.woff2",
+      "license": "dm-sans.LICENSE.txt"
+    },
+    {
+      "id": "fraunces",
+      "family": "Fraunces",
+      "fallback": "serif",
+      "weights": "100 900",
+      "file": "fraunces.woff2",
+      "license": "fraunces.LICENSE.txt"
+    },
+    {
+      "id": "ibm-plex-sans",
+      "family": "IBM Plex Sans",
+      "fallback": "sans-serif",
+      "weights": "100 900",
+      "file": "ibm-plex-sans.woff2",
+      "license": "ibm-plex-sans.LICENSE.txt"
+    },
+    {
+      "id": "inter",
+      "family": "Inter",
+      "fallback": "sans-serif",
+      "weights": "100 900",
+      "file": "inter.woff2",
+      "license": "inter.LICENSE.txt"
+    },
+    {
+      "id": "jost",
+      "family": "Jost",
+      "fallback": "sans-serif",
+      "weights": "100 900",
+      "file": "jost.woff2",
+      "license": "jost.LICENSE.txt"
+    },
+    {
+      "id": "newsreader",
+      "family": "Newsreader",
+      "fallback": "serif",
+      "weights": "100 900",
+      "file": "newsreader.woff2",
+      "license": "newsreader.LICENSE.txt"
+    },
+    {
+      "id": "outfit",
+      "family": "Outfit",
+      "fallback": "sans-serif",
+      "weights": "100 900",
+      "file": "outfit.woff2",
+      "license": "outfit.LICENSE.txt"
+    },
+    {
+      "id": "playfair-display",
+      "family": "Playfair Display",
+      "fallback": "serif",
+      "weights": "100 900",
+      "file": "playfair-display.woff2",
+      "license": "playfair-display.LICENSE.txt"
+    },
+    {
+      "id": "plus-jakarta-sans",
+      "family": "Plus Jakarta Sans",
+      "fallback": "sans-serif",
+      "weights": "100 900",
+      "file": "plus-jakarta-sans.woff2",
+      "license": "plus-jakarta-sans.LICENSE.txt"
+    },
+    {
+      "id": "public-sans",
+      "family": "Public Sans",
+      "fallback": "sans-serif",
+      "weights": "100 900",
+      "file": "public-sans.woff2",
+      "license": "public-sans.LICENSE.txt"
+    },
+    {
+      "id": "source-sans-3",
+      "family": "Source Sans 3",
+      "fallback": "sans-serif",
+      "weights": "100 900",
+      "file": "source-sans-3.woff2",
+      "license": "source-sans-3.LICENSE.txt"
+    },
+    {
+      "id": "source-serif-4",
+      "family": "Source Serif 4",
+      "fallback": "serif",
+      "weights": "100 900",
+      "file": "source-serif-4.woff2",
+      "license": "source-serif-4.LICENSE.txt"
+    },
+    {
+      "id": "space-grotesk",
+      "family": "Space Grotesk",
+      "fallback": "sans-serif",
+      "weights": "100 900",
+      "file": "space-grotesk.woff2",
+      "license": "space-grotesk.LICENSE.txt"
+    },
+    {
+      "id": "work-sans",
+      "family": "Work Sans",
+      "fallback": "sans-serif",
+      "weights": "100 900",
+      "file": "work-sans.woff2",
+      "license": "work-sans.LICENSE.txt"
+    }
+  ]
+}

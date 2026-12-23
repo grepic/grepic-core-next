@@ -1,0 +1,607 @@
+{
+  "$schema": "../schemas/industry-profile.schema.json",
+  "id": "trades",
+  "version": "1.0.0",
+  "name": "HVAC, Plumbing & Electrical",
+  "status": "ready",
+  "description": "Heating and cooling, plumbing and electrical contractors. Many calls are urgent, so the phone number and emergency service lead.",
+  "subIndustries": [
+    {
+      "id": "hvac",
+      "name": "HVAC",
+      "schemaOrg": "HVACBusiness",
+      "services": [
+        "AC repair",
+        "Furnace repair",
+        "Installation",
+        "Maintenance plans"
+      ]
+    },
+    {
+      "id": "plumbing",
+      "name": "Plumbing",
+      "schemaOrg": "Plumber",
+      "services": [
+        "Leak repair",
+        "Drain cleaning",
+        "Water heaters",
+        "Repiping"
+      ]
+    },
+    {
+      "id": "electrical",
+      "name": "Electrical",
+      "schemaOrg": "Electrician",
+      "services": [
+        "Panel upgrades",
+        "Wiring",
+        "Lighting",
+        "EV chargers"
+      ]
+    }
+  ],
+  "modules": {
+    "recommended": [
+      "services",
+      "testimonials",
+      "team",
+      "certifications",
+      "faq",
+      "service-areas",
+      "leads",
+      "quote-requests",
+      "seo",
+      "local-seo",
+      "security"
+    ],
+    "optional": [
+      "projects",
+      "careers",
+      "documents"
+    ]
+  },
+  "fields": {
+    "service": [
+      {
+        "key": "response_time",
+        "label": "Typical response time",
+        "type": "text"
+      },
+      {
+        "key": "warranty",
+        "label": "Warranty",
+        "type": "text"
+      }
+    ],
+    "team_member": [
+      {
+        "key": "years_experience",
+        "label": "Years in the trade",
+        "type": "number"
+      }
+    ]
+  },
+  "designs": [
+    "trades-rapid-response",
+    "trades-comfort",
+    "trades-neighborhood",
+    "trades-pro"
+  ],
+  "navigation": [
+    {
+      "label": "Services",
+      "page": "services"
+    },
+    {
+      "label": "Service areas",
+      "page": "service-areas"
+    },
+    {
+      "label": "Reviews",
+      "page": "reviews"
+    },
+    {
+      "label": "About",
+      "page": "about",
+      "children": [
+        {
+          "label": "FAQ",
+          "page": "faq"
+        },
+        {
+          "label": "News",
+          "page": "news"
+        }
+      ]
+    },
+    {
+      "label": "Contact",
+      "page": "contact"
+    },
+    {
+      "label": "Book service",
+      "page": "book"
+    }
+  ],
+  "pages": [
+    {
+      "slug": "",
+      "title": "Home",
+      "layouts": [
+        {
+          "id": "call-first",
+          "name": "Call first",
+          "sections": [
+            {
+              "component": "emergency-banner",
+              "variant": "strip"
+            },
+            {
+              "component": "hero",
+              "variant": "split",
+              "props": {
+                "eyebrow": "Licensed and insured",
+                "heading": "Fast, honest repairs from local pros",
+                "text": "Upfront prices, clean work and technicians who show up on time.",
+                "primary": {
+                  "label": "Book service",
+                  "url": "/book/"
+                },
+                "secondary": {
+                  "label": "Our services",
+                  "url": "/services/"
+                }
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "heading": "How we can help",
+                "count": 8
+              }
+            },
+            {
+              "component": "testimonials",
+              "props": {
+                "heading": "Reviews from neighbours",
+                "background": "surface"
+              }
+            },
+            {
+              "component": "service-areas",
+              "variant": "chips",
+              "props": {
+                "heading": "Areas we serve"
+              }
+            },
+            {
+              "component": "certifications",
+              "variant": "logos",
+              "props": {
+                "heading": "Licensed and insured"
+              }
+            },
+            {
+              "component": "cta",
+              "variant": "band",
+              "props": {
+                "heading": "Need help today?",
+                "text": "Call now or book online.",
+                "primary": {
+                  "label": "Book service",
+                  "url": "/book/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "booking-first",
+          "name": "Request form first",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Book a technician",
+                "intro": "Tell us what is going on and pick a time that suits you."
+              }
+            },
+            {
+              "component": "quote-form",
+              "variant": "compact",
+              "props": {
+                "heading": "Request service"
+              }
+            },
+            {
+              "component": "service-grid",
+              "variant": "icon-list",
+              "props": {
+                "heading": "Services",
+                "count": 8
+              }
+            },
+            {
+              "component": "faq",
+              "variant": "accordion",
+              "props": {
+                "count": 5,
+                "heading": "Common questions"
+              }
+            },
+            {
+              "component": "testimonials",
+              "variant": "cards"
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Heating, cooling, plumbing and electrical",
+        "description": "Repairs, installations and maintenance by licensed technicians."
+      }
+    },
+    {
+      "slug": "services",
+      "title": "Services",
+      "layouts": [
+        {
+          "id": "grid",
+          "name": "Grid",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Services"
+              }
+            },
+            {
+              "component": "service-grid",
+              "props": {
+                "count": 24
+              }
+            },
+            {
+              "component": "cta",
+              "variant": "band",
+              "props": {
+                "heading": "Not listed? Ask us.",
+                "primary": {
+                  "label": "Contact",
+                  "url": "/contact/"
+                },
+                "showPhone": true
+              }
+            }
+          ]
+        }
+      ],
+      "required": true
+    },
+    {
+      "slug": "service-areas",
+      "title": "Service areas",
+      "layouts": [
+        {
+          "id": "list",
+          "name": "List",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Areas we serve"
+              }
+            },
+            {
+              "component": "service-areas",
+              "variant": "columns"
+            },
+            {
+              "component": "map",
+              "variant": "card"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "reviews",
+      "title": "Reviews",
+      "layouts": [
+        {
+          "id": "wall",
+          "name": "Wall",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "What customers say"
+              }
+            },
+            {
+              "component": "testimonials",
+              "variant": "wall",
+              "props": {
+                "count": 12
+              }
+            },
+            {
+              "component": "cta",
+              "variant": "band",
+              "props": {
+                "heading": "Join them",
+                "primary": {
+                  "label": "Book service",
+                  "url": "/book/"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "about",
+      "title": "About",
+      "layouts": [
+        {
+          "id": "story",
+          "name": "Story",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "About us"
+              }
+            },
+            {
+              "component": "content-section",
+              "variant": "image-left",
+              "props": {
+                "heading": "A local team you can trust",
+                "text": "Tell your story: how long you have served the area and what you promise every customer."
+              }
+            },
+            {
+              "component": "team",
+              "variant": "cards",
+              "props": {
+                "heading": "Meet the technicians"
+              }
+            },
+            {
+              "component": "certifications",
+              "variant": "list",
+              "props": {
+                "heading": "Licences and insurance"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "faq",
+      "title": "FAQ",
+      "layouts": [
+        {
+          "id": "accordion",
+          "name": "Accordion",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Frequently asked questions"
+              }
+            },
+            {
+              "component": "faq",
+              "variant": "accordion",
+              "props": {
+                "count": 20
+              }
+            },
+            {
+              "component": "cta",
+              "variant": "band",
+              "props": {
+                "heading": "Still have a question?",
+                "primary": {
+                  "label": "Contact us",
+                  "url": "/contact/"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "news",
+      "title": "News",
+      "layouts": [
+        {
+          "id": "cards",
+          "name": "Cards",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "News and tips"
+              }
+            },
+            {
+              "component": "posts-list",
+              "variant": "cards",
+              "props": {
+                "count": 9
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "contact",
+      "title": "Contact",
+      "layouts": [
+        {
+          "id": "split",
+          "name": "Form and details",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us",
+                "intro": "Tell us about your project and we will get back to you."
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "split-with-info"
+            },
+            {
+              "component": "map",
+              "variant": "card"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "name": "Form, details and map",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Contact us"
+              }
+            },
+            {
+              "component": "contact-form",
+              "variant": "stacked"
+            },
+            {
+              "component": "business-info",
+              "variant": "card"
+            },
+            {
+              "component": "map",
+              "variant": "embed"
+            }
+          ]
+        }
+      ],
+      "required": true,
+      "seo": {
+        "title": "Contact",
+        "description": "Call, email or send us a message."
+      }
+    },
+    {
+      "slug": "book",
+      "title": "Book service",
+      "layouts": [
+        {
+          "id": "form",
+          "name": "Form",
+          "sections": [
+            {
+              "component": "hero",
+              "variant": "minimal",
+              "props": {
+                "heading": "Book service",
+                "intro": "We confirm your appointment by phone or email."
+              }
+            },
+            {
+              "component": "quote-form",
+              "variant": "single",
+              "props": {
+                "submitLabel": "Request appointment"
+              }
+            }
+          ]
+        }
+      ],
+      "required": true
+    }
+  ],
+  "conversionGoals": [
+    {
+      "id": "call",
+      "label": "Phone call",
+      "primary": true,
+      "component": "emergency-banner"
+    },
+    {
+      "id": "book",
+      "label": "Service request",
+      "component": "quote-form"
+    },
+    {
+      "id": "contact",
+      "label": "Contact form",
+      "component": "contact-form"
+    }
+  ],
+  "seo": {
+    "titlePattern": "{title} | {site} \u2013 {city}",
+    "keywords": [
+      "{city} plumber",
+      "{city} HVAC repair",
+      "{city} electrician",
+      "emergency plumber"
+    ],
+    "localLandingPages": true,
+    "urlStructure": {
+      "service": "/services/{slug}/",
+      "service_area": "/service-areas/{slug}/"
+    }
+  },
+  "structuredData": {
+    "organization": "HomeAndConstructionBusiness",
+    "contentTypes": {
+      "service": "Service",
+      "testimonial": "Review",
+      "faq": "FAQPage"
+    }
+  },
+  "integrations": [
+    {
+      "id": "search-console",
+      "name": "Google Search Console",
+      "purpose": "Site verification meta tag",
+      "status": "available"
+    },
+    {
+      "id": "google-business-profile",
+      "name": "Google Business Profile",
+      "purpose": "Reviews and map listing",
+      "status": "planned"
+    },
+    {
+      "id": "field-service",
+      "name": "Field service software (ServiceTitan, Housecall Pro, Jobber)",
+      "purpose": "Online booking and job hand-off",
+      "status": "planned"
+    },
+    {
+      "id": "sms",
+      "name": "SMS alerts",
+      "purpose": "Text the on-call technician about urgent leads",
+      "status": "planned"
+    }
+  ],
+  "demo": "demo/trades.json"
+}

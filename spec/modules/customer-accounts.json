@@ -1,0 +1,15 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "customer-accounts",
+  "version": "1.0.0",
+  "name": "Customer accounts",
+  "description": "Customer sign-in, profile and history.",
+  "category": "engagement",
+  "status": "planned",
+  "phase": 3,
+  "platforms": {
+    "wordpress": "planned",
+    "drupal": "planned",
+    "next": "planned"
+  }
+}

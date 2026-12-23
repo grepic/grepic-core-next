@@ -1,0 +1,15 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "booking",
+  "version": "1.0.0",
+  "name": "Booking",
+  "description": "Appointment and service booking with availability and confirmations.",
+  "category": "engagement",
+  "status": "planned",
+  "phase": 3,
+  "platforms": {
+    "wordpress": "planned",
+    "drupal": "planned",
+    "next": "planned"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "ecommerce",
+  "version": "1.0.0",
+  "name": "E-commerce",
+  "description": "Cart, checkout and orders for physical products.",
+  "category": "commerce",
+  "status": "planned",
+  "phase": 3,
+  "platforms": {
+    "wordpress": "planned",
+    "drupal": "planned",
+    "next": "planned"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "construction-foundation",
+  "version": "1.0.0",
+  "name": "Foundation",
+  "description": "Safety orange on white with heavy uppercase headings and a full-width job-site hero.",
+  "scope": "industry",
+  "industry": "construction",
+  "extends": "solid",
+  "tokens": {
+    "color": {
+      "light": {
+        "primary": "#c2410c",
+        "accent": "#1f2937",
+        "onAccent": "#fdba74"
+      }
+    }
+  },
+  "components": {
+    "service-grid": "cards",
+    "project-portfolio": "mosaic"
+  }
+}

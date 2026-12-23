@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://grepic.dev/spec/v1/design-preset.schema.json",
+  "title": "Grepic design preset",
+  "description": "Design tokens, style knobs and default component variants. A preset may extend another preset; the resolved preset must contain every required token group. Version 1.",
+  "type": "object",
+  "required": ["id", "version", "name", "scope"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "type": "string", "pattern": "^[a-z][a-z0-9-]{1,40}$" },
+    "version": { "type": "string", "format": "semver" },
+    "name": { "type": "string" },
+    "description": { "type": "string" },
+    "scope": { "type": "string", "enum": ["global", "industry"] },
+    "industry": { "type": "string" },
+    "extends": { "type": "string" },
+    "family": { "type": "string", "description": "Presets of the same family share proportions, so their component variants mix safely." },
+    "tokens": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "color": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "light": { "type": "object", "additionalProperties": { "type": "string", "format": "hex-color" } },
+            "dark": { "type": "object", "additionalProperties": { "type": "string", "format": "hex-color" } }
+          }
+        },
+        "font": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "heading": { "type": "string" },
+            "body": { "type": "string" },
+            "mono": { "type": "string" },
+            "baseSize": { "type": "number", "minimum": 14, "maximum": 22 },
+            "scale": { "type": "number", "minimum": 1.1, "maximum": 1.6 },
+            "headingWeight": { "type": "integer", "minimum": 300, "maximum": 900 },
+            "bodyWeight": { "type": "integer", "minimum": 300, "maximum": 700 },
+            "lineHeight": { "type": "number", "minimum": 1.2, "maximum": 2 },
+            "headingCase": { "type": "string", "enum": ["none", "uppercase"] },
+            "letterSpacing": { "type": "number", "minimum": -0.05, "maximum": 0.2 }
+          }
+        },
+        "space": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "unit": { "type": "number", "minimum": 2, "maximum": 12 },
+            "section": { "type": "string", "enum": ["compact", "regular", "airy"] },
+            "container": { "type": "integer", "minimum": 960, "maximum": 1600 },
+            "gutter": { "type": "number", "minimum": 8, "maximum": 64 }
+          }
+        },
+        "radius": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "small": { "type": "number", "minimum": 0, "maximum": 40 },
+            "medium": { "type": "number", "minimum": 0, "maximum": 40 },
+            "large": { "type": "number", "minimum": 0, "maximum": 60 },
+            "button": { "type": "string", "enum": ["square", "rounded", "pill"] }
+          }
+        },
+        "border": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "width": { "type": "number", "minimum": 0, "maximum": 4 },
+            "style": { "type": "string", "enum": ["solid", "dashed"] }
+          }
+        },
+        "shadow": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "level": { "type": "string", "enum": ["none", "soft", "strong", "hard"] }
+          }
+        },
+        "motion": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "duration": { "type": "integer", "minimum": 0, "maximum": 400 },
+            "easing": { "type": "string", "enum": ["standard", "snappy", "gentle"] },
+            "hoverLift": { "type": "boolean" }
+          }
+        },
+        "breakpoints": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "tablet": { "type": "integer", "minimum": 480, "maximum": 1024 },
+            "desktop": { "type": "integer", "minimum": 768, "maximum": 1440 }
+          }
+        }
+      }
+    },
+    "style": {
+      "type": "object",
+      "description": "Structural style knobs beyond colours and fonts.",
+      "additionalProperties": false,
+      "properties": {
+        "card": { "type": "string", "enum": ["elevated", "outlined", "flat", "filled"] },
+        "headerSurface": { "type": "string", "enum": ["light", "brand", "dark"] },
+        "footerSurface": { "type": "string", "enum": ["light", "brand", "dark"] },
+        "heroOverlay": { "type": "string", "enum": ["none", "scrim", "brand"] },
+        "imageShape": { "type": "string", "enum": ["square", "rounded", "angled"] },
+        "sectionDivider": { "type": "string", "enum": ["none", "line", "angle"] },
+        "accentBar": { "type": "boolean" },
+        "colorScheme": { "type": "string", "enum": ["light", "dark", "auto"] }
+      }
+    },
+    "components": {
+      "type": "object",
+      "description": "Default variant per component id.",
+      "additionalProperties": { "type": "string" }
+    },
+    "fonts": {
+      "type": "array",
+      "description": "Bundled font files the preset needs.",
+      "items": { "type": "string" }
+    }
+  }
+}

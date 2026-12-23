@@ -1,0 +1,15 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "donations",
+  "version": "1.0.0",
+  "name": "Donations",
+  "description": "Donation campaigns with goals and a payment provider.",
+  "category": "commerce",
+  "status": "planned",
+  "phase": 3,
+  "platforms": {
+    "wordpress": "planned",
+    "drupal": "planned",
+    "next": "planned"
+  }
+}

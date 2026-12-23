@@ -1,0 +1,15 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "backups",
+  "version": "1.0.0",
+  "name": "Backups",
+  "description": "Scheduled backups with off-site storage and restore.",
+  "category": "platform",
+  "status": "planned",
+  "phase": 4,
+  "platforms": {
+    "wordpress": "planned",
+    "drupal": "planned",
+    "next": "planned"
+  }
+}

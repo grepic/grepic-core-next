@@ -1,0 +1,33 @@
+{
+  "$schema": "../schemas/component.schema.json",
+  "id": "entry-details",
+  "version": "1.0.0",
+  "name": "Entry details",
+  "description": "Shows the fields of the current item (service, project, equipment and so on) on its own page.",
+  "category": "content",
+  "variants": [
+    {
+      "id": "table",
+      "name": "Definition list"
+    },
+    {
+      "id": "cards",
+      "name": "Fact cards"
+    }
+  ],
+  "props": {
+    "type": "object",
+    "properties": {
+      "showGallery": {
+        "type": "boolean",
+        "default": true
+      }
+    }
+  },
+  "source": {
+    "kind": "current"
+  },
+  "a11y": [
+    "Facts are a definition list"
+  ]
+}

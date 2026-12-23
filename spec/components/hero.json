@@ -1,0 +1,113 @@
+{
+  "$schema": "../schemas/component.schema.json",
+  "id": "hero",
+  "version": "1.0.0",
+  "name": "Hero",
+  "description": "Opening section with heading, text, picture and up to two buttons.",
+  "category": "hero",
+  "variants": [
+    {
+      "id": "split",
+      "name": "Text beside picture"
+    },
+    {
+      "id": "full-bleed",
+      "name": "Picture behind text"
+    },
+    {
+      "id": "centered",
+      "name": "Centered text"
+    },
+    {
+      "id": "minimal",
+      "name": "Text only, compact"
+    }
+  ],
+  "props": {
+    "type": "object",
+    "properties": {
+      "heading": {
+        "type": "string",
+        "maxLength": 160
+      },
+      "intro": {
+        "type": "string",
+        "maxLength": 600
+      },
+      "background": {
+        "type": "string",
+        "enum": [
+          "default",
+          "surface",
+          "primary",
+          "dark"
+        ],
+        "default": "default"
+      },
+      "anchor": {
+        "type": "string",
+        "pattern": "^([a-z][a-z0-9-]{0,40})?$"
+      },
+      "eyebrow": {
+        "type": "string",
+        "maxLength": 80
+      },
+      "text": {
+        "type": "string",
+        "maxLength": 400
+      },
+      "image": {
+        "type": "integer",
+        "minimum": 0,
+        "description": "Media id"
+      },
+      "primary": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "label": {
+            "type": "string",
+            "maxLength": 60
+          },
+          "url": {
+            "type": "string",
+            "maxLength": 500
+          }
+        }
+      },
+      "secondary": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "label": {
+            "type": "string",
+            "maxLength": 60
+          },
+          "url": {
+            "type": "string",
+            "maxLength": 500
+          }
+        }
+      },
+      "highlights": {
+        "type": "array",
+        "maxItems": 4,
+        "items": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "description": "Short facts such as Licensed and insured. Only true statements."
+      }
+    },
+    "required": [
+      "heading"
+    ]
+  },
+  "source": {
+    "kind": "none"
+  },
+  "a11y": [
+    "Exactly one h1 when used first on a page",
+    "Text on pictures keeps 4.5:1 contrast through a scrim"
+  ]
+}

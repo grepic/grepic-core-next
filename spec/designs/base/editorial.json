@@ -1,0 +1,98 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "editorial",
+  "version": "1.0.0",
+  "name": "Editorial",
+  "description": "Serif headings, warm paper colours, thin rules and generous spacing. For firms that sell craft, heritage and trust.",
+  "scope": "global",
+  "family": "paper",
+  "tokens": {
+    "color": {
+      "light": {
+        "background": "#fbfaf7",
+        "surface": "#f1ede4",
+        "text": "#1c1917",
+        "muted": "#57534e",
+        "primary": "#7c2d12",
+        "onPrimary": "#ffffff",
+        "accent": "#365314",
+        "onAccent": "#ffffff",
+        "border": "#e7e2d6"
+      },
+      "dark": {
+        "background": "#171412",
+        "surface": "#221e1a",
+        "text": "#f5f1ea",
+        "muted": "#b8b0a4",
+        "primary": "#fdba74",
+        "onPrimary": "#1c1917",
+        "accent": "#bef264",
+        "onAccent": "#1c1917",
+        "border": "#3a332c"
+      }
+    },
+    "font": {
+      "heading": "fraunces",
+      "body": "source-sans-3",
+      "baseSize": 18,
+      "scale": 1.33,
+      "headingWeight": 600,
+      "bodyWeight": 400,
+      "lineHeight": 1.7,
+      "headingCase": "none",
+      "letterSpacing": -0.015
+    },
+    "space": {
+      "unit": 4,
+      "section": "airy",
+      "container": 1160,
+      "gutter": 32
+    },
+    "radius": {
+      "small": 2,
+      "medium": 6,
+      "large": 8,
+      "button": "rounded"
+    },
+    "border": {
+      "width": 1,
+      "style": "solid"
+    },
+    "shadow": {
+      "level": "none"
+    },
+    "motion": {
+      "duration": 240,
+      "easing": "gentle",
+      "hoverLift": false
+    },
+    "breakpoints": {
+      "tablet": 720,
+      "desktop": 1080
+    }
+  },
+  "style": {
+    "card": "flat",
+    "headerSurface": "light",
+    "footerSurface": "brand",
+    "heroOverlay": "brand",
+    "imageShape": "square",
+    "sectionDivider": "line",
+    "accentBar": false,
+    "colorScheme": "light"
+  },
+  "components": {
+    "site-header": "centered",
+    "hero": "centered",
+    "service-grid": "numbered",
+    "project-portfolio": "list",
+    "testimonials": "wall",
+    "stats": "band",
+    "cta": "split",
+    "faq": "two-column",
+    "contact-form": "split-with-info",
+    "site-footer": "columns",
+    "team": "compact",
+    "content-section": "image-right"
+  }
+}

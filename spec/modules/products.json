@@ -1,0 +1,80 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "products",
+  "version": "1.0.0",
+  "name": "Products",
+  "description": "Product catalogue with SKU, price, brand and availability. Catalogue only: no cart or payment.",
+  "category": "commerce",
+  "status": "stable",
+  "phase": 1,
+  "platforms": {
+    "wordpress": "implemented",
+    "drupal": "planned",
+    "next": "planned"
+  },
+  "contentTypes": [
+    {
+      "id": "product",
+      "label": "Products",
+      "singular": "Product",
+      "slug": "products",
+      "public": true,
+      "archive": true,
+      "supports": [
+        "title",
+        "editor",
+        "excerpt",
+        "thumbnail",
+        "revisions"
+      ],
+      "fields": [
+        {
+          "key": "sku",
+          "label": "SKU",
+          "type": "text"
+        },
+        {
+          "key": "price",
+          "label": "Price",
+          "type": "number"
+        },
+        {
+          "key": "currency",
+          "label": "Currency",
+          "type": "text",
+          "help": "ISO code, for example USD."
+        },
+        {
+          "key": "availability",
+          "label": "Availability",
+          "type": "select",
+          "options": {
+            "InStock": "In stock",
+            "OutOfStock": "Out of stock",
+            "PreOrder": "Pre-order",
+            "Discontinued": "Discontinued"
+          }
+        },
+        {
+          "key": "brand",
+          "label": "Brand",
+          "type": "text"
+        }
+      ],
+      "schemaOrg": "Product",
+      "icon": "products"
+    }
+  ],
+  "taxonomies": [
+    {
+      "id": "product_category",
+      "label": "Product categories",
+      "singular": "Product category",
+      "contentTypes": [
+        "product"
+      ],
+      "hierarchical": true,
+      "slug": "product-category"
+    }
+  ]
+}

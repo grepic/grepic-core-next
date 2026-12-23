@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "trades-pro",
+  "version": "1.0.0",
+  "name": "Trade Pro",
+  "description": "Electric blue on dark, technical type and filled tiles for commercial electrical and mechanical contractors.",
+  "scope": "industry",
+  "industry": "trades",
+  "extends": "industrial",
+  "tokens": {
+    "color": {
+      "light": {
+        "primary": "#1d4ed8"
+      },
+      "dark": {
+        "primary": "#60a5fa",
+        "accent": "#22d3ee"
+      }
+    }
+  },
+  "components": {
+    "service-grid": "tiles",
+    "site-header": "split-cta"
+  }
+}

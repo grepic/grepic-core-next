@@ -1,0 +1,70 @@
+{
+  "$schema": "../schemas/component.schema.json",
+  "id": "testimonials",
+  "version": "1.0.0",
+  "name": "Testimonials",
+  "description": "Client testimonials that have consent. No Review structured data: Google ignores self-published reviews of your own business, and showing them as rich results would mislead.",
+  "category": "social-proof",
+  "variants": [
+    {
+      "id": "cards",
+      "name": "Cards"
+    },
+    {
+      "id": "quote-large",
+      "name": "One large quote"
+    },
+    {
+      "id": "wall",
+      "name": "Wall of quotes"
+    }
+  ],
+  "props": {
+    "type": "object",
+    "properties": {
+      "heading": {
+        "type": "string",
+        "maxLength": 160
+      },
+      "intro": {
+        "type": "string",
+        "maxLength": 600
+      },
+      "background": {
+        "type": "string",
+        "enum": [
+          "default",
+          "surface",
+          "primary",
+          "dark"
+        ],
+        "default": "default"
+      },
+      "anchor": {
+        "type": "string",
+        "pattern": "^([a-z][a-z0-9-]{0,40})?$"
+      },
+      "count": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 12,
+        "default": 3
+      },
+      "showRating": {
+        "type": "boolean",
+        "default": true
+      }
+    }
+  },
+  "requires": [
+    "testimonials"
+  ],
+  "source": {
+    "kind": "contentType",
+    "contentType": "testimonial"
+  },
+  "a11y": [
+    "Quotes use blockquote and figcaption",
+    "Star ratings have text equivalents"
+  ]
+}

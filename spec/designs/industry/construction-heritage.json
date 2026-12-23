@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "construction-heritage",
+  "version": "1.0.0",
+  "name": "Heritage",
+  "description": "Warm paper, serif headings and thin rules for custom home builders and restoration carpenters.",
+  "scope": "industry",
+  "industry": "construction",
+  "extends": "editorial",
+  "tokens": {
+    "font": {
+      "heading": "playfair-display",
+      "body": "work-sans"
+    },
+    "color": {
+      "light": {
+        "primary": "#78350f",
+        "accent": "#3f6212"
+      }
+    }
+  },
+  "components": {
+    "project-portfolio": "mosaic",
+    "hero": "split"
+  }
+}

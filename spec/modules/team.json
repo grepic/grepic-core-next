@@ -1,0 +1,65 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "team",
+  "version": "1.0.0",
+  "name": "Team",
+  "description": "Team members with role, licence number and contact details for team and about pages.",
+  "category": "content",
+  "status": "stable",
+  "phase": 1,
+  "platforms": {
+    "wordpress": "implemented",
+    "drupal": "planned",
+    "next": "planned"
+  },
+  "contentTypes": [
+    {
+      "id": "team_member",
+      "label": "Team",
+      "singular": "Team member",
+      "slug": "team",
+      "public": true,
+      "archive": true,
+      "supports": [
+        "title",
+        "editor",
+        "thumbnail",
+        "revisions",
+        "page-attributes"
+      ],
+      "fields": [
+        {
+          "key": "role",
+          "label": "Role",
+          "type": "text"
+        },
+        {
+          "key": "license",
+          "label": "Licence or certification number",
+          "type": "text",
+          "help": "Only real numbers issued to this person."
+        },
+        {
+          "key": "email",
+          "label": "Public email",
+          "type": "email"
+        },
+        {
+          "key": "phone",
+          "label": "Public phone",
+          "type": "tel"
+        },
+        {
+          "key": "linkedin",
+          "label": "LinkedIn",
+          "type": "url"
+        }
+      ],
+      "schemaOrg": "Person",
+      "icon": "groups"
+    }
+  ],
+  "components": [
+    "team"
+  ]
+}

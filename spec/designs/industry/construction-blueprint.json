@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "construction-blueprint",
+  "version": "1.0.0",
+  "name": "Blueprint",
+  "description": "Calm blueprint blue, rounded cards and a split hero for design-build and remodelling firms.",
+  "scope": "industry",
+  "industry": "construction",
+  "extends": "clean",
+  "tokens": {
+    "color": {
+      "light": {
+        "primary": "#1e40af",
+        "accent": "#0e7490"
+      }
+    },
+    "font": {
+      "heading": "outfit"
+    }
+  },
+  "style": {
+    "card": "outlined"
+  },
+  "components": {
+    "hero": "split",
+    "project-portfolio": "grid",
+    "stats": "band"
+  }
+}

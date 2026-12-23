@@ -1,0 +1,78 @@
+{
+  "$schema": "../schemas/component.schema.json",
+  "id": "content-section",
+  "version": "1.0.0",
+  "name": "Content section",
+  "description": "Heading, text and an optional picture, for about pages and service details.",
+  "category": "content",
+  "variants": [
+    {
+      "id": "image-right",
+      "name": "Picture right"
+    },
+    {
+      "id": "image-left",
+      "name": "Picture left"
+    },
+    {
+      "id": "centered",
+      "name": "Centered text"
+    }
+  ],
+  "props": {
+    "type": "object",
+    "properties": {
+      "heading": {
+        "type": "string",
+        "maxLength": 160
+      },
+      "intro": {
+        "type": "string",
+        "maxLength": 600
+      },
+      "background": {
+        "type": "string",
+        "enum": [
+          "default",
+          "surface",
+          "primary",
+          "dark"
+        ],
+        "default": "default"
+      },
+      "anchor": {
+        "type": "string",
+        "pattern": "^([a-z][a-z0-9-]{0,40})?$"
+      },
+      "text": {
+        "type": "string",
+        "maxLength": 4000,
+        "description": "Paragraphs separated by blank lines."
+      },
+      "image": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "link": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "label": {
+            "type": "string",
+            "maxLength": 60
+          },
+          "url": {
+            "type": "string",
+            "maxLength": 500
+          }
+        }
+      }
+    }
+  },
+  "source": {
+    "kind": "none"
+  },
+  "a11y": [
+    "Text is real paragraphs"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "redirects",
+  "version": "1.0.0",
+  "name": "Redirect management",
+  "description": "Redirects from old URLs with CSV import and 404 log.",
+  "category": "seo",
+  "status": "planned",
+  "phase": 2,
+  "platforms": {
+    "wordpress": "planned",
+    "drupal": "planned",
+    "next": "planned"
+  }
+}

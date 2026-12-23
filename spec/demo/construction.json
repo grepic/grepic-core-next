@@ -1,0 +1,298 @@
+{
+  "version": "1.0.0",
+  "industry": "construction",
+  "notice": "Demo content for previews. Every item is marked as demo and the site shows a notice until it is removed. Sample testimonials and certifications are placeholders, not real claims.",
+  "items": [
+    {
+      "type": "service",
+      "title": "New home construction",
+      "content": "We manage the whole build: permits, site work, framing, trades and the final walkthrough.",
+      "excerpt": "Custom homes built to plan, on schedule.",
+      "fields": {
+        "summary": "Custom homes built to plan, on schedule.",
+        "icon": "home"
+      },
+      "terms": {
+        "service_category": [
+          "Residential"
+        ]
+      }
+    },
+    {
+      "type": "service",
+      "title": "Home additions",
+      "content": "More room without moving. We design and build additions that match your house.",
+      "excerpt": "Add space that looks like it was always there.",
+      "fields": {
+        "summary": "Add space that looks like it was always there.",
+        "icon": "ruler"
+      },
+      "terms": {
+        "service_category": [
+          "Residential"
+        ]
+      }
+    },
+    {
+      "type": "service",
+      "title": "Kitchen remodelling",
+      "content": "Layouts, cabinets, counters and lighting, coordinated by one project lead.",
+      "excerpt": "Kitchens planned around how you cook.",
+      "fields": {
+        "summary": "Kitchens planned around how you cook.",
+        "icon": "wrench"
+      },
+      "terms": {
+        "service_category": [
+          "Remodelling"
+        ]
+      }
+    },
+    {
+      "type": "service",
+      "title": "Bathroom remodelling",
+      "content": "Showers, tubs, tile and ventilation done right, with waterproofing you never see.",
+      "excerpt": "Bathrooms that last.",
+      "fields": {
+        "summary": "Bathrooms that last.",
+        "icon": "drop"
+      },
+      "terms": {
+        "service_category": [
+          "Remodelling"
+        ]
+      }
+    },
+    {
+      "type": "service",
+      "title": "Commercial build-outs",
+      "content": "Offices, retail and restaurant interiors with schedules that keep your opening date.",
+      "excerpt": "Interiors finished on your opening date.",
+      "fields": {
+        "summary": "Interiors finished on your opening date.",
+        "icon": "hardhat"
+      },
+      "terms": {
+        "service_category": [
+          "Commercial"
+        ]
+      }
+    },
+    {
+      "type": "service",
+      "title": "Roof replacement",
+      "content": "Tear-off, decking repairs and new roofing with a clean site every evening.",
+      "excerpt": "New roofs with a tidy site.",
+      "fields": {
+        "summary": "New roofs with a tidy site.",
+        "icon": "shield"
+      },
+      "terms": {
+        "service_category": [
+          "Exterior"
+        ]
+      }
+    },
+    {
+      "type": "project",
+      "title": "Sample project: two-storey addition",
+      "content": "A sample entry that shows how a finished project looks. Replace it with your own work and photos.",
+      "excerpt": "Sample project entry.",
+      "fields": {
+        "location": "Sample City",
+        "duration": "5 months"
+      },
+      "terms": {
+        "project_type": [
+          "Addition"
+        ]
+      }
+    },
+    {
+      "type": "project",
+      "title": "Sample project: kitchen remodel",
+      "content": "A sample entry. Replace it with a real project.",
+      "excerpt": "Sample project entry.",
+      "fields": {
+        "location": "Sample City",
+        "duration": "8 weeks"
+      },
+      "terms": {
+        "project_type": [
+          "Remodel"
+        ]
+      }
+    },
+    {
+      "type": "project",
+      "title": "Sample project: retail build-out",
+      "content": "A sample entry. Replace it with a real project.",
+      "excerpt": "Sample project entry.",
+      "fields": {
+        "location": "Sample City",
+        "duration": "10 weeks"
+      },
+      "terms": {
+        "project_type": [
+          "Commercial"
+        ]
+      }
+    },
+    {
+      "type": "project",
+      "title": "Sample project: new custom home",
+      "content": "A sample entry. Replace it with a real project.",
+      "excerpt": "Sample project entry.",
+      "fields": {
+        "location": "Sample County",
+        "duration": "11 months"
+      },
+      "terms": {
+        "project_type": [
+          "New build"
+        ]
+      }
+    },
+    {
+      "type": "testimonial",
+      "title": "Sample testimonial 1",
+      "content": "This is a sample testimonial that shows the layout. Replace it with words from a real client who agreed to be quoted.",
+      "fields": {
+        "author_name": "Sample client 1",
+        "author_role": "Replace before launch",
+        "rating": "5",
+        "source": "direct",
+        "consent": "1"
+      }
+    },
+    {
+      "type": "testimonial",
+      "title": "Sample testimonial 2",
+      "content": "This is a sample testimonial that shows the layout. Replace it with words from a real client who agreed to be quoted.",
+      "fields": {
+        "author_name": "Sample client 2",
+        "author_role": "Replace before launch",
+        "rating": "5",
+        "source": "direct",
+        "consent": "1"
+      }
+    },
+    {
+      "type": "testimonial",
+      "title": "Sample testimonial 3",
+      "content": "This is a sample testimonial that shows the layout. Replace it with words from a real client who agreed to be quoted.",
+      "fields": {
+        "author_name": "Sample client 3",
+        "author_role": "Replace before launch",
+        "rating": "5",
+        "source": "direct",
+        "consent": "1"
+      }
+    },
+    {
+      "type": "certification",
+      "title": "Sample state contractor licence",
+      "content": "Replace with your real licence.",
+      "fields": {
+        "issuer": "Replace with the issuing authority",
+        "number": "SAMPLE"
+      }
+    },
+    {
+      "type": "certification",
+      "title": "Sample liability insurance",
+      "content": "Replace with your real insurance details.",
+      "fields": {
+        "issuer": "Replace with your insurer"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample project lead",
+      "content": "Short bio of the person.",
+      "fields": {
+        "role": "Project lead"
+      }
+    },
+    {
+      "type": "team_member",
+      "title": "Sample estimator",
+      "content": "Short bio of the person.",
+      "fields": {
+        "role": "Estimator"
+      }
+    },
+    {
+      "type": "faq",
+      "title": "Do you give free estimates?",
+      "content": "Describe how estimates work at your company: site visit, written scope, how long it takes.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "Are you licensed and insured?",
+      "content": "List your real licence numbers and insurance here. Visitors can check them in Certifications.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "How long does a typical project take?",
+      "content": "Give honest ranges for your common project types.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "title": "Do you pull the permits?",
+      "content": "Explain who handles permits and inspections.",
+      "terms": {
+        "faq_topic": [
+          "General"
+        ]
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Sample City",
+      "content": "Construction and renovation services in Sample City.",
+      "fields": {
+        "city": "Sample City",
+        "region": "Sample State"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "North Sample",
+      "content": "Construction and renovation services in North Sample.",
+      "fields": {
+        "city": "North Sample",
+        "region": "Sample State"
+      }
+    },
+    {
+      "type": "service_area",
+      "title": "Sample Heights",
+      "content": "Construction and renovation services in Sample Heights.",
+      "fields": {
+        "city": "Sample Heights",
+        "region": "Sample State"
+      }
+    },
+    {
+      "type": "post",
+      "title": "Five questions to ask before you hire a contractor",
+      "content": "A sample article. Replace it with your own news or tips."
+    }
+  ]
+}

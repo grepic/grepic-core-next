@@ -1,0 +1,15 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "memberships",
+  "version": "1.0.0",
+  "name": "Memberships",
+  "description": "Members-only content and member levels.",
+  "category": "engagement",
+  "status": "planned",
+  "phase": 3,
+  "platforms": {
+    "wordpress": "planned",
+    "drupal": "planned",
+    "next": "planned"
+  }
+}

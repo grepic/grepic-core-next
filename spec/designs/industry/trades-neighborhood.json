@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/design-preset.schema.json",
+  "id": "trades-neighborhood",
+  "version": "1.0.0",
+  "name": "Neighborhood",
+  "description": "Friendly local feel with a serif headline, green accents and plenty of space for family-run trades.",
+  "scope": "industry",
+  "industry": "trades",
+  "extends": "editorial",
+  "tokens": {
+    "font": {
+      "heading": "newsreader",
+      "body": "dm-sans"
+    },
+    "color": {
+      "light": {
+        "primary": "#14532d",
+        "accent": "#9a3412"
+      }
+    }
+  },
+  "components": {
+    "hero": "split",
+    "service-grid": "cards"
+  }
+}

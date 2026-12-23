@@ -1,0 +1,15 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "calculators",
+  "version": "1.0.0",
+  "name": "Calculators",
+  "description": "Estimate and cost calculators configured per industry.",
+  "category": "leads",
+  "status": "planned",
+  "phase": 3,
+  "platforms": {
+    "wordpress": "planned",
+    "drupal": "planned",
+    "next": "planned"
+  }
+}

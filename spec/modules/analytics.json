@@ -1,0 +1,15 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "analytics",
+  "version": "1.0.0",
+  "name": "Analytics",
+  "description": "Privacy-friendly analytics with consent and conversion tracking.",
+  "category": "integration",
+  "status": "planned",
+  "phase": 2,
+  "platforms": {
+    "wordpress": "planned",
+    "drupal": "planned",
+    "next": "planned"
+  }
+}

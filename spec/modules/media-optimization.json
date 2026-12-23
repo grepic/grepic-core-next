@@ -1,0 +1,15 @@
+{
+  "$schema": "../schemas/module.schema.json",
+  "id": "media-optimization",
+  "version": "1.0.0",
+  "name": "Media optimization",
+  "description": "WebP or AVIF images, responsive sizes, alt text review.",
+  "category": "platform",
+  "status": "planned",
+  "phase": 2,
+  "platforms": {
+    "wordpress": "planned",
+    "drupal": "planned",
+    "next": "planned"
+  }
+}
